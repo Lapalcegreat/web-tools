@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29 14:10",
+ "updatedAt": "2026-11-29 20:10",
  "score": 38.6,
  "stats": {
   "count": 20,
@@ -18,7 +18,7 @@
    "tier": "trade",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
    "time": "2026-11-28 23:22",
-   "ageH": 14.8,
+   "ageH": 20.8,
    "impact": -2.33,
    "confidence": 0.7,
    "tags": [
@@ -39,7 +39,7 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
    "time": "2026-11-26 10:35",
-   "ageH": 75.6,
+   "ageH": 81.6,
    "impact": 1.73,
    "confidence": 0.8,
    "tags": [],
@@ -56,7 +56,7 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
    "time": "2026-11-26 01:28",
-   "ageH": 84.7,
+   "ageH": 90.7,
    "impact": -1.39,
    "confidence": 0.88,
    "tags": [
@@ -77,7 +77,7 @@
    "tier": "trade",
    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
    "time": "2026-11-27 04:03",
-   "ageH": 58.1,
+   "ageH": 64.1,
    "impact": -1.26,
    "confidence": 0.7,
    "tags": [
