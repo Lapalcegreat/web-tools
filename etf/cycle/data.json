@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30 18:37",
+ "updatedAt": "2026-11-30 21:30",
  "themes": [
   {
    "id": "ai",
@@ -52,18 +52,18 @@
      "code": "300502",
      "name": "新易盛",
      "price": 240.4,
-     "chg": 5.97778169635,
+     "chg": 5.98,
      "mcap": 335294841150.4,
-     "pe": 23.00138187,
-     "pb": 11.99295063,
-     "pePct": 23.04,
-     "pbPct": 68.72,
+     "pe": 22.11,
+     "pb": 11.99,
+     "pePct": 22.56,
+     "pbPct": 68.64,
      "ps": 8.34337423,
      "psPct": 34.160000000000004,
-     "peg": 0.288453924520489,
+     "peg": 0.2772753527241888,
      "drawdown": -60.6,
      "turnover": 10.08,
-     "amtRatio": 2.09,
+     "amtRatio": 0.96,
      "revYoy": 92.973636160318,
      "proYoy": 79.740228558985,
      "proQoq": 11.116600945351,
@@ -84,24 +84,24 @@
       "growth": 71.9,
       "quality": 58.3,
       "supply": 32.6,
-      "valuation": 71.3,
-      "crowd": 30.0,
-      "total": 57.5
+      "valuation": 71.6,
+      "crowd": 52.2,
+      "total": 60.1
      }
     },
     {
      "code": "002384",
      "name": "东山精密",
      "price": 87.75,
-     "chg": 10.003760812335,
+     "chg": 10.0,
      "mcap": 170850007458.0,
-     "pe": 31.33980793,
-     "pb": 6.48655385,
-     "pePct": 65.84,
+     "pe": 24.23,
+     "pb": 6.49,
+     "pePct": 54.72,
      "pbPct": 82.24000000000001,
      "ps": 2.92383257,
      "psPct": 77.03999999999999,
-     "peg": 0.09429984045451464,
+     "peg": 0.07290680081117172,
      "drawdown": -68.2,
      "turnover": 13.12,
      "amtRatio": 1.02,
@@ -125,27 +125,27 @@
       "growth": 95.9,
       "quality": 50.0,
       "supply": 56.5,
-      "valuation": 46.5,
+      "valuation": 52.1,
       "crowd": 51.1,
-      "total": 63.2
+      "total": 64.4
      }
     },
     {
      "code": "300394",
      "name": "天孚通信",
      "price": 163.27,
-     "chg": 1.713182157987,
-     "mcap": 178099012934.11,
-     "pe": 67.58027469,
-     "pb": 27.06754841,
-     "pePct": 66.64,
+     "chg": 1.71,
+     "mcap": 178099012934.11002,
+     "pe": 64.11,
+     "pb": 27.07,
+     "pePct": 63.6,
      "pbPct": 80.56,
      "ps": 29.70233047,
      "psPct": 74.24,
-     "peg": 1.602144497687776,
+     "peg": 1.5198737237740476,
      "drawdown": -53.9,
      "turnover": 8.77,
-     "amtRatio": 1.44,
+     "amtRatio": 0.72,
      "revYoy": 21.250922102987,
      "proYoy": 42.181135838579,
      "proQoq": 13.480540820735,
@@ -166,9 +166,9 @@
       "growth": 48.7,
       "quality": 87.5,
       "supply": 27.8,
-      "valuation": 36.1,
-      "crowd": 38.3,
-      "total": 49.9
+      "valuation": 38.5,
+      "crowd": 53.8,
+      "total": 52.1
      }
     },
     {
@@ -186,7 +186,7 @@
      "peg": 7.521714996936084,
      "drawdown": -62.9,
      "turnover": 9.14,
-     "amtRatio": 1.25,
+     "amtRatio": 0.59,
      "revYoy": 30.76538658107,
      "proYoy": 4.281810453217,
      "proQoq": -11.435776622577,
@@ -208,8 +208,8 @@
       "quality": 54.1,
       "supply": 32.2,
       "valuation": 38.7,
-      "crowd": 46.1,
-      "total": 37.7
+      "crowd": 60.0,
+      "total": 39.3
      }
     }
    ],
@@ -217,14 +217,14 @@
     "growth": 71.9,
     "quality": 58.3,
     "supply": 32.6,
-    "valuation": 46.5,
-    "crowd": 46.1,
-    "total": 54.2,
+    "valuation": 52.1,
+    "crowd": 53.8,
+    "total": 56.5,
     "drawdown": -61.5,
     "accel": -11.2,
-    "news": 51.5,
-    "newsDomestic": 60.2,
-    "overseas": 38.6,
+    "news": 60.2,
+    "newsDomestic": 72.5,
+    "overseas": 41.7,
     "industry": 57.6
    },
    "stage": "阶段4 杀估值",
@@ -245,62 +245,74 @@
     "capacityUtil": 85
    },
    "industry": 57.6,
-   "overseasAt": "2026-11-29 20:10",
+   "overseasAt": "2026-11-30 20:10",
    "news": [
     {
-     "date": "2026-11-30 17:39",
-     "title": "不再“以亏损换叙事” 国产科技的定价锚变了",
-     "url": "http://finance.eastmoney.com/a/202611303942939518.html",
+     "date": "2026-11-30 21:06",
+     "title": "利好！光芯片龙头688498，宣布大消息",
+     "url": "http://finance.eastmoney.com/a/202611303943147335.html",
      "media": "中国基金报"
     },
     {
-     "date": "2026-11-30 17:37",
-     "title": "2027年中国资产怎么买？五位大咖发声",
-     "url": "http://bond.eastmoney.com/a/202611303942970277.html",
-     "media": "中国基金报"
+     "date": "2026-11-30 21:05",
+     "title": "兆驰股份：25G以下DFB光芯片已具备量产能力并完成批量出货",
+     "url": "http://finance.eastmoney.com/a/202611303943143579.html",
+     "media": "第一财经"
     },
     {
-     "date": "2026-11-30 17:25",
-     "title": "英伟达，走低！美股存储、光通信全线上涨",
-     "url": "http://finance.eastmoney.com/a/202611303942952368.html",
-     "media": "每日经济新闻"
+     "date": "2026-11-30 21:04",
+     "title": "兆驰股份：高速光模块产线已进入进场调试阶段 25G以下DFB光芯片已实现量产",
+     "url": "http://finance.eastmoney.com/a/202611303943140747.html",
+     "media": "南方财经网"
     },
     {
-     "date": "2026-11-30 17:23",
-     "title": "【焦点复盘】科创50放量涨超5%收复60日线，全市场超140股实现连板，芯片产业链持续火热",
-     "url": "http://finance.eastmoney.com/a/202611303942951881.html",
+     "date": "2026-11-30 20:47",
+     "title": "美股盘前：三大股指期货齐涨 大摩看好美股新一轮攻势 特斯拉合并进展受关注",
+     "url": "http://stock.eastmoney.com/a/202611303943132664.html",
+     "media": "哈富证券"
+    },
+    {
+     "date": "2026-11-30 20:44",
+     "title": "今夜，全线拉升！大资金，抄底",
+     "url": "http://finance.eastmoney.com/a/202611303943129759.html",
+     "media": "券商中国"
+    },
+    {
+     "date": "2026-11-30 20:26",
+     "title": "今夜全线拉升！大资金抄底 AI硬件股集体走高",
+     "url": "http://finance.eastmoney.com/a/202611303943087497.html",
+     "media": "券商中国"
+    },
+    {
+     "date": "2026-11-30 20:21",
+     "title": "688498，新投资计划！布局半导体激光器芯片",
+     "url": "http://finance.eastmoney.com/a/202611303943098388.html",
+     "media": "证券时报网"
+    },
+    {
+     "date": "2026-11-30 20:17",
+     "title": "耗资5009万元！6260亿光模块龙头今日本轮首次回购近10万股|盘后公告集锦",
+     "url": "http://finance.eastmoney.com/a/202611303943087765.html",
      "media": "财联社"
     },
     {
-     "date": "2026-11-30 17:06",
-     "title": "美股光通信股盘前普涨，Lumentum涨4.54%，康宁涨3.15%",
-     "url": "http://finance.eastmoney.com/a/202611303942918713.html",
+     "date": "2026-11-30 20:00",
+     "title": "AI芯片、光通信、存储股上涨，闪迪涨超7%，SK海力士涨超5%；特斯拉涨超1%，据称与SpaceX最快年底前达成合并协议｜美股盘前",
+     "url": "http://finance.eastmoney.com/a/202611303943060083.html",
      "media": "每日经济新闻"
     },
     {
-     "date": "2026-11-30 17:05",
-     "title": "美股盘前AI交易持续回升，存储、光通信板块走强，闪迪涨超7%",
-     "url": "http://finance.eastmoney.com/a/202611303942918023.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-11-30 17:04",
-     "title": "美股盘前AI交易持续回升，存储、光通信板块走强",
-     "url": "http://finance.eastmoney.com/a/202611303942925648.html",
-     "media": "财联社"
-    },
-    {
-     "date": "2026-11-30 17:00",
-     "title": "ETF收盘解读 | 反弹持续、科技领涨",
-     "url": "http://stock.eastmoney.com/a/202611303942913163.html",
-     "media": "界面新闻"
+     "date": "2026-11-30 19:56",
+     "title": "12亿元再扩产！源杰科技子公司拟投建光电半导体研发和制造项目",
+     "url": "http://finance.eastmoney.com/a/202611303943059722.html",
+     "media": "科创板日报"
     }
    ],
    "newsStats": {
-    "count": 8,
-    "pos": 4,
-    "neg": 2,
-    "score": 60.2
+    "count": 10,
+    "pos": 5,
+    "neg": 0,
+    "score": 72.5
    }
   },
   {
@@ -324,7 +336,7 @@
      "peg": 0.3653123177565655,
      "drawdown": -52.3,
      "turnover": 1.76,
-     "amtRatio": 1.4,
+     "amtRatio": 0.93,
      "revYoy": 56.192574435138,
      "proYoy": 31.602397425025,
      "proQoq": 3.173042822456,
@@ -346,8 +358,8 @@
       "quality": 42.9,
       "supply": 42.5,
       "valuation": 99.8,
-      "crowd": 74.0,
-      "total": 60.7
+      "crowd": 83.9,
+      "total": 61.8
      }
     },
     {
@@ -365,7 +377,7 @@
      "peg": null,
      "drawdown": -51.8,
      "turnover": 1.63,
-     "amtRatio": 0.69,
+     "amtRatio": 0.5,
      "revYoy": -13.847137221509,
      "proYoy": -38.484298283435,
      "proQoq": -2.588895836936,
@@ -387,8 +399,8 @@
       "quality": 21.8,
       "supply": 34.6,
       "valuation": 81.6,
-      "crowd": 89.5,
-      "total": 43.1
+      "crowd": 91.5,
+      "total": 43.3
      }
     },
     {
@@ -406,7 +418,7 @@
      "peg": null,
      "drawdown": -61.9,
      "turnover": 5.93,
-     "amtRatio": 1.06,
+     "amtRatio": 0.61,
      "revYoy": -26.413954050989,
      "proYoy": -44.458235484251,
      "proQoq": -25.544467390711,
@@ -428,26 +440,26 @@
       "quality": 41.5,
       "supply": 22.9,
       "valuation": 68.3,
-      "crowd": 61.9,
-      "total": 37.0
+      "crowd": 71.7,
+      "total": 38.1
      }
     },
     {
      "code": "002460",
      "name": "赣锋锂业",
-     "price": 33.59,
-     "chg": 3.274784161953,
+     "price": 34.69,
+     "chg": 3.27,
      "mcap": 72734328874.76,
-     "pe": 11.02081971,
-     "pb": 1.51145747,
-     "pePct": 40.57471264367816,
-     "pbPct": 12.72,
+     "pe": 10.88,
+     "pb": 1.51,
+     "pePct": 40.3448275862069,
+     "pbPct": 12.559999999999999,
      "ps": 1.6302419,
      "psPct": 0.8,
-     "peg": 0.000563998809558287,
-     "drawdown": -63.2,
-     "turnover": 3.27,
-     "amtRatio": 0.65,
+     "peg": 0.0005567922540667497,
+     "drawdown": -62.0,
+     "turnover": 3.61,
+     "amtRatio": 0.37,
      "revYoy": 147.242600641863,
      "proYoy": 19540.5017230999,
      "proQoq": 3.098318762185,
@@ -468,9 +480,9 @@
       "growth": 91.8,
       "quality": 51.6,
       "supply": 92.7,
-      "valuation": 76.5,
-      "crowd": 86.0,
-      "total": 79.0
+      "valuation": 76.7,
+      "crowd": 85.1,
+      "total": 78.9
      }
     },
     {
@@ -488,7 +500,7 @@
      "peg": null,
      "drawdown": -61.6,
      "turnover": 1.68,
-     "amtRatio": 0.7,
+     "amtRatio": 0.48,
      "revYoy": -9.694357384684,
      "proYoy": -28.245354546407,
      "proQoq": -13.631816721749,
@@ -510,8 +522,8 @@
       "quality": 7.8,
       "supply": 34.1,
       "valuation": 84.1,
-      "crowd": 94.0,
-      "total": 37.8
+      "crowd": 96.1,
+      "total": 38.0
      }
     }
    ],
@@ -520,13 +532,13 @@
     "quality": 41.5,
     "supply": 34.6,
     "valuation": 81.6,
-    "crowd": 86.0,
-    "total": 47.0,
+    "crowd": 85.1,
+    "total": 46.5,
     "drawdown": -61.6,
     "accel": -10.4,
-    "news": 46.4,
-    "newsDomestic": 51.6,
-    "overseas": 38.6,
+    "news": 42.2,
+    "newsDomestic": 42.5,
+    "overseas": 41.7,
     "industry": null
    },
    "stage": "阶段5 出清/衰退",
@@ -539,98 +551,98 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-29 20:10",
+   "overseasAt": "2026-11-30 20:10",
    "news": [
     {
-     "date": "2026-11-30 18:31",
-     "title": "【调研快报】骆驼股份接待国信证券等12家机构调研",
-     "url": "http://stock.eastmoney.com/a/202611303942970734.html",
-     "media": "东方财富Choice数据"
+     "date": "2026-11-30 21:08",
+     "title": "碧桂园服务、小米集团等今日回购股份丨港股公告精选",
+     "url": "http://finance.eastmoney.com/a/202611303943145170.html",
+     "media": "21世纪经济报道"
     },
     {
-     "date": "2026-11-30 17:56",
-     "title": "不止卖电池！锂电“出海”面临哪些挑战？",
-     "url": "http://finance.eastmoney.com/a/202611303942970597.html",
-     "media": "中国能源报"
+     "date": "2026-11-30 21:04",
+     "title": "一边追债，一边被供应商起诉！欣天科技及控股子公司12个月诉讼仲裁累计5681万元，占净资产11.24%",
+     "url": "http://finance.eastmoney.com/a/202611303943148129.html",
+     "media": "深圳商报·读创"
     },
     {
-     "date": "2026-11-30 17:55",
-     "title": "欣旺达动力注册资本增至约168亿元",
-     "url": "http://finance.eastmoney.com/a/202611303942964843.html",
-     "media": "财联社"
+     "date": "2026-11-30 20:57",
+     "title": "钢铁行业并购重组持续升温",
+     "url": "http://finance.eastmoney.com/a/202611303943132774.html",
+     "media": "界面新闻"
     },
     {
-     "date": "2026-11-30 17:54",
-     "title": "粤电力A：2026年度公司计划投资103.33亿元",
-     "url": "http://finance.eastmoney.com/a/202611303942964678.html",
-     "media": "南方财经网"
+     "date": "2026-11-30 20:56",
+     "title": "针对汽车产业转型，广汽冯兴亚提出三点建议",
+     "url": "http://finance.eastmoney.com/a/202611303943140587.html",
+     "media": "广州日报"
     },
     {
-     "date": "2026-11-30 17:54",
-     "title": "粤电力A：目前公司在建煤电装机200万千瓦预计在2027年投产",
-     "url": "http://finance.eastmoney.com/a/202611303942964483.html",
-     "media": "南方财经网"
-    },
-    {
-     "date": "2026-11-30 17:47",
-     "title": "彩客新能源：11月30日斥资16.71万港元回购17万股",
-     "url": "http://finance.eastmoney.com/a/202611303942961675.html",
-     "media": "南方财经网"
-    },
-    {
-     "date": "2026-11-30 17:42",
-     "title": "华测检测：增量资本开支优先投向战略赛道",
-     "url": "http://finance.eastmoney.com/a/202611303942960483.html",
-     "media": "南方财经网"
-    },
-    {
-     "date": "2026-11-30 17:28",
-     "title": "永泰运董事长：危化物流迎合规红利 行业整合大势所趋",
-     "url": "http://finance.eastmoney.com/a/202611303942954081.html",
-     "media": "证券时报网"
-    },
-    {
-     "date": "2026-11-30 17:20",
-     "title": "中欧基金窦玉明：投资AI，用AI投资",
-     "url": "http://finance.eastmoney.com/a/202611303942928069.html",
-     "media": "2026东方财富资管论坛"
-    },
-    {
-     "date": "2026-11-30 17:19",
-     "title": "“戴维斯双杀”后，中科电气抛出“营收三年翻倍”目标，公司实控人也出手了",
-     "url": "http://finance.eastmoney.com/a/202611303942941898.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-11-30 17:19",
-     "title": "反弹行情买什么？这份超跌科技股名单请收藏",
-     "url": "http://finance.eastmoney.com/a/202611303942970918.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-11-30 17:14",
-     "title": "【调研快报】伟明环保接待广发证券等34家机构调研",
-     "url": "http://stock.eastmoney.com/a/202611303942915354.html",
-     "media": "东方财富Choice数据"
-    },
-    {
-     "date": "2026-11-30 17:14",
-     "title": "荣威家越07纯电版正式上市",
-     "url": "http://finance.eastmoney.com/a/202611303942965557.html",
+     "date": "2026-11-30 20:37",
+     "title": "立新能源：关于独立董事辞职的公告",
+     "url": "http://finance.eastmoney.com/a/202611303943138374.html",
      "media": "证券日报"
     },
     {
-     "date": "2026-11-30 17:10",
-     "title": "中国神华：博州项目1号机组通过168小时试运行",
-     "url": "http://finance.eastmoney.com/a/202611303942916023.html",
+     "date": "2026-11-30 20:33",
+     "title": "11月30日晚间上市公司利好消息一览(附名单)",
+     "url": "http://finance.eastmoney.com/a/202611303943103257.html",
+     "media": "东方财富研究中心"
+    },
+    {
+     "date": "2026-11-30 20:32",
+     "title": "约2.48亿元！金刚光伏再签算力大单",
+     "url": "http://finance.eastmoney.com/a/202611303943098946.html",
+     "media": "中国证券报·中证金牛座"
+    },
+    {
+     "date": "2026-11-30 20:31",
+     "title": "突发利空！603155，被立案调查",
+     "url": "http://finance.eastmoney.com/a/202611303943125625.html",
+     "media": "每日经济新闻"
+    },
+    {
+     "date": "2026-11-30 20:20",
+     "title": "中国经济论坛上，汽车产业的“快与慢”之争",
+     "url": "http://finance.eastmoney.com/a/202611303943113181.html",
+     "media": "南方都市报"
+    },
+    {
+     "date": "2026-11-30 20:17",
+     "title": "耗资5009万元！6260亿光模块龙头今日本轮首次回购近10万股|盘后公告集锦",
+     "url": "http://finance.eastmoney.com/a/202611303943087765.html",
      "media": "财联社"
+    },
+    {
+     "date": "2026-11-30 20:17",
+     "title": "华纬科技：关于首发募投项目结项并将节余募集资金用于其他项目的公告",
+     "url": "http://finance.eastmoney.com/a/202611303943119047.html",
+     "media": "证券日报"
+    },
+    {
+     "date": "2026-11-30 20:05",
+     "title": "溢价超五成！大位科技子公司拟1.25亿元出售揭阳市土地及房产，交易对方成立不到三个月",
+     "url": "http://finance.eastmoney.com/a/202611303943084525.html",
+     "media": "深圳商报·读创"
+    },
+    {
+     "date": "2026-11-30 20:05",
+     "title": "千乘资本三期基金正式成立",
+     "url": "http://finance.eastmoney.com/a/202611303943112297.html",
+     "media": "证券日报"
+    },
+    {
+     "date": "2026-11-30 20:04",
+     "title": "立新能源：姚文英辞去独立董事等职位",
+     "url": "http://finance.eastmoney.com/a/202611303943070472.html",
+     "media": "南方财经网"
     }
    ],
    "newsStats": {
     "count": 30,
     "pos": 8,
-    "neg": 3,
-    "score": 51.6
+    "neg": 8,
+    "score": 42.5
    }
   },
   {
@@ -653,7 +665,7 @@
      "psPct": 98.52941176470588,
      "peg": 2.162736255947831,
      "drawdown": -4.0,
-     "turnover": 2863.09,
+     "turnover": 28.63,
      "amtRatio": null,
      "revYoy": 55.711211692603,
      "proYoy": 270.541797734635,
@@ -694,8 +706,8 @@
      "psPct": 99.76,
      "peg": null,
      "drawdown": -11.0,
-     "turnover": 453.34,
-     "amtRatio": 2.2,
+     "turnover": 4.53,
+     "amtRatio": 2.78,
      "revYoy": -5.50747230798,
      "proYoy": -796.937164649663,
      "proQoq": -184.155985186628,
@@ -717,8 +729,8 @@
       "quality": 19.5,
       "supply": 30.2,
       "valuation": 0.2,
-      "crowd": 0.6,
-      "total": 9.9
+      "crowd": 20.4,
+      "total": 12.1
      }
     },
     {
@@ -735,8 +747,8 @@
      "psPct": 87.44,
      "peg": 12.26261896106266,
      "drawdown": -36.4,
-     "turnover": 883.78,
-     "amtRatio": 0.94,
+     "turnover": 8.84,
+     "amtRatio": 0.88,
      "revYoy": 45.303519637989,
      "proYoy": 30.334954072304,
      "proQoq": 8.309312929434,
@@ -758,8 +770,8 @@
       "quality": 32.6,
       "supply": 56.5,
       "valuation": 14.1,
-      "crowd": 38.5,
-      "total": 37.8
+      "crowd": 39.8,
+      "total": 38.0
      }
     },
     {
@@ -777,7 +789,7 @@
      "peg": 11.611344949563046,
      "drawdown": -17.6,
      "turnover": 6.92,
-     "amtRatio": 1.15,
+     "amtRatio": 1.13,
      "revYoy": 10.082666089577,
      "proYoy": 2.404161247578,
      "proQoq": 0.951419987885,
@@ -799,8 +811,8 @@
       "quality": 55.7,
       "supply": 43.6,
       "valuation": 41.6,
-      "crowd": 29.0,
-      "total": 40.0
+      "crowd": 29.4,
+      "total": 40.1
      }
     },
     {
@@ -818,7 +830,7 @@
      "peg": null,
      "drawdown": -37.6,
      "turnover": 3.62,
-     "amtRatio": 0.61,
+     "amtRatio": 0.45,
      "revYoy": 5.177828385183,
      "proYoy": -5.399228241674,
      "proQoq": -2.731705324185,
@@ -840,8 +852,8 @@
       "quality": 56.9,
       "supply": 45.8,
       "valuation": 55.5,
-      "crowd": 71.3,
-      "total": 46.8
+      "crowd": 71.6,
+      "total": 46.9
      }
     },
     {
@@ -859,7 +871,7 @@
      "peg": null,
      "drawdown": -33.7,
      "turnover": 3.49,
-     "amtRatio": 1.18,
+     "amtRatio": 0.97,
      "revYoy": 8.061041846166,
      "proYoy": -15.483350997238,
      "proQoq": -1.280874392367,
@@ -881,8 +893,8 @@
       "quality": 44.5,
       "supply": 47.7,
       "valuation": 60.2,
-      "crowd": 57.5,
-      "total": 44.2
+      "crowd": 62.0,
+      "total": 44.7
      }
     },
     {
@@ -900,7 +912,7 @@
      "peg": null,
      "drawdown": -43.4,
      "turnover": 3.76,
-     "amtRatio": 1.81,
+     "amtRatio": 1.66,
      "revYoy": 0.534552034891,
      "proYoy": -32.353332924018,
      "proQoq": -9.277134977539,
@@ -922,8 +934,8 @@
       "quality": 54.7,
       "supply": 47.6,
       "valuation": 18.1,
-      "crowd": 48.3,
-      "total": 33.9
+      "crowd": 51.6,
+      "total": 34.3
      }
     },
     {
@@ -940,8 +952,8 @@
      "psPct": 92.87722586691659,
      "peg": null,
      "drawdown": -23.8,
-     "turnover": 731.1,
-     "amtRatio": 1.42,
+     "turnover": 7.31,
+     "amtRatio": 1.41,
      "revYoy": -0.427769029148,
      "proYoy": -31.621715627213,
      "proQoq": -14.272226335737,
@@ -963,8 +975,8 @@
       "quality": 58.4,
       "supply": 38.4,
       "valuation": 14.8,
-      "crowd": 20.6,
-      "total": 28.6
+      "crowd": 24.8,
+      "total": 29.1
      }
     }
    ],
@@ -973,13 +985,13 @@
     "quality": 52.4,
     "supply": 44.7,
     "valuation": 18.8,
-    "crowd": 33.8,
-    "total": 35.1,
+    "crowd": 34.6,
+    "total": 34.8,
     "drawdown": -28.8,
     "accel": -0.9,
-    "news": 50.3,
-    "newsDomestic": 58.1,
-    "overseas": 38.6,
+    "news": 46.2,
+    "newsDomestic": 49.2,
+    "overseas": 41.7,
     "industry": null
    },
    "stage": "阶段1 导入期",
@@ -992,98 +1004,98 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-29 20:10",
+   "overseasAt": "2026-11-30 20:10",
    "news": [
     {
-     "date": "2026-11-30 18:26",
-     "title": "Optimus三代或本周亮相！人形机器人掀涨停潮",
-     "url": "http://finance.eastmoney.com/a/202611303942970817.html",
-     "media": "东方财富研究中心"
+     "date": "2026-11-30 21:10",
+     "title": "10.7亿跨界收购PEEK资产折戟，韩建河山“第二增长曲线”落空",
+     "url": "http://finance.eastmoney.com/a/202611303943148539.html",
+     "media": "澎湃新闻"
     },
     {
-     "date": "2026-11-30 18:18",
-     "title": "12月财经日历来了！AI大会密集、美联储年末定调",
-     "url": "http://finance.eastmoney.com/a/202611303942969017.html",
-     "media": "东方财富研究中心"
-    },
-    {
-     "date": "2026-11-30 17:44",
-     "title": "行情延续！融资保证金比例下调首日，A股近5000股上涨",
-     "url": "http://finance.eastmoney.com/a/202611303942958754.html",
-     "media": "上观新闻"
-    },
-    {
-     "date": "2026-11-30 17:25",
-     "title": "【调研快报】飞龙股份接待胡勃,胡涵宇调研",
-     "url": "http://stock.eastmoney.com/a/202611303942931441.html",
+     "date": "2026-11-30 21:00",
+     "title": "11月30日东方财富财经晚报（附新闻联播）",
+     "url": "http://finance.eastmoney.com/a/202611303943085584.html",
      "media": "东方财富Choice数据"
     },
     {
-     "date": "2026-11-30 17:23",
-     "title": "【焦点复盘】科创50放量涨超5%收复60日线，全市场超140股实现连板，芯片产业链持续火热",
-     "url": "http://finance.eastmoney.com/a/202611303942951881.html",
+     "date": "2026-11-30 20:22",
+     "title": "蔚小理零首次A级车展集体不推全新车型，中国车市进入理性收敛期",
+     "url": "http://finance.eastmoney.com/a/202611303943090124.html",
+     "media": "第一财经"
+    },
+    {
+     "date": "2026-11-30 20:03",
+     "title": "【调研快报】汇川技术接待前海人寿等322家机构调研",
+     "url": "http://stock.eastmoney.com/a/202611303943058322.html",
+     "media": "东方财富Choice数据"
+    },
+    {
+     "date": "2026-11-30 19:53",
+     "title": "发那科：机器人生产机器人 可30天无人值守",
+     "url": "http://finance.eastmoney.com/a/202611303943055427.html",
+     "media": "财闻"
+    },
+    {
+     "date": "2026-11-30 19:50",
+     "title": "有研粉材：新型散热铜粉为华为独家供应 3D打印粉体材料板块扩产项目预计明年投产",
+     "url": "http://finance.eastmoney.com/a/202611303943057560.html",
+     "media": "南方财经网"
+    },
+    {
+     "date": "2026-11-30 19:47",
+     "title": "从战投到合营，中石油与宇树科技成立新公司获批",
+     "url": "http://finance.eastmoney.com/a/202611303943051968.html",
+     "media": "红星资本局"
+    },
+    {
+     "date": "2026-11-30 19:45",
+     "title": "有研粉材：新型散热铜粉为华为独家供应 3D打印粉体扩产项目预计明年投产",
+     "url": "http://finance.eastmoney.com/a/202611303943047737.html",
      "media": "财联社"
     },
     {
-     "date": "2026-11-30 17:20",
-     "title": "中欧基金窦玉明：投资AI，用AI投资",
-     "url": "http://finance.eastmoney.com/a/202611303942928069.html",
-     "media": "2026东方财富资管论坛"
-    },
-    {
-     "date": "2026-11-30 17:08",
-     "title": "工业机器人港股翼菲科技将人形机器人交由全资子公司独立运营",
-     "url": "http://finance.eastmoney.com/a/202611303942934029.html",
-     "media": "南方都市报"
-    },
-    {
-     "date": "2026-11-30 17:00",
-     "title": "ETF收盘解读 | 反弹持续、科技领涨",
-     "url": "http://stock.eastmoney.com/a/202611303942913163.html",
-     "media": "界面新闻"
-    },
-    {
-     "date": "2026-11-30 16:58",
-     "title": "开普勒机器人与欧洲某人形机器人头部企业达成长期合作",
-     "url": "http://finance.eastmoney.com/a/202611303942913054.html",
-     "media": "上海证券报·中国证券网"
-    },
-    {
-     "date": "2026-11-30 16:52",
-     "title": "从 “一锤子买卖” 到长周期服务，上海制造业的价值逻辑变了",
-     "url": "http://finance.eastmoney.com/a/202611303942904247.html",
-     "media": "上观新闻"
-    },
-    {
-     "date": "2026-11-30 16:52",
-     "title": "11月30日连板股分析：连板股晋级率超四成 连板股总数超140只",
-     "url": "http://finance.eastmoney.com/a/202611303942916110.html",
+     "date": "2026-11-30 19:19",
+     "title": "跌得越狠 往往弹得越高 创业板指史上第二跌幅后反弹能走多久？",
+     "url": "http://finance.eastmoney.com/a/202611303943007596.html",
      "media": "财联社"
     },
     {
-     "date": "2026-11-30 16:48",
-     "title": "【每日收评】创业板指放量涨超4%，全市场近5000股飘红，华为算力等科技赛道持续爆发",
-     "url": "http://finance.eastmoney.com/a/202611303942898660.html",
-     "media": "财联社"
+     "date": "2026-11-30 19:10",
+     "title": "高盛喊卖出、摩根大通喊买入！宇树科技引发多空激辩 目标价相差713元",
+     "url": "http://finance.eastmoney.com/a/202611303943006915.html",
+     "media": "每日经济新闻"
     },
     {
-     "date": "2026-11-30 16:45",
-     "title": "港股收盘 | 恒指11月走出“三段式” 远信储能累涨近150%",
-     "url": "http://finance.eastmoney.com/a/202611303942904657.html",
-     "media": "财联社"
+     "date": "2026-11-30 19:08",
+     "title": "主力资金 | 尾盘主力资金盯上6股",
+     "url": "http://finance.eastmoney.com/a/202611303943012157.html",
+     "media": "证券时报网"
     },
     {
-     "date": "2026-11-30 16:39",
-     "title": "多个豪车品牌缺席，“蔚小理零”没首发？广州车展，变了",
-     "url": "http://finance.eastmoney.com/a/202611303942896256.html",
-     "media": "中国商报"
+     "date": "2026-11-30 18:40",
+     "title": "晚报丨GTC大会今日召开，黄仁勋或因国会听证会缺席；多空激辩“AI见底”：美银称本轮调整或成买入信号，“超级大空头”警告标普或跌60%；生物制造产业发展“十五五”规划发布",
+     "url": "http://hk.eastmoney.com/a/202611303942981150.html",
+     "media": "哈富证券"
+    },
+    {
+     "date": "2026-11-30 18:38",
+     "title": "奇瑞汽车全球化产品矩阵齐聚广州车展",
+     "url": "http://finance.eastmoney.com/a/202611303943006355.html",
+     "media": "证券日报"
+    },
+    {
+     "date": "2026-11-30 18:33",
+     "title": "“塑料之王”加速国产化，有望加快应用于人形机器人",
+     "url": "http://finance.eastmoney.com/a/202611303942994032.html",
+     "media": "21世纪经济报道"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 8,
-    "neg": 1,
-    "score": 58.1
+    "pos": 10,
+    "neg": 5,
+    "score": 49.2
    }
   },
   {
@@ -1107,7 +1119,7 @@
      "peg": 4.3648562536832936,
      "drawdown": -44.7,
      "turnover": 4.06,
-     "amtRatio": 0.71,
+     "amtRatio": 0.55,
      "revYoy": 20.303132613758,
      "proYoy": 6.203573374759,
      "proQoq": 3.121404869617,
@@ -1129,14 +1141,14 @@
       "quality": 65.0,
       "supply": 39.6,
       "valuation": 51.9,
-      "crowd": 71.0,
-      "total": 49.9
+      "crowd": 73.3,
+      "total": 50.1
      }
     },
     {
      "code": "002241",
      "name": "歌尔股份",
-     "price": 23.18,
+     "price": 23.96,
      "chg": 3.364969801553,
      "mcap": 85522489590.28,
      "pe": 21.53324556,
@@ -1146,9 +1158,9 @@
      "ps": 0.88473969,
      "psPct": 57.84,
      "peg": 17.780738311061885,
-     "drawdown": -40.7,
-     "turnover": 3.38,
-     "amtRatio": 1.02,
+     "drawdown": -38.7,
+     "turnover": 4.71,
+     "amtRatio": 0.99,
      "revYoy": 0.167155381965,
      "proYoy": 1.211043387698,
      "proQoq": -0.442517960184,
@@ -1170,8 +1182,8 @@
       "quality": 16.1,
       "supply": 43.2,
       "valuation": 55.7,
-      "crowd": 65.8,
-      "total": 37.0
+      "crowd": 57.8,
+      "total": 36.1
      }
     },
     {
@@ -1188,8 +1200,8 @@
      "psPct": 71.84,
      "peg": null,
      "drawdown": -43.2,
-     "turnover": 524.27,
-     "amtRatio": 1.66,
+     "turnover": 5.24,
+     "amtRatio": 1.29,
      "revYoy": -26.813897173994,
      "proYoy": -57.031058842003,
      "proQoq": -33.099302081716,
@@ -1211,8 +1223,8 @@
       "quality": 72.2,
       "supply": 37.6,
       "valuation": 36.5,
-      "crowd": 27.3,
-      "total": 35.3
+      "crowd": 50.8,
+      "total": 37.9
      }
     },
     {
@@ -1230,7 +1242,7 @@
      "peg": 0.5525366756894823,
      "drawdown": -48.7,
      "turnover": 10.47,
-     "amtRatio": 1.34,
+     "amtRatio": 0.91,
      "revYoy": 8.301823966446,
      "proYoy": 49.232455974176,
      "proQoq": 9.245204662847,
@@ -1252,8 +1264,8 @@
       "quality": 80.4,
       "supply": 34.9,
       "valuation": 79.8,
-      "crowd": 37.4,
-      "total": 57.4
+      "crowd": 46.6,
+      "total": 58.5
      }
     },
     {
@@ -1271,7 +1283,7 @@
      "peg": 0.007992913829786445,
      "drawdown": -36.9,
      "turnover": 6.22,
-     "amtRatio": 1.35,
+     "amtRatio": 1.06,
      "revYoy": 67.766945617636,
      "proYoy": 2784.15286889119,
      "proQoq": 4.04007964973,
@@ -1293,8 +1305,8 @@
       "quality": 16.3,
       "supply": 11.0,
       "valuation": 97.0,
-      "crowd": 40.3,
-      "total": 56.0
+      "crowd": 46.5,
+      "total": 56.6
      }
     },
     {
@@ -1311,8 +1323,8 @@
      "psPct": 13.52,
      "peg": 0.455900910128632,
      "drawdown": -56.8,
-     "turnover": 298.77,
-     "amtRatio": 0.83,
+     "turnover": 2.99,
+     "amtRatio": 0.56,
      "revYoy": 49.65919572158,
      "proYoy": 71.055660496181,
      "proQoq": 1.59387897421,
@@ -1334,8 +1346,8 @@
       "quality": 84.9,
       "supply": 62.6,
       "valuation": 77.9,
-      "crowd": 53.1,
-      "total": 66.1
+      "crowd": 86.7,
+      "total": 69.8
      }
     }
    ],
@@ -1344,13 +1356,13 @@
     "quality": 68.6,
     "supply": 38.6,
     "valuation": 66.8,
-    "crowd": 46.7,
-    "total": 52.4,
+    "crowd": 54.3,
+    "total": 53.3,
     "drawdown": -44.0,
     "accel": -0.6,
-    "news": 52.9,
+    "news": 54.2,
     "newsDomestic": 62.5,
-    "overseas": 38.6,
+    "overseas": 41.7,
     "industry": null
    },
    "stage": "阶段4 杀估值",
@@ -1365,8 +1377,20 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-29 20:10",
+   "overseasAt": "2026-11-30 20:10",
    "news": [
+    {
+     "date": "2026-11-30 20:19",
+     "title": "中科创达：面向物理AI时代,加速向机器人及更多AI原生设备拓展",
+     "url": "http://finance.eastmoney.com/a/202611303943086687.html",
+     "media": "南方财经网"
+    },
+    {
+     "date": "2026-11-30 19:40",
+     "title": "我们在深圳暴走问清楚了这几件事！广东记协推送南都记者手记",
+     "url": "http://finance.eastmoney.com/a/202611303943054511.html",
+     "media": "南方都市报"
+    },
     {
      "date": "2026-11-30 16:31",
      "title": "谁在领跑Micro LED微显示：五条路线上的国内外公司版图",
@@ -1438,23 +1462,11 @@
      "title": "AI新消费赛道密集上新！机构资金加仓16股",
      "url": "http://finance.eastmoney.com/a/202611283942352767.html",
      "media": "数据宝"
-    },
-    {
-     "date": "2026-11-28 06:04",
-     "title": "供需互促激活万千气象 ——广东经济生态观察之五",
-     "url": "http://finance.eastmoney.com/a/202611283942138621.html",
-     "media": "经济日报"
-    },
-    {
-     "date": "2026-11-28 06:04",
-     "title": "在广州“买得舒心”",
-     "url": "http://finance.eastmoney.com/a/202611283942141125.html",
-     "media": "经济日报"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 15,
+    "pos": 16,
     "neg": 0,
     "score": 62.5
    }
@@ -1480,7 +1492,7 @@
      "peg": 1.2402436369675212,
      "drawdown": -56.8,
      "turnover": 4.36,
-     "amtRatio": 0.69,
+     "amtRatio": 0.47,
      "revYoy": 27.517753430515,
      "proYoy": 473.403491007288,
      "proQoq": 5.029614525128,
@@ -1502,8 +1514,8 @@
       "quality": 21.3,
       "supply": 87.4,
       "valuation": 39.9,
-      "crowd": 76.9,
-      "total": 57.6
+      "crowd": 78.9,
+      "total": 57.8
      }
     },
     {
@@ -1521,7 +1533,7 @@
      "peg": null,
      "drawdown": -61.3,
      "turnover": 0.79,
-     "amtRatio": 0.38,
+     "amtRatio": 0.24,
      "revYoy": -2.878339437069,
      "proYoy": -36.63665550332,
      "proQoq": -9.963759932918,
@@ -1562,7 +1574,7 @@
      "peg": null,
      "drawdown": -60.9,
      "turnover": 3.84,
-     "amtRatio": 0.42,
+     "amtRatio": 0.25,
      "revYoy": -23.581659765341,
      "proYoy": -71.316935284769,
      "proQoq": -41.668708800579,
@@ -1603,7 +1615,7 @@
      "peg": null,
      "drawdown": -62.0,
      "turnover": 6.36,
-     "amtRatio": 0.5,
+     "amtRatio": 0.28,
      "revYoy": -32.989525445948,
      "proYoy": -267.04855360897,
      "proQoq": -26.572070678745,
@@ -1644,7 +1656,7 @@
      "peg": 25.950523629503895,
      "drawdown": -52.3,
      "turnover": 5.25,
-     "amtRatio": 0.99,
+     "amtRatio": 0.69,
      "revYoy": 2.860534117759,
      "proYoy": 5.177983776683,
      "proQoq": -10.954895342745,
@@ -1666,8 +1678,8 @@
       "quality": 83.0,
       "supply": 30.6,
       "valuation": 28.0,
-      "crowd": 62.7,
-      "total": 40.8
+      "crowd": 69.2,
+      "total": 41.6
      }
     },
     {
@@ -1684,8 +1696,8 @@
      "psPct": 75.32467532467533,
      "peg": null,
      "drawdown": -65.7,
-     "turnover": 143.81,
-     "amtRatio": 0.59,
+     "turnover": 1.44,
+     "amtRatio": 0.37,
      "revYoy": -27.071329302074,
      "proYoy": -103.238383696454,
      "proQoq": -132.907911835626,
@@ -1707,8 +1719,8 @@
       "quality": 20.7,
       "supply": 6.8,
       "valuation": 28.1,
-      "crowd": 60.0,
-      "total": 20.4
+      "crowd": 97.5,
+      "total": 24.6
      }
     },
     {
@@ -1726,7 +1738,7 @@
      "peg": -0.8045262180585656,
      "drawdown": -58.8,
      "turnover": 2.37,
-     "amtRatio": 0.62,
+     "amtRatio": 0.43,
      "revYoy": 55.629153449603,
      "proYoy": 214.878827525563,
      "proQoq": 56.42273273208,
@@ -1748,7 +1760,7 @@
       "quality": 26.0,
       "supply": 94.0,
       "valuation": 72.1,
-      "crowd": 91.0,
+      "crowd": 91.5,
       "total": 67.6
      }
     },
@@ -1767,7 +1779,7 @@
      "peg": -1.0693160228019942,
      "drawdown": -65.4,
      "turnover": 2.33,
-     "amtRatio": 0.46,
+     "amtRatio": 0.28,
      "revYoy": -0.970096998621,
      "proYoy": 29.031184699407,
      "proQoq": 24.179003551955,
@@ -1799,13 +1811,13 @@
     "quality": 24.5,
     "supply": 31.7,
     "valuation": 34.0,
-    "crowd": 80.3,
-    "total": 33.1,
+    "crowd": 87.7,
+    "total": 34.1,
     "drawdown": -61.1,
     "accel": -0.5,
-    "news": 49.7,
-    "newsDomestic": 57.2,
-    "overseas": 38.6,
+    "news": 52.5,
+    "newsDomestic": 59.6,
+    "overseas": 41.7,
     "industry": null
    },
    "stage": "阶段5 出清/衰退",
@@ -1818,8 +1830,32 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-29 20:10",
+   "overseasAt": "2026-11-30 20:10",
    "news": [
+    {
+     "date": "2026-11-30 20:17",
+     "title": "耗资5009万元！6260亿光模块龙头今日本轮首次回购近10万股|盘后公告集锦",
+     "url": "http://finance.eastmoney.com/a/202611303943087765.html",
+     "media": "财联社"
+    },
+    {
+     "date": "2026-11-30 20:08",
+     "title": "顺灏股份：连续3个交易日收盘价涨幅偏离值累超20%",
+     "url": "http://finance.eastmoney.com/a/202611303943081497.html",
+     "media": "南方财经网"
+    },
+    {
+     "date": "2026-11-30 20:00",
+     "title": "6天4板顺灏股份：参股公司首颗试验星辰光一号01星转入在轨试验服务阶段",
+     "url": "http://finance.eastmoney.com/a/202611303943057329.html",
+     "media": "财联社"
+    },
+    {
+     "date": "2026-11-30 19:24",
+     "title": "中航成飞：目前正按计划推进昊龙货运航天飞机研制生产工作",
+     "url": "http://finance.eastmoney.com/a/202611303943016633.html",
+     "media": "南方财经网"
+    },
     {
      "date": "2026-11-30 16:25",
      "title": "【明日主题前瞻】2028年人形机器人芯片市场规模有望突破4800万美元",
@@ -1879,37 +1915,13 @@
      "title": "商业航天行情持续回暖，卫星ETF富国（563230）盘中强势上涨4.31%",
      "url": "http://stock.eastmoney.com/a/202611303942732456.html",
      "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-11-30 12:48",
-     "title": "碳化硅产业进阶与新应用突围：天岳先进8 英寸衬底放量，重构产业增长逻辑",
-     "url": "http://finance.eastmoney.com/a/202611303942721541.html",
-     "media": "财联社"
-    },
-    {
-     "date": "2026-11-30 12:43",
-     "title": "中美太空算力竞赛打响：马斯克狂发百万颗卫星 中国走另一条路",
-     "url": "http://finance.eastmoney.com/a/202611303942707983.html",
-     "media": "凤凰网科技"
-    },
-    {
-     "date": "2026-11-30 11:19",
-     "title": "中微公司联合澜起科技创立私募，聚焦半导体、泛半导体投资",
-     "url": "http://stock.eastmoney.com/a/202611303942697719.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-11-30 10:53",
-     "title": "航天装备概念强势拉升，商业航天已迈入万亿级赛道|异动情报",
-     "url": "http://finance.eastmoney.com/a/202611303942669444.html",
-     "media": "21世纪经济报道"
     }
    ],
    "newsStats": {
     "count": 30,
     "pos": 13,
-    "neg": 2,
-    "score": 57.2
+    "neg": 1,
+    "score": 59.6
    }
   },
   {
@@ -1933,7 +1945,7 @@
      "peg": 0.005834352712557791,
      "drawdown": -69.0,
      "turnover": 9.77,
-     "amtRatio": 0.72,
+     "amtRatio": 0.38,
      "revYoy": 303.135493438598,
      "proYoy": 1386.13267973896,
      "proQoq": 37.167852970986,
@@ -1955,8 +1967,8 @@
       "quality": 48.5,
       "supply": 60.6,
       "valuation": 89.5,
-      "crowd": 57.4,
-      "total": 69.4
+      "crowd": 60.0,
+      "total": 69.6
      }
     },
     {
@@ -1974,7 +1986,7 @@
      "peg": null,
      "drawdown": -59.4,
      "turnover": 8.07,
-     "amtRatio": 0.59,
+     "amtRatio": 0.46,
      "revYoy": -9.808524150489,
      "proYoy": -8.398069362621,
      "proQoq": -5.841337849677,
@@ -2015,7 +2027,7 @@
      "peg": 8.521428638772157,
      "drawdown": -62.6,
      "turnover": 8.91,
-     "amtRatio": 0.97,
+     "amtRatio": 0.66,
      "revYoy": 3.929646393893,
      "proYoy": 4.742665315076,
      "proQoq": -0.034713438864,
@@ -2037,14 +2049,14 @@
       "quality": 54.2,
       "supply": 59.7,
       "valuation": 42.7,
-      "crowd": 52.1,
-      "total": 44.4
+      "crowd": 58.7,
+      "total": 45.2
      }
     },
     {
      "code": "688300",
      "name": "联瑞新材",
-     "price": 83.19,
+     "price": 91.22,
      "chg": 9.652602476259,
      "mcap": 28635439412.8,
      "pe": 86.04951617,
@@ -2054,9 +2066,9 @@
      "ps": 21.38742866,
      "psPct": 90.72,
      "peg": 4.717456565395467,
-     "drawdown": -60.3,
-     "turnover": 463.44,
-     "amtRatio": 1.13,
+     "drawdown": -56.5,
+     "turnover": 6.1,
+     "amtRatio": 0.72,
      "revYoy": 27.115402346237,
      "proYoy": 18.24065891803,
      "proQoq": 9.822571177293,
@@ -2078,8 +2090,8 @@
       "quality": 48.9,
       "supply": 36.4,
       "valuation": 6.6,
-      "crowd": 48.6,
-      "total": 36.0
+      "crowd": 66.1,
+      "total": 38.0
      }
     },
     {
@@ -2096,8 +2108,8 @@
      "psPct": 6.320541760722348,
      "peg": 0.5663862207615336,
      "drawdown": -49.7,
-     "turnover": 761.97,
-     "amtRatio": 1.06,
+     "turnover": 7.62,
+     "amtRatio": 0.66,
      "revYoy": 173.123269581652,
      "proYoy": 290.505005327938,
      "proQoq": 64.466049270482,
@@ -2119,8 +2131,8 @@
       "quality": 48.3,
       "supply": 77.5,
       "valuation": 67.9,
-      "crowd": 43.9,
-      "total": 71.4
+      "crowd": 54.6,
+      "total": 72.6
      }
     },
     {
@@ -2138,7 +2150,7 @@
      "peg": 0.6674192245427858,
      "drawdown": -45.7,
      "turnover": 7.36,
-     "amtRatio": 0.72,
+     "amtRatio": 0.56,
      "revYoy": 7.964557801667,
      "proYoy": 69.576797584474,
      "proQoq": 14.941420912469,
@@ -2160,8 +2172,8 @@
       "quality": 47.3,
       "supply": 42.8,
       "valuation": 36.5,
-      "crowd": 52.6,
-      "total": 44.7
+      "crowd": 55.1,
+      "total": 45.0
      }
     },
     {
@@ -2178,8 +2190,8 @@
      "psPct": 63.647490820073436,
      "peg": 8.603098287804414,
      "drawdown": -65.1,
-     "turnover": 882.81,
-     "amtRatio": 1.26,
+     "turnover": 8.83,
+     "amtRatio": 0.77,
      "revYoy": 66.947362920393,
      "proYoy": 36.647459321363,
      "proQoq": -3.732240502687,
@@ -2201,8 +2213,8 @@
       "quality": 49.2,
       "supply": 70.8,
       "valuation": 22.3,
-      "crowd": 45.8,
-      "total": 46.2
+      "crowd": 56.3,
+      "total": 47.3
      }
     },
     {
@@ -2220,7 +2232,7 @@
      "peg": 14.319014121109468,
      "drawdown": -37.9,
      "turnover": 2.41,
-     "amtRatio": 1.2,
+     "amtRatio": 1.1,
      "revYoy": 15.258249857717,
      "proYoy": 5.099293068114,
      "proQoq": 1.751731802702,
@@ -2242,8 +2254,8 @@
       "quality": 58.7,
       "supply": 58.1,
       "valuation": 19.0,
-      "crowd": 65.9,
-      "total": 42.9
+      "crowd": 67.9,
+      "total": 43.1
      }
     }
    ],
@@ -2252,29 +2264,41 @@
     "quality": 48.7,
     "supply": 58.9,
     "valuation": 29.4,
-    "crowd": 52.4,
-    "total": 46.1,
-    "drawdown": -59.8,
+    "crowd": 59.2,
+    "total": 46.9,
+    "drawdown": -58.0,
     "accel": -3.7,
-    "news": 49.9,
+    "news": 51.2,
     "newsDomestic": 57.5,
-    "overseas": 38.6,
+    "overseas": 41.7,
     "industry": null
    },
    "stage": "阶段4 杀估值",
    "stageEn": "Stage 4 Valuation De-rating",
    "reasons": [
     "增速二阶导 -4pct",
-    "股价距 2 年高点 -60%"
+    "股价距 2 年高点 -58%"
    ],
    "reasonsEn": [
     "Growth acceleration -4pct",
-    "price -60% from 2-year high"
+    "price -58% from 2-year high"
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-29 20:10",
+   "overseasAt": "2026-11-30 20:10",
    "news": [
+    {
+     "date": "2026-11-30 20:44",
+     "title": "今夜，全线拉升！大资金，抄底",
+     "url": "http://finance.eastmoney.com/a/202611303943129759.html",
+     "media": "券商中国"
+    },
+    {
+     "date": "2026-11-30 20:26",
+     "title": "今夜全线拉升！大资金抄底 AI硬件股集体走高",
+     "url": "http://finance.eastmoney.com/a/202611303943087497.html",
+     "media": "券商中国"
+    },
     {
      "date": "2026-11-30 17:37",
      "title": "2027年中国资产怎么买？五位大咖发声",
@@ -2345,18 +2369,6 @@
      "date": "2026-11-30 15:11",
      "title": "今日涨跌停股分析：233只涨停股、0只跌停股，先进封装概念走强，三佳科技3连板，盛合晶微、长电科技等2连板",
      "url": "http://finance.eastmoney.com/a/202611303942815587.html",
-     "media": "界面新闻"
-    },
-    {
-     "date": "2026-11-30 15:06",
-     "title": "A股收评：大涨日，超4900只个股飘红，三大指数集体收涨，科创综指涨超6%；半导体领涨，HBM、物理AI、先进封装、CPO等概念爆发；银行下跌",
-     "url": "http://stock.eastmoney.com/a/202611303942810374.html",
-     "media": "中新经纬"
-    },
-    {
-     "date": "2026-11-30 15:02",
-     "title": "A股收评：创业板指涨4.02%，全市场超200只个股涨停，华为昇腾、HBM、先进封装等概念走强",
-     "url": "http://stock.eastmoney.com/a/202611303942809250.html",
      "media": "界面新闻"
     }
    ],
