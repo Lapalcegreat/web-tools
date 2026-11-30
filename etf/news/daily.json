@@ -1,10 +1,82 @@
 {
- "updatedAt": "2026-11-29 20:10",
- "score": 38.6,
+ "updatedAt": "2026-11-30 20:10",
+ "score": 41.7,
  "days": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+     "titleZh": "亚马逊推出由人工智能驱动的文字处理软件和电子表格应用程序，向微软发起挑战",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+     "time": "2026-11-30 16:01",
+     "impact": 0.0,
+     "confidence": 0.92,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "other"
+     ]
+    },
+    {
+     "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+     "titleZh": "Nvidia支持的Sakana AI首席执行官表示，基础模型是历史上贬值最快的资产之一",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+     "time": "2026-11-30 15:20",
+     "impact": 0.0,
+     "confidence": 0.66,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [
+      "价格",
+      "官方"
+     ],
+     "categories": [
+      "chip"
+     ]
+    }
+   ],
+   "stats": {
+    "count": 2,
+    "pos": 0,
+    "neg": 0,
+    "avgConf": 0.79,
+    "netImpact": 0.0
+   },
+   "categories": {
+    "other": {
+     "count": 1,
+     "impact": 0.0
+    },
+    "chip": {
+     "count": 1,
+     "impact": 0.0
+    }
+   },
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  },
   {
    "date": "2026-11-29",
    "items": [
+    {
+     "title": "AI data centers are moving into downtown skyscrapers",
+     "titleZh": "人工智能数据中心正在迁入市中心的摩天大楼",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
+     "time": "2026-11-29 20:50",
+     "impact": -0.13,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "capex"
+     ]
+    },
     {
      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
      "titleZh": "OpenAI的新反诉指控苹果“非法向供应商施压”",
@@ -22,20 +94,24 @@
     }
    ],
    "stats": {
-    "count": 1,
+    "count": 2,
     "pos": 0,
     "neg": 0,
     "avgConf": 0.62,
-    "netImpact": 0.0
+    "netImpact": -0.13
    },
    "categories": {
+    "capex": {
+     "count": 1,
+     "impact": -0.13
+    },
     "other": {
      "count": 1,
      "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-28",
@@ -46,7 +122,7 @@
      "source": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
      "time": "2026-11-28 23:22",
-     "impact": -2.33,
+     "impact": -1.86,
      "confidence": 0.7,
      "tier": "trade",
      "direction": "neg",
@@ -61,29 +137,12 @@
      ]
     },
     {
-     "title": "China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes",
-     "titleZh": "中国的人工智能硬件推动正在从 GPU 扩展到其下方的 PCB——随着电路板复杂性的激增，北京正在竞相垄断铜箔和微钻头的市场。",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
-     "time": "2026-11-28 01:00",
-     "impact": 0.16,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [
-      "订单"
-     ],
-     "categories": [
-      "policy"
-     ]
-    },
-    {
      "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
      "titleZh": "FCC批准埃隆·马斯克百万颗卫星“Starmind”轨道数据中心计划",
      "source": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
      "time": "2026-11-28 21:00",
-     "impact": 0.1,
+     "impact": 0.08,
      "confidence": 0.74,
      "tier": "trade",
      "direction": "neu",
@@ -124,32 +183,32 @@
     }
    ],
    "stats": {
-    "count": 5,
+    "count": 4,
     "pos": 0,
     "neg": 1,
-    "avgConf": 0.7,
-    "netImpact": -2.07
+    "avgConf": 0.71,
+    "netImpact": -1.78
    },
    "categories": {
     "capex": {
      "count": 3,
-     "impact": -2.23
+     "impact": -1.78
     },
     "chip": {
      "count": 1,
-     "impact": -2.33
+     "impact": -1.86
     },
     "policy": {
-     "count": 2,
-     "impact": -2.17
+     "count": 1,
+     "impact": -1.86
     },
     "other": {
      "count": 1,
      "impact": 0.0
     }
    },
-   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，54.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 54.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-27",
@@ -160,7 +219,7 @@
      "source": "TechCrunch",
      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
      "time": "2026-11-27 04:03",
-     "impact": -1.26,
+     "impact": -0.86,
      "confidence": 0.7,
      "tier": "trade",
      "direction": "neg",
@@ -195,16 +254,16 @@
     "pos": 0,
     "neg": 1,
     "avgConf": 0.68,
-    "netImpact": -1.26
+    "netImpact": -0.86
    },
    "categories": {
     "chip": {
      "count": 2,
-     "impact": -1.26
+     "impact": -0.86
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-26",
@@ -244,21 +303,6 @@
      ]
     },
     {
-     "title": "FCC approves SpaceX plan to put AI data centers in space",
-     "titleZh": "FCC批准SpaceX的计划，拟在太空中建立人工智能数据中心",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-     "time": "2026-11-26 04:56",
-     "impact": 0.14,
-     "confidence": 0.74,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "capex"
-     ]
-    },
-    {
      "title": "‘Your booth is waiting’: Denny’s welcomes Jensen Huang back as Nvidia CEO",
      "titleZh": "“您的包厢在等着您”：Denny's欢迎Jensen Huang重返Nvidia首席执行官的职位",
      "source": "CNBC Tech",
@@ -292,16 +336,16 @@
     }
    ],
    "stats": {
-    "count": 5,
+    "count": 4,
     "pos": 1,
     "neg": 1,
-    "avgConf": 0.78,
-    "netImpact": 0.48
+    "avgConf": 0.79,
+    "netImpact": 0.34
    },
    "categories": {
     "capex": {
-     "count": 2,
-     "impact": 1.87
+     "count": 1,
+     "impact": 1.73
     },
     "chip": {
      "count": 2,
@@ -316,15 +360,15 @@
      "impact": 0.0
     }
    },
-   "conclusion": "云厂商资本开支/数据中心投入信号偏强；出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，54.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Cloud capex / data-center spending signals are firm Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 54.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "云厂商资本开支/数据中心投入信号偏强；出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Cloud capex / data-center spending signals are firm Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-25",
    "items": [
     {
      "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
-     "titleZh": "为信任和控制而打造：为 Google Workspace 和 Google Cloud 中的下一波 AI 代理提供动力",
+     "titleZh": "",
      "source": "Google Cloud Blog",
      "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
      "time": "2026-11-25 01:00",
@@ -339,72 +383,23 @@
      "categories": [
       "other"
      ]
-    },
-    {
-     "title": "AI debt worries grow as Nvidia rebound masks Big Tech spending squeeze",
-     "titleZh": "随着英伟达股价反弹掩盖了大型科技公司的支出压力，对人工智能债务的担忧日益加剧",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/11/25/ai-debt-big-tech-spending-nvidia.html",
-     "time": "2026-11-25 14:29",
-     "impact": 0.05,
-     "confidence": 0.66,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [
-      "capex",
-      "官方"
-     ],
-     "categories": [
-      "capex",
-      "chip"
-     ]
-    },
-    {
-     "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-     "titleZh": "Jensen Huang的Nvidia回归表明，中美人工智能竞赛不仅仅关乎芯片",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-     "time": "2026-11-25 22:29",
-     "impact": 0.0,
-     "confidence": 0.88,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [
-      "官方"
-     ],
-     "categories": [
-      "chip",
-      "policy"
-     ]
     }
    ],
    "stats": {
-    "count": 3,
+    "count": 1,
     "pos": 0,
     "neg": 0,
-    "avgConf": 0.71,
-    "netImpact": -0.05
+    "avgConf": 0.6,
+    "netImpact": -0.1
    },
    "categories": {
     "other": {
      "count": 1,
      "impact": -0.1
-    },
-    "capex": {
-     "count": 1,
-     "impact": 0.05
-    },
-    "chip": {
-     "count": 2,
-     "impact": 0.05
-    },
-    "policy": {
-     "count": 1,
-     "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-23",
@@ -440,43 +435,65 @@
      "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   }
  ],
  "latest": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
    {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "titleZh": "OpenAI的新反诉指控苹果“非法向供应商施压”",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "time": "2026-11-29 01:46",
+    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+    "titleZh": "亚马逊推出由人工智能驱动的文字处理软件和电子表格应用程序，向微软发起挑战",
+    "source": "CNBC Tech",
+    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+    "time": "2026-11-30 16:01",
     "impact": 0.0,
-    "confidence": 0.62,
-    "tier": "trade",
+    "confidence": 0.92,
+    "tier": "major",
     "direction": "neu",
     "tags": [],
     "categories": [
      "other"
     ]
+   },
+   {
+    "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+    "titleZh": "Nvidia支持的Sakana AI首席执行官表示，基础模型是历史上贬值最快的资产之一",
+    "source": "CNBC Tech",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "time": "2026-11-30 15:20",
+    "impact": 0.0,
+    "confidence": 0.66,
+    "tier": "major",
+    "direction": "neu",
+    "tags": [
+     "价格",
+     "官方"
+    ],
+    "categories": [
+     "chip"
+    ]
    }
   ],
   "stats": {
-   "count": 1,
+   "count": 2,
    "pos": 0,
    "neg": 0,
-   "avgConf": 0.62,
+   "avgConf": 0.79,
    "netImpact": 0.0
   },
   "categories": {
    "other": {
     "count": 1,
     "impact": 0.0
+   },
+   "chip": {
+    "count": 1,
+    "impact": 0.0
    }
   },
-  "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-  "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.2分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+  "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.2). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
  }
 }
