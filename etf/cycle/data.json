@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02 19:07",
+ "updatedAt": "2026-12-02 21:32",
  "themes": [
   {
    "id": "ai",
@@ -219,12 +219,12 @@
     "supply": 32.6,
     "valuation": 46.0,
     "crowd": 59.3,
-    "total": 55.9,
+    "total": 55.0,
     "drawdown": -63.8,
     "accel": -11.2,
-    "news": 59.9,
-    "newsDomestic": 72.0,
-    "overseas": 41.7,
+    "news": 48.9,
+    "newsDomestic": 55.8,
+    "overseas": 38.4,
     "industry": 57.6
    },
    "stage": "阶段4 杀估值",
@@ -245,80 +245,74 @@
     "capacityUtil": 85
    },
    "industry": 57.6,
-   "overseasAt": "2026-11-30 20:10",
+   "overseasAt": "2026-12-02 20:10",
    "news": [
     {
-     "date": "2026-12-02 18:35",
-     "title": "晚报丨“小非农”今晚来袭；巴菲特生前警告：市场越来越像“赌场”；黄仁勋12小时听证会结束，英伟达盘前走低；中东和平希望受挫；韩国正敲定一项史上最大规模年度预算",
-     "url": "http://hk.eastmoney.com/a/202612023945475166.html",
+     "date": "2026-12-02 21:18",
+     "title": "君正股份：目前公司NOR Flash产品仍保持旺盛需求趋势",
+     "url": "http://finance.eastmoney.com/a/202612023945618823.html",
+     "media": "第一财经"
+    },
+    {
+     "date": "2026-12-02 21:18",
+     "title": "全球约半数高端光模块产自这里！苏州光子产业链生态再扩容 这些城市亦“站在光里”",
+     "url": "http://finance.eastmoney.com/a/202612023945619671.html",
+     "media": "科创板日报"
+    },
+    {
+     "date": "2026-12-02 21:14",
+     "title": "美股纳指期货盘前独跌 光通信、存储概念明显回落 | 今夜看点",
+     "url": "http://finance.eastmoney.com/a/202612023945620847.html",
+     "media": "财联社"
+    },
+    {
+     "date": "2026-12-02 21:09",
+     "title": "算力金属赛道景气度向好，企业产能扩张动作频频",
+     "url": "http://finance.eastmoney.com/a/202612023945615525.html",
+     "media": "上海证券报"
+    },
+    {
+     "date": "2026-12-02 20:49",
+     "title": "多家公司宣布扩产，AI算力热潮下，这个材料供不应求了",
+     "url": "http://finance.eastmoney.com/a/202612023945601111.html",
+     "media": "财闻"
+    },
+    {
+     "date": "2026-12-02 20:29",
+     "title": "走出4天3板！PCB巨头兴森科技，提示异动风险",
+     "url": "http://finance.eastmoney.com/a/202612023945580679.html",
+     "media": "每日经济新闻"
+    },
+    {
+     "date": "2026-12-02 20:24",
+     "title": "美股盘前：三大股指期货涨跌不一 10年期美债收益率重回5% “小非农”今晚揭晓",
+     "url": "http://stock.eastmoney.com/a/202612023945597473.html",
      "media": "哈富证券"
     },
     {
-     "date": "2026-12-02 18:32",
-     "title": "富时中国A50指数调整 纳入多只银行股",
-     "url": "http://finance.eastmoney.com/a/202612023945476027.html",
-     "media": "中国证券报"
+     "date": "2026-12-02 20:14",
+     "title": "券商12月金股出炉！药明康德重回榜首，寒武纪被推荐次数增加最多",
+     "url": "http://finance.eastmoney.com/a/202612023945576295.html",
+     "media": "时代周报"
     },
     {
-     "date": "2026-12-02 18:05",
-     "title": "【美股盘前】英伟达跌超2%，听证会书面开场声明披露，黄仁勋否认泄密；伯克希尔跌超1%，巴菲特去世；光通信、存储股下跌，Lumentum、迈威尔跌超7%",
-     "url": "http://finance.eastmoney.com/a/202612023945461068.html",
-     "media": "每日经济新闻"
+     "date": "2026-12-02 19:55",
+     "title": "薄膜铌酸锂迎来产业窗口 人工晶体材料国产化站上新台阶",
+     "url": "http://finance.eastmoney.com/a/202612023945573192.html",
+     "media": "证券时报网"
     },
     {
-     "date": "2026-12-02 17:58",
-     "title": "全球第一梯队的低延迟和经济性，国产算力跨过临界点了？丨行业风口",
-     "url": "http://finance.eastmoney.com/a/202612023945459230.html",
-     "media": "21世纪经济报道"
-    },
-    {
-     "date": "2026-12-02 17:57",
-     "title": "A股股价前十股票 8只收涨",
-     "url": "http://finance.eastmoney.com/a/202612023945480871.html",
-     "media": "证券日报"
-    },
-    {
-     "date": "2026-12-02 17:52",
-     "title": "已回购约8.1亿元！新易盛回购金额已超下限，时间刚一个月",
-     "url": "http://finance.eastmoney.com/a/202612023945455391.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-12-02 17:51",
-     "title": "光模块测试仪等产品是否已开始出货？电科思仪最新回应",
-     "url": "http://finance.eastmoney.com/a/202612023945455185.html",
-     "media": "中国证券报·中证金牛座"
-    },
-    {
-     "date": "2026-12-02 17:15",
-     "title": "上市公司数量排全国第五的苏州“秘籍”",
-     "url": "http://finance.eastmoney.com/a/202612023945428486.html",
-     "media": "海报新闻"
-    },
-    {
-     "date": "2026-12-02 17:12",
-     "title": "美股盘前速递：光通信股大跌，Lumentum跌8.85%；存储芯片板块普跌，闪迪跌5.49%，SK海力士跌2.22%",
-     "url": "http://finance.eastmoney.com/a/202612023945460980.html",
-     "media": "中新经纬"
-    },
-    {
-     "date": "2026-12-02 17:01",
-     "title": "美股光通信股盘前普跌 Lumentum跌9.07%",
-     "url": "http://finance.eastmoney.com/a/202612023945415453.html",
-     "media": "东方财富Choice数据"
-    },
-    {
-     "date": "2026-12-02 16:50",
-     "title": "全球电子协会发布PCB紧缺警报,方邦股份首板丨牛股复盘",
-     "url": "http://finance.eastmoney.com/a/202612023945411082.html",
-     "media": "21世纪经济报道"
+     "date": "2026-12-02 19:54",
+     "title": "德龙激光：光通信光模块加工设备业务已接到持续订单",
+     "url": "http://finance.eastmoney.com/a/202612023945554486.html",
+     "media": "财联社"
     }
    ],
    "newsStats": {
-    "count": 11,
-    "pos": 1,
-    "neg": 0,
-    "score": 72.0
+    "count": 10,
+    "pos": 7,
+    "neg": 5,
+    "score": 55.8
    }
   },
   {
@@ -539,12 +533,12 @@
     "supply": 34.6,
     "valuation": 82.5,
     "crowd": 90.9,
-    "total": 48.2,
+    "total": 48.3,
     "drawdown": -62.1,
     "accel": -10.4,
-    "news": 51.2,
-    "newsDomestic": 57.5,
-    "overseas": 41.7,
+    "news": 52.9,
+    "newsDomestic": 62.5,
+    "overseas": 38.4,
     "industry": null
    },
    "stage": "阶段5 出清/衰退",
@@ -557,98 +551,98 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-30 20:10",
+   "overseasAt": "2026-12-02 20:10",
    "news": [
     {
-     "date": "2026-12-02 18:51",
-     "title": "长安汽车叶沛：车企绝不能把未经验证车型交给市场",
-     "url": "http://finance.eastmoney.com/a/202612023945493336.html",
-     "media": "上海证券报·中国证券网"
-    },
-    {
-     "date": "2026-12-02 18:46",
-     "title": "利好袭来！虚拟电厂市场化政策出台 这些个股或受益",
-     "url": "http://finance.eastmoney.com/a/202612023945483028.html",
-     "media": "数据宝"
-    },
-    {
-     "date": "2026-12-02 18:35",
-     "title": "晚报丨“小非农”今晚来袭；巴菲特生前警告：市场越来越像“赌场”；黄仁勋12小时听证会结束，英伟达盘前走低；中东和平希望受挫；韩国正敲定一项史上最大规模年度预算",
-     "url": "http://hk.eastmoney.com/a/202612023945475166.html",
-     "media": "哈富证券"
-    },
-    {
-     "date": "2026-12-02 18:32",
-     "title": "富时中国A50指数调整 纳入多只银行股",
-     "url": "http://finance.eastmoney.com/a/202612023945476027.html",
-     "media": "中国证券报"
-    },
-    {
-     "date": "2026-12-02 18:32",
-     "title": "彭博新能源财经：储能需求和政策变化推高成本 2026年全球电池组价格将上涨5%",
-     "url": "http://finance.eastmoney.com/a/202612023945482020.html",
-     "media": "上海证券报·中国证券网"
-    },
-    {
-     "date": "2026-12-02 18:29",
-     "title": "连续盈利，蔚来要继续深耕高端纯电市场",
-     "url": "http://finance.eastmoney.com/a/202612023945483468.html",
-     "media": "新京报"
-    },
-    {
-     "date": "2026-12-02 18:27",
-     "title": "冯明远旗下三只产品同月补位共管基金经理 信达澳亚基金主要股东变更已落地",
-     "url": "http://finance.eastmoney.com/a/202612023945478748.html",
-     "media": "深圳商报·读创"
-    },
-    {
-     "date": "2026-12-02 18:21",
-     "title": "从石油到电网，巴菲特的能源投资版图有多大？",
-     "url": "http://finance.eastmoney.com/a/202612023945472034.html",
+     "date": "2026-12-02 21:31",
+     "title": "长城哈弗11月销量89567辆 同比增长19%",
+     "url": "http://finance.eastmoney.com/a/202612023945623962.html",
      "media": "界面新闻"
     },
     {
-     "date": "2026-12-02 18:18",
-     "title": "国投电力在云南武定成立新能源公司",
-     "url": "http://finance.eastmoney.com/a/202612023945466986.html",
-     "media": "人民财讯"
+     "date": "2026-12-02 21:19",
+     "title": "AI赋能求职，加速人岗对接",
+     "url": "http://biz.eastmoney.com/a/202612023945623285.html",
+     "media": "上观新闻"
     },
     {
-     "date": "2026-12-02 18:07",
-     "title": "冲刺！为了盈利，车企想了很多办法",
-     "url": "http://finance.eastmoney.com/a/202612023945462922.html",
-     "media": "中国商报"
+     "date": "2026-12-02 21:19",
+     "title": "从展品走向应用场景，推动数字化赋能",
+     "url": "http://finance.eastmoney.com/a/202612023945622017.html",
+     "media": "上观新闻"
     },
     {
-     "date": "2026-12-02 18:03",
-     "title": "比亚迪发文：我们深表哀悼！",
-     "url": "http://finance.eastmoney.com/a/202612023945471895.html",
-     "media": "湾财ND"
+     "date": "2026-12-02 21:19",
+     "title": "科新机电TCA国产化落地 重型燃机关键辅机补链提速",
+     "url": "http://finance.eastmoney.com/a/202612023945622255.html",
+     "media": "证券时报网"
     },
     {
-     "date": "2026-12-02 17:43",
-     "title": "年底算出货量账：能完成销量目标的新势力车企，可能只剩极氪和零跑",
-     "url": "http://finance.eastmoney.com/a/202612023945454644.html",
+     "date": "2026-12-02 21:15",
+     "title": "比亚迪“鲨鱼洄游”上市 或成国内新能源皮卡市场“压力测试”",
+     "url": "http://finance.eastmoney.com/a/202612023945618773.html",
+     "media": "财联社"
+    },
+    {
+     "date": "2026-12-02 21:14",
+     "title": "巴菲特在中国的“隐秘”版图：从大连刀具厂到DQ冰淇淋",
+     "url": "http://finance.eastmoney.com/a/202612023945619345.html",
+     "media": "时代周报"
+    },
+    {
+     "date": "2026-12-02 21:09",
+     "title": "特种化工国家队来了 兵器系资产率先划转",
+     "url": "http://finance.eastmoney.com/a/202612023945617454.html",
+     "media": "界面新闻"
+    },
+    {
+     "date": "2026-12-02 21:09",
+     "title": "算力金属赛道景气度向好，企业产能扩张动作频频",
+     "url": "http://finance.eastmoney.com/a/202612023945615525.html",
+     "media": "上海证券报"
+    },
+    {
+     "date": "2026-12-02 21:01",
+     "title": "富时中国A50指数季度调整：纳入江苏银行、宁波银行等8股",
+     "url": "http://finance.eastmoney.com/a/202612023945614211.html",
+     "media": "澎湃新闻"
+    },
+    {
+     "date": "2026-12-02 20:49",
+     "title": "传统车企年末冲刺大考：多家年度销量目标完成率超80%，出海成重要支撑，品牌冲高仍存短板",
+     "url": "http://finance.eastmoney.com/a/202612023945601581.html",
+     "media": "每日经济新闻"
+    },
+    {
+     "date": "2026-12-02 20:47",
+     "title": "全球能源市场风浪不断，中国能源保供为何有底气？｜2026经济刻度",
+     "url": "http://finance.eastmoney.com/a/202612023945599019.html",
+     "media": "21世纪经济报道"
+    },
+    {
+     "date": "2026-12-02 20:40",
+     "title": "华能水电87亿元收购集团资产：跨流域整合再推进，在建水电影响回报节奏",
+     "url": "http://finance.eastmoney.com/a/202612023945597752.html",
      "media": "时代财经"
     },
     {
-     "date": "2026-12-02 17:40",
-     "title": "达刚控股亮相bauma CHINA 2026展会",
-     "url": "http://finance.eastmoney.com/a/202612023945459538.html",
-     "media": "中国证券报·中证网"
+     "date": "2026-12-02 20:35",
+     "title": "锂电正极材料企业竞逐高端产能",
+     "url": "http://finance.eastmoney.com/a/202612023945607572.html",
+     "media": "证券日报"
     },
     {
-     "date": "2026-12-02 17:38",
-     "title": "巴菲特与中国的三十年:一箱樱桃可乐、三笔投资与四次慈善午餐",
-     "url": "http://finance.eastmoney.com/a/202612023945450997.html",
-     "media": "每日经济新闻"
+     "date": "2026-12-02 20:34",
+     "title": "富时中国A50等指数调整，涉兆易创新、天孚通信等",
+     "url": "http://finance.eastmoney.com/a/202612023945598647.html",
+     "media": "中新经纬"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 7,
-    "neg": 1,
-    "score": 57.5
+    "pos": 14,
+    "neg": 0,
+    "score": 62.5
    }
   },
   {
@@ -783,7 +777,7 @@
     {
      "code": "002472",
      "name": "双环传动",
-     "price": 41.27,
+     "price": 41.26,
      "chg": -0.024230676036,
      "mcap": 35070904771.92,
      "pe": 27.3325916,
@@ -794,8 +788,8 @@
      "psPct": 55.67999999999999,
      "peg": 11.368867885852248,
      "drawdown": -19.3,
-     "turnover": 4.49,
-     "amtRatio": 1.16,
+     "turnover": 2.6,
+     "amtRatio": 1.14,
      "revYoy": 10.082666089577,
      "proYoy": 2.404161247578,
      "proQoq": 0.951419987885,
@@ -817,8 +811,8 @@
       "quality": 55.7,
       "supply": 43.6,
       "valuation": 44.5,
-      "crowd": 43.5,
-      "total": 42.3
+      "crowd": 54.9,
+      "total": 43.6
      }
     },
     {
@@ -992,12 +986,12 @@
     "supply": 44.7,
     "valuation": 21.0,
     "crowd": 41.0,
-    "total": 36.7,
+    "total": 36.6,
     "drawdown": -30.8,
     "accel": -0.9,
-    "news": 54.2,
+    "news": 52.9,
     "newsDomestic": 62.5,
-    "overseas": 41.7,
+    "overseas": 38.4,
     "industry": null
    },
    "stage": "阶段1 导入期",
@@ -1010,8 +1004,50 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-30 20:10",
+   "overseasAt": "2026-12-02 20:10",
    "news": [
+    {
+     "date": "2026-12-02 21:30",
+     "title": "我国拟制定标准规范人形机器人伦理设计要求",
+     "url": "http://finance.eastmoney.com/a/202612023945624112.html",
+     "media": "新华社"
+    },
+    {
+     "date": "2026-12-02 20:58",
+     "title": "场景先行，补贴在后：青岛科创大走廊的具身智能“试验场”",
+     "url": "http://finance.eastmoney.com/a/202612023945606271.html",
+     "media": "每日经济新闻"
+    },
+    {
+     "date": "2026-12-02 20:52",
+     "title": "实探青岛科创大走廊：一条走廊跑通创新全链条",
+     "url": "http://finance.eastmoney.com/a/202612023945605956.html",
+     "media": "证券时报网"
+    },
+    {
+     "date": "2026-12-02 19:48",
+     "title": "【明日主题前瞻】我国完成Tbps级星地激光通信地面无线实验验证",
+     "url": "http://finance.eastmoney.com/a/202612023945553788.html",
+     "media": "财联社"
+    },
+    {
+     "date": "2026-12-02 19:43",
+     "title": "“眼镜之都”开始研究让眼镜“长出脑子”",
+     "url": "http://finance.eastmoney.com/a/202612023945554832.html",
+     "media": "上观新闻"
+    },
+    {
+     "date": "2026-12-02 19:40",
+     "title": "智元机器人两个月估值涨百亿，港股IPO仍无下文",
+     "url": "http://finance.eastmoney.com/a/202612023945553117.html",
+     "media": "中新经纬"
+    },
+    {
+     "date": "2026-12-02 18:34",
+     "title": "打通化工实验室数据追溯链路 浙江人形NAVIAI完成成套实验作业",
+     "url": "http://finance.eastmoney.com/a/202612023945502464.html",
+     "media": "证券日报"
+    },
     {
      "date": "2026-12-02 18:05",
      "title": "天创股份回应“有报道称公司拥有美国Drake高精度螺纹磨床资源”：不属实",
@@ -1053,53 +1089,11 @@
      "title": "今日投资舆情热点",
      "url": "http://finance.eastmoney.com/a/202612023945340873.html",
      "media": "财联社"
-    },
-    {
-     "date": "2026-12-02 15:29",
-     "title": "多只宽基ETF放量拉升 “华”字辈多股涨停！二者提示同一件事",
-     "url": "http://finance.eastmoney.com/a/202612023945322712.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-12-02 15:26",
-     "title": "对话雅化集团总裁孟岩：氢氧化锂期货如何重塑行业生态？",
-     "url": "http://finance.eastmoney.com/a/202612023945323232.html",
-     "media": "期货日报"
-    },
-    {
-     "date": "2026-12-02 15:23",
-     "title": "多只宽基ETF放量拉升，“华”字辈多股涨停！二者提示同一件事",
-     "url": "http://finance.eastmoney.com/a/202612023945323495.html",
-     "media": "ETF风向标"
-    },
-    {
-     "date": "2026-12-02 15:05",
-     "title": "收评：科创50指数震荡反弹涨近2% 算力芯片、华为算力概念股集体走强",
-     "url": "http://finance.eastmoney.com/a/202612023945307836.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-12-02 15:04",
-     "title": "A股收评：科创50指数震荡反弹涨近2% 算力芯片、华为算力概念股集体走强",
-     "url": "http://finance.eastmoney.com/a/202612023945316374.html",
-     "media": "南方财经网"
-    },
-    {
-     "date": "2026-12-02 15:02",
-     "title": "收评：科创50指数震荡反弹涨近2% 算力芯片、华为算力概念股集体走强",
-     "url": "http://finance.eastmoney.com/a/202612023945311372.html",
-     "media": "财联社"
-    },
-    {
-     "date": "2026-12-02 14:55",
-     "title": "10月中国新能源重卡市场渗透率达57%；小鹏汽车注册“小铁”商标 | 汽车早参",
-     "url": "http://finance.eastmoney.com/a/202612023945302837.html",
-     "media": "每日经济新闻"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 8,
+    "pos": 7,
     "neg": 0,
     "score": 62.5
    }
@@ -1363,12 +1357,12 @@
     "supply": 38.6,
     "valuation": 71.2,
     "crowd": 53.5,
-    "total": 54.1,
+    "total": 54.0,
     "drawdown": -46.6,
     "accel": -0.6,
-    "news": 54.5,
+    "news": 53.2,
     "newsDomestic": 63.0,
-    "overseas": 41.7,
+    "overseas": 38.4,
     "industry": null
    },
    "stage": "阶段4 杀估值",
@@ -1383,8 +1377,14 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-30 20:10",
+   "overseasAt": "2026-12-02 20:10",
    "news": [
+    {
+     "date": "2026-12-02 19:43",
+     "title": "“眼镜之都”开始研究让眼镜“长出脑子”",
+     "url": "http://finance.eastmoney.com/a/202612023945554832.html",
+     "media": "上观新闻"
+    },
     {
      "date": "2026-12-02 17:35",
      "title": "国际消费电子展即将举办,AI驱动新品类扩容,这些概念股频获调研",
@@ -1462,12 +1462,6 @@
      "title": "【调研快报】佰维存储接待Mirae等9家机构调研",
      "url": "http://stock.eastmoney.com/a/202612013944036331.html",
      "media": "东方财富Choice数据"
-    },
-    {
-     "date": "2026-12-01 12:58",
-     "title": "考生利用AI作弊现象在韩国催生新商机",
-     "url": "http://finance.eastmoney.com/a/202612013943955274.html",
-     "media": "新华社"
     }
    ],
    "newsStats": {
@@ -1818,12 +1812,12 @@
     "supply": 31.7,
     "valuation": 33.0,
     "crowd": 86.3,
-    "total": 33.9,
+    "total": 33.8,
     "drawdown": -61.0,
     "accel": -0.5,
-    "news": 54.2,
+    "news": 52.9,
     "newsDomestic": 62.5,
-    "overseas": 41.7,
+    "overseas": 38.4,
     "industry": null
    },
    "stage": "阶段5 出清/衰退",
@@ -1836,8 +1830,14 @@
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-30 20:10",
+   "overseasAt": "2026-12-02 20:10",
    "news": [
+    {
+     "date": "2026-12-02 21:00",
+     "title": "12月2日东方财富财经晚报（附新闻联播）",
+     "url": "http://finance.eastmoney.com/a/202612023945580180.html",
+     "media": "东方财富研究中心"
+    },
     {
      "date": "2026-12-02 18:20",
      "title": "英伟达联合SpaceX布局太空算力！相关概念股梳理",
@@ -1915,12 +1915,6 @@
      "title": "A股收评：科创50指数震荡收涨1.9%，算力芯片概念股午后活跃",
      "url": "http://finance.eastmoney.com/a/202612023945311752.html",
      "media": "财闻"
-    },
-    {
-     "date": "2026-12-02 15:03",
-     "title": "A股收评：沪指涨0.4%，创业板指涨0.62%，华为昇腾、网络安全、商业航天等概念走强",
-     "url": "http://stock.eastmoney.com/a/202612023945313012.html",
-     "media": "界面新闻"
     }
    ],
    "newsStats": {
@@ -2062,7 +2056,7 @@
     {
      "code": "688300",
      "name": "联瑞新材",
-     "price": 87.91,
+     "price": 90.88,
      "chg": 3.378455238312,
      "mcap": 28528707891.2,
      "pe": 85.72878787,
@@ -2072,9 +2066,9 @@
      "ps": 21.30771231,
      "psPct": 90.64,
      "peg": 4.6998734122077845,
-     "drawdown": -58.1,
-     "turnover": 371.47,
-     "amtRatio": 1.18,
+     "drawdown": -56.7,
+     "turnover": 360.74,
+     "amtRatio": 1.17,
      "revYoy": 27.115402346237,
      "proYoy": 18.24065891803,
      "proQoq": 9.822571177293,
@@ -2096,8 +2090,8 @@
       "quality": 48.9,
       "supply": 36.4,
       "valuation": 6.8,
-      "crowd": 46.3,
-      "total": 35.8
+      "crowd": 45.9,
+      "total": 35.7
      }
     },
     {
@@ -2271,28 +2265,34 @@
     "supply": 58.9,
     "valuation": 26.7,
     "crowd": 52.1,
-    "total": 45.6,
-    "drawdown": -58.7,
+    "total": 45.3,
+    "drawdown": -58.0,
     "accel": -3.7,
-    "news": 50.5,
-    "newsDomestic": 56.4,
-    "overseas": 41.7,
+    "news": 48.2,
+    "newsDomestic": 54.8,
+    "overseas": 38.4,
     "industry": null
    },
    "stage": "阶段4 杀估值",
    "stageEn": "Stage 4 Valuation De-rating",
    "reasons": [
     "增速二阶导 -4pct",
-    "股价距 2 年高点 -59%"
+    "股价距 2 年高点 -58%"
    ],
    "reasonsEn": [
     "Growth acceleration -4pct",
-    "price -59% from 2-year high"
+    "price -58% from 2-year high"
    ],
    "inputs": {},
    "industry": null,
-   "overseasAt": "2026-11-30 20:10",
+   "overseasAt": "2026-12-02 20:10",
    "news": [
+    {
+     "date": "2026-12-02 20:20",
+     "title": "连续三天成交额超400亿元！中韩半导体ETF持续放量",
+     "url": "http://stock.eastmoney.com/a/202612023945579794.html",
+     "media": "券商中国"
+    },
     {
      "date": "2026-12-02 18:28",
      "title": "华勤技术拟定增募资不超50亿元 不到半个月股价涨近20%",
@@ -2370,19 +2370,13 @@
      "title": "美光接近退出移动 NAND 市场，去年已停止未来产品开发",
      "url": "http://finance.eastmoney.com/a/202612023945188040.html",
      "media": "IT之家"
-    },
-    {
-     "date": "2026-12-02 10:52",
-     "title": "科创芯片ETF汇添富（588750）高度聚焦高纯度芯片，国产芯片优先使用！算力产业迎发展机遇",
-     "url": "http://stock.eastmoney.com/a/202612023945301941.html",
-     "media": "21世纪经济报道"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 28,
-    "neg": 5,
-    "score": 56.4
+    "pos": 25,
+    "neg": 6,
+    "score": 54.8
    }
   }
  ]
