@@ -1,47 +1,64 @@
 {
- "updatedAt": "2026-11-30 20:10",
- "score": 41.7,
+ "updatedAt": "2026-12-02 20:10",
+ "score": 38.4,
  "stats": {
-  "count": 17,
-  "high": 4,
-  "low": 13,
-  "pos": 1,
+  "count": 28,
+  "high": 6,
+  "low": 22,
+  "pos": 3,
   "neg": 3,
-  "sources": 5,
+  "sources": 8,
   "official": 11,
   "officialImpact": 0
  },
  "items": [
   {
-   "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-   "source": "Tom's Hardware",
-   "tier": "trade",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-   "time": "2026-11-28 23:22",
-   "ageH": 44.8,
-   "impact": -1.86,
-   "confidence": 0.7,
+   "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+   "source": "CNBC Tech",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+   "time": "2026-12-02 12:20",
+   "ageH": 7.8,
+   "impact": -3.22,
+   "confidence": 0.8,
    "tags": [
-    "监管",
-    "官方"
+    "监管"
    ],
    "sources": [
-    "Tom's Hardware"
+    "CNBC Tech"
    ],
    "multiSource": false,
-   "official": true,
    "direction": "neg",
    "status": "high"
   },
   {
-   "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
+   "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
    "source": "CNBC Tech",
    "tier": "major",
-   "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-   "time": "2026-11-26 10:35",
-   "ageH": 105.6,
-   "impact": 1.73,
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+   "time": "2026-12-01 00:01",
+   "ageH": 44.1,
+   "impact": -2.55,
    "confidence": 0.8,
+   "tags": [
+    "监管"
+   ],
+   "sources": [
+    "CNBC Tech"
+   ],
+   "multiSource": false,
+   "direction": "neg",
+   "status": "high"
+  },
+  {
+   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+   "source": "CNBC Tech",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+   "time": "2026-12-02 07:53",
+   "ageH": 12.3,
+   "impact": 1.38,
+   "confidence": 0.92,
    "tags": [],
    "sources": [
     "CNBC Tech"
@@ -51,56 +68,102 @@
    "status": "high"
   },
   {
-   "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
-   "source": "CNBC Tech",
-   "tier": "major",
-   "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
-   "time": "2026-11-26 01:28",
-   "ageH": 114.7,
-   "impact": -1.39,
-   "confidence": 0.88,
+   "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
+   "source": "Light Reading",
+   "tier": "trade",
+   "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
+   "time": "2026-11-30 22:00",
+   "ageH": 46.2,
+   "impact": 0.86,
+   "confidence": 0.62,
    "tags": [
-    "监管",
-    "官方"
+    "技术"
    ],
    "sources": [
-    "CNBC Tech"
+    "Light Reading"
    ],
    "multiSource": false,
-   "official": true,
-   "direction": "neg",
-   "status": "high"
+   "direction": "pos",
+   "status": "ok"
   },
   {
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "source": "TechCrunch",
+   "title": "Google continues Belgium AI data center construction without a permit; authorities order halt",
+   "source": "Tom's Hardware",
    "tier": "trade",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "time": "2026-11-27 04:03",
-   "ageH": 88.1,
-   "impact": -0.86,
-   "confidence": 0.7,
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland",
+   "time": "2026-11-30 21:25",
+   "ageH": 46.7,
+   "impact": 0.73,
+   "confidence": 0.62,
    "tags": [
-    "订单",
-    "官方"
+    "订单"
    ],
    "sources": [
-    "TechCrunch"
+    "Tom's Hardware"
    ],
    "multiSource": false,
-   "official": true,
+   "direction": "pos",
+   "status": "ok"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+   "source": "CNBC AI",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "time": "2026-12-02 11:32",
+   "ageH": 8.6,
+   "impact": -0.52,
+   "confidence": 0.8,
+   "tags": [
+    "监管"
+   ],
+   "sources": [
+    "CNBC AI"
+   ],
+   "multiSource": false,
    "direction": "neg",
    "status": "high"
   }
  ],
  "pending": [
   {
-   "title": "AI data centers are moving into downtown skyscrapers",
+   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "time": "2026-12-02 19:34",
+   "impact": -0.31,
+   "confidence": 0.8,
+   "tags": [
+    "监管"
+   ]
+  },
+  {
+   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+   "time": "2026-12-01 18:00",
+   "impact": 0.18,
+   "confidence": 0.4,
+   "tags": [
+    "订单"
+   ]
+  },
+  {
+   "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
    "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
-   "time": "2026-11-29 20:50",
-   "impact": -0.13,
+   "url": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
+   "time": "2026-12-01 00:45",
+   "impact": 0.1,
    "confidence": 0.62,
+   "tags": []
+  },
+  {
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "time": "2026-12-02 02:00",
+   "impact": 0.1,
+   "confidence": 0.4,
    "tags": []
   },
   {
@@ -108,101 +171,92 @@
    "source": "Google Cloud Blog",
    "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
    "time": "2026-11-25 01:00",
-   "impact": -0.1,
-   "confidence": 0.6,
+   "impact": -0.07,
+   "confidence": 0.52,
    "tags": [
-    "监管",
-    "官方"
+    "监管"
    ]
   },
   {
-   "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-   "time": "2026-11-28 21:00",
-   "impact": 0.08,
-   "confidence": 0.74,
+   "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
+   "time": "2026-12-02 19:31",
+   "impact": 0.04,
+   "confidence": 0.8,
+   "tags": [
+    "价格"
+   ]
+  },
+  {
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "time": "2026-12-02 02:59",
+   "impact": 0.02,
+   "confidence": 0.62,
    "tags": []
   },
   {
    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-   "time": "2026-11-30 16:01",
+   "time": "2026-12-01 07:39",
    "impact": 0.0,
    "confidence": 0.92,
    "tags": []
   },
   {
-   "title": "AI data center boom strains construction labor across the U.S.",
+   "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
    "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-   "time": "2026-11-28 22:00",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+   "time": "2026-12-01 21:12",
    "impact": 0.0,
    "confidence": 0.8,
    "tags": []
   },
   {
-   "title": "‘Your booth is waiting’: Denny’s welcomes Jensen Huang back as Nvidia CEO",
+   "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
    "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html",
-   "time": "2026-11-26 11:13",
+   "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+   "time": "2026-11-30 19:54",
    "impact": 0.0,
-   "confidence": 0.88,
-   "tags": [
-    "官方"
-   ]
-  },
-  {
-   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "time": "2026-11-29 01:46",
-   "impact": 0.0,
-   "confidence": 0.62,
+   "confidence": 0.8,
    "tags": []
-  },
-  {
-   "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-   "time": "2026-11-28 22:00",
-   "impact": 0.0,
-   "confidence": 0.62,
-   "tags": []
-  },
-  {
-   "title": "Nokia tie-up with Nvidia on AI-RAN gets warning from Orange CTO",
-   "source": "Light Reading",
-   "url": "https://www.lightreading.com/5g/nokia-tie-up-with-nvidia-on-ai-ran-gets-warning-from-orange-cto",
-   "time": "2026-11-23 16:30",
-   "impact": 0.0,
-   "confidence": 0.7,
-   "tags": [
-    "官方"
-   ]
-  },
-  {
-   "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-   "time": "2026-11-30 15:20",
-   "impact": 0.0,
-   "confidence": 0.66,
-   "tags": [
-    "价格",
-    "官方"
-   ]
   }
  ],
  "primary": [
+  {
+   "company": "Marvell",
+   "form": "10-Q",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+   "title": "FORM 10-Q",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
+   "company": "Marvell",
+   "form": "8-K",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+   "title": "FORM 8-K",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
   {
    "company": "TSMC",
    "form": "6-K",
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
    "title": "6-K",
-   "age": 5,
+   "age": 7,
    "items": [],
    "labels": [],
    "signal": "",
@@ -214,7 +268,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
    "title": "6-K",
-   "age": 5,
+   "age": 7,
    "items": [],
    "labels": [],
    "signal": "",
@@ -226,7 +280,7 @@
    "date": "2026-11-24",
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
    "title": "8-K",
-   "age": 6,
+   "age": 8,
    "items": [],
    "labels": [],
    "signal": "",
@@ -238,7 +292,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
    "title": "8-K",
-   "age": 7,
+   "age": 9,
    "items": [],
    "labels": [],
    "signal": "",
@@ -250,7 +304,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
    "title": "8-K",
-   "age": 7,
+   "age": 9,
    "items": [],
    "labels": [],
    "signal": "",
@@ -262,7 +316,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm",
    "title": "8-K",
-   "age": 7,
+   "age": 9,
    "items": [],
    "labels": [],
    "signal": "",
@@ -274,7 +328,7 @@
    "date": "2026-11-20",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526470356/d349041d8k.htm",
    "title": "8-K",
-   "age": 10,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
@@ -286,7 +340,7 @@
    "date": "2026-11-20",
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
    "title": "8-K",
-   "age": 10,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
@@ -298,31 +352,7 @@
    "date": "2026-11-19",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
    "title": "8-K",
-   "age": 11,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "NVIDIA",
-   "form": "8-K",
-   "date": "2026-11-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
-   "title": "8-K",
    "age": 13,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "AMD",
-   "form": "8-K/A",
-   "date": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
-   "title": "8-K/A",
-   "age": 14,
    "items": [],
    "labels": [],
    "signal": "",
