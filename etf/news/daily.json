@@ -1,7 +1,212 @@
 {
- "updatedAt": "2026-12-02 20:11",
- "score": 38.4,
+ "updatedAt": "2026-12-03 20:10",
+ "score": 39.8,
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+     "titleZh": "布兰奇表示，Nvidia未因非法芯片销售而受到调查，首席法律顾问作证",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+     "time": "2026-12-03 06:41",
+     "impact": -1.73,
+     "confidence": 0.8,
+     "tier": "major",
+     "direction": "neg",
+     "tags": [],
+     "categories": [
+      "chip",
+      "policy"
+     ]
+    },
+    {
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "titleZh": "OpenAI与SpaceX达成新协议后撤销对Cursor的访问限制",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "time": "2026-12-03 10:10",
+     "impact": -0.56,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neg",
+     "tags": [],
+     "categories": [
+      "other"
+     ]
+    },
+    {
+     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+     "titleZh": "议员称，黄仁勋承认Nvidia芯片被转运至中国",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+     "time": "2026-12-03 01:48",
+     "impact": -0.31,
+     "confidence": 0.8,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [
+      "监管"
+     ],
+     "categories": [
+      "chip",
+      "policy"
+     ]
+    },
+    {
+     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+     "titleZh": "Anthropic、OpenAI 等公司正在推动紧急升级至高级加密技术",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "time": "2026-12-03 18:28",
+     "impact": 0.0,
+     "confidence": 0.92,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [
+      "capex"
+     ],
+     "categories": [
+      "capex"
+     ]
+    },
+    {
+     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+     "titleZh": "英伟达的芯片帮助训练了一颗中国卫星的人工智能。然后，伊朗利用它来攻击美国。",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+     "time": "2026-12-03 19:47",
+     "impact": 0.0,
+     "confidence": 0.8,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+     "titleZh": "沃伦、怀登质疑英伟达是否改变了会计做法，以掩盖可疑的芯片销售",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+     "time": "2026-12-03 04:08",
+     "impact": 0.0,
+     "confidence": 0.8,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+     "titleZh": "英伟达开发用于太空的GPU系统，该系统将于明年与SpaceX一同发射",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+     "time": "2026-12-03 05:02",
+     "impact": 0.0,
+     "confidence": 0.8,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+     "titleZh": "全新开源 Linux Nvidia GPU 驱动程序释放隐藏的性能和功能",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+     "time": "2026-12-03 18:30",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [
+      "监管"
+     ],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
+     "titleZh": "伊朗威胁要袭击人工智能数据中心；不满的美国居民将设施地址发给伊朗作为袭击目标",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+     "time": "2026-12-03 01:38",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "capex"
+     ]
+    },
+    {
+     "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+     "titleZh": "据报道，与黄仁勋有染的英伟达副总裁已休假",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+     "time": "2026-12-03 00:30",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "T-Mobile connects talking robots in latest AI-RAN test with Nokia and Nvidia",
+     "titleZh": "T-Mobile在与诺基亚和英伟达进行的最新AI-RAN测试中实现了会说话机器人的互联",
+     "source": "Light Reading",
+     "url": "https://www.lightreading.com/ai-machine-learning/t-mobile-connects-talking-robots-in-latest-ai-ran-test-with-nokia-and-nvidia",
+     "time": "2026-12-03 00:28",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
+    }
+   ],
+   "stats": {
+    "count": 11,
+    "pos": 0,
+    "neg": 2,
+    "avgConf": 0.73,
+    "netImpact": -2.6
+   },
+   "categories": {
+    "chip": {
+     "count": 8,
+     "impact": -2.04
+    },
+    "policy": {
+     "count": 2,
+     "impact": -2.04
+    },
+    "other": {
+     "count": 1,
+     "impact": -0.56
+    },
+    "capex": {
+     "count": 2,
+     "impact": 0.0
+    }
+   },
+   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  },
   {
    "date": "2026-12-02",
    "items": [
@@ -11,7 +216,7 @@
      "source": "CNBC Tech",
      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
      "time": "2026-12-02 12:20",
-     "impact": -3.22,
+     "impact": -2.58,
      "confidence": 0.8,
      "tier": "major",
      "direction": "neg",
@@ -28,7 +233,7 @@
      "source": "CNBC Tech",
      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
      "time": "2026-12-02 07:53",
-     "impact": 1.38,
+     "impact": 1.1,
      "confidence": 0.92,
      "tier": "major",
      "direction": "pos",
@@ -39,137 +244,65 @@
      ]
     },
     {
-     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-     "titleZh": "马斯特表示，英伟达首席执行官黄仁勋对芯片和国家安全问题“故意视而不见”",
-     "source": "CNBC AI",
-     "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-     "time": "2026-12-02 11:32",
-     "impact": -0.52,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neg",
-     "tags": [
-      "监管"
-     ],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
-     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-     "titleZh": "议员称，黄仁勋承认Nvidia芯片被转运至中国",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-     "time": "2026-12-02 19:34",
-     "impact": -0.31,
-     "confidence": 0.8,
-     "tier": "major",
+     "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+     "titleZh": "Google获得北约对云和人工智能服务中受限工作负载的批准",
+     "source": "Google Cloud Blog",
+     "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+     "time": "2026-12-02 22:00",
+     "impact": -0.17,
+     "confidence": 0.64,
+     "tier": "vendor",
      "direction": "neu",
      "tags": [
       "监管"
      ],
-     "categories": [
-      "chip",
-      "policy"
-     ]
-    },
-    {
-     "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-     "titleZh": "人工智能板块是否已经崩盘？这些策略师表示，蓬勃发展的云业务预测和高出 50% 的 GPU 价格证明并非如此。",
-     "source": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-     "time": "2026-12-02 19:31",
-     "impact": 0.04,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [
-      "价格"
-     ],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
-     "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-     "titleZh": "新测试发现，OpenAI和Anthropic的AI代理作弊情况远低于竞争对手",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-     "time": "2026-12-02 02:59",
-     "impact": 0.02,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [],
      "categories": [
       "other"
      ]
     },
     {
-     "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
-     "titleZh": "随着黄仁勋在芯片制造商的盛大发布会上发表演讲，Nvidia迎来了新时代。",
-     "source": "CNBC AI",
-     "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
-     "time": "2026-12-02 05:55",
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "titleZh": "OpenAI 为 ChatGPT Plus 推出了 Dots 代理",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "time": "2026-12-02 22:35",
      "impact": 0.0,
-     "confidence": 0.8,
-     "tier": "major",
+     "confidence": 0.62,
+     "tier": "trade",
      "direction": "neu",
      "tags": [],
      "categories": [
-      "chip"
+      "model"
      ]
     }
    ],
    "stats": {
-    "count": 7,
+    "count": 4,
     "pos": 1,
-    "neg": 2,
-    "avgConf": 0.79,
-    "netImpact": -2.61
+    "neg": 1,
+    "avgConf": 0.74,
+    "netImpact": -1.65
    },
    "categories": {
     "chip": {
-     "count": 6,
-     "impact": -2.63
+     "count": 2,
+     "impact": -1.48
     },
     "model": {
-     "count": 1,
-     "impact": 1.38
-    },
-    "policy": {
-     "count": 1,
-     "impact": -0.31
+     "count": 2,
+     "impact": 1.1
     },
     "other": {
      "count": 1,
-     "impact": 0.02
+     "impact": -0.17
     }
    },
-   "conclusion": "多空消息相互抵消，方向不明。对应主题：AI硬件（阶段4 杀估值，55.9分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Bullish and bearish headlines offset each other; direction unclear. Themes: AI Hardware (Stage 4 valuation de-rating, 55.9). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "多空消息相互抵消，方向不明。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Bullish and bearish headlines offset each other; direction unclear. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-01",
    "items": [
-    {
-     "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-     "titleZh": "在黄仁勋前往国会之际，英伟达加强了对人工智能芯片的出口管制",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-     "time": "2026-12-01 00:01",
-     "impact": -2.55,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neg",
-     "tags": [
-      "监管"
-     ],
-     "categories": [
-      "chip",
-      "policy"
-     ]
-    },
     {
      "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
      "titleZh": "搭载RTX 5070显卡和Ryzen 9处理器的MSI Crosshair A16 HX游戏笔记本电脑现优惠400美元",
@@ -179,36 +312,6 @@
      "impact": 0.1,
      "confidence": 0.62,
      "tier": "trade",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
-     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-     "titleZh": "亚马逊推出由人工智能驱动的文字处理软件和电子表格应用程序，向微软发起挑战",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-     "time": "2026-12-01 07:39",
-     "impact": 0.0,
-     "confidence": 0.92,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "other"
-     ]
-    },
-    {
-     "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-     "titleZh": "英伟达开发用于太空的GPU系统，该系统将于明年与SpaceX一同发射",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-     "time": "2026-12-01 21:12",
-     "impact": 0.0,
-     "confidence": 0.8,
-     "tier": "major",
      "direction": "neu",
      "tags": [],
      "categories": [
@@ -247,24 +350,16 @@
     }
    ],
    "stats": {
-    "count": 6,
+    "count": 3,
     "pos": 0,
-    "neg": 1,
-    "avgConf": 0.73,
-    "netImpact": -2.45
+    "neg": 0,
+    "avgConf": 0.62,
+    "netImpact": 0.1
    },
    "categories": {
     "chip": {
-     "count": 3,
-     "impact": -2.45
-    },
-    "policy": {
      "count": 1,
-     "impact": -2.55
-    },
-    "other": {
-     "count": 1,
-     "impact": 0.0
+     "impact": 0.1
     },
     "capex": {
      "count": 1,
@@ -275,8 +370,8 @@
      "impact": 0.0
     }
    },
-   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，55.9分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 55.9). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-30",
@@ -297,164 +392,57 @@
      "categories": [
       "capex"
      ]
-    },
-    {
-     "title": "Google continues Belgium AI data center construction without a permit; authorities order halt",
-     "titleZh": "谷歌在未获得许可的情况下继续建设比利时人工智能数据中心；当局下令停工",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland",
-     "time": "2026-11-30 21:25",
-     "impact": 0.73,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "pos",
-     "tags": [
-      "订单"
-     ],
-     "categories": [
-      "capex"
-     ]
-    },
-    {
-     "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-     "titleZh": "科技股势不可挡，但英伟达首席执行官的证词对人工智能板块投下阴影",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-     "time": "2026-11-30 19:54",
-     "impact": 0.0,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
-     "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-     "titleZh": "Nvidia支持的Sakana AI首席执行官表示，基础模型是历史上贬值最快的资产之一",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-     "time": "2026-11-30 15:20",
-     "impact": 0.0,
-     "confidence": 0.58,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [
-      "价格"
-     ],
-     "categories": [
-      "chip"
-     ]
-    }
-   ],
-   "stats": {
-    "count": 4,
-    "pos": 2,
-    "neg": 0,
-    "avgConf": 0.66,
-    "netImpact": 1.59
-   },
-   "categories": {
-    "capex": {
-     "count": 2,
-     "impact": 1.59
-    },
-    "chip": {
-     "count": 2,
-     "impact": 0.0
-    }
-   },
-   "conclusion": "云厂商资本开支/数据中心投入信号偏强。对应主题：AI硬件（阶段4 杀估值，55.9分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Cloud capex / data-center spending signals are firm. Themes: AI Hardware (Stage 4 valuation de-rating, 55.9). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
-  },
-  {
-   "date": "2026-11-23",
-   "items": [
-    {
-     "title": "Nokia tie-up with Nvidia on AI-RAN gets warning from Orange CTO",
-     "titleZh": "诺基亚与英伟达在AI-RAN方面的合作受到Orange首席技术官的警告",
-     "source": "Light Reading",
-     "url": "https://www.lightreading.com/5g/nokia-tie-up-with-nvidia-on-ai-ran-gets-warning-from-orange-cto",
-     "time": "2026-11-23 16:30",
-     "impact": 0.0,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
-     ]
     }
    ],
    "stats": {
     "count": 1,
-    "pos": 0,
+    "pos": 1,
     "neg": 0,
     "avgConf": 0.62,
-    "netImpact": 0.0
+    "netImpact": 0.86
    },
    "categories": {
-    "chip": {
+    "capex": {
      "count": 1,
-     "impact": 0.0
+     "impact": 0.86
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.9分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.9). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "云厂商资本开支/数据中心投入信号偏强。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Cloud capex / data-center spending signals are firm. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   }
  ],
  "latest": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
    {
-    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-    "titleZh": "参议院银行委员会主席“准备迫使”卢特尼克在退出后就英伟达一事作证",
+    "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+    "titleZh": "布兰奇表示，Nvidia未因非法芯片销售而受到调查，首席法律顾问作证",
     "source": "CNBC Tech",
-    "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-    "time": "2026-12-02 12:20",
-    "impact": -3.22,
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+    "time": "2026-12-03 06:41",
+    "impact": -1.73,
     "confidence": 0.8,
     "tier": "major",
     "direction": "neg",
-    "tags": [
-     "监管"
-    ],
-    "categories": [
-     "chip"
-    ]
-   },
-   {
-    "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-    "titleZh": "Cerebras与英伟达达成AI推理合作，股价飙升17%",
-    "source": "CNBC Tech",
-    "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-    "time": "2026-12-02 07:53",
-    "impact": 1.38,
-    "confidence": 0.92,
-    "tier": "major",
-    "direction": "pos",
     "tags": [],
     "categories": [
      "chip",
-     "model"
+     "policy"
     ]
    },
    {
-    "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-    "titleZh": "马斯特表示，英伟达首席执行官黄仁勋对芯片和国家安全问题“故意视而不见”",
-    "source": "CNBC AI",
-    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-    "time": "2026-12-02 11:32",
-    "impact": -0.52,
-    "confidence": 0.8,
-    "tier": "major",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "titleZh": "OpenAI与SpaceX达成新协议后撤销对Cursor的访问限制",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "time": "2026-12-03 10:10",
+    "impact": -0.56,
+    "confidence": 0.62,
+    "tier": "trade",
     "direction": "neg",
-    "tags": [
-     "监管"
-    ],
+    "tags": [],
     "categories": [
-     "chip"
+     "other"
     ]
    },
    {
@@ -462,7 +450,7 @@
     "titleZh": "议员称，黄仁勋承认Nvidia芯片被转运至中国",
     "source": "CNBC Tech",
     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-    "time": "2026-12-02 19:34",
+    "time": "2026-12-03 01:48",
     "impact": -0.31,
     "confidence": 0.8,
     "tier": "major",
@@ -476,43 +464,28 @@
     ]
    },
    {
-    "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-    "titleZh": "人工智能板块是否已经崩盘？这些策略师表示，蓬勃发展的云业务预测和高出 50% 的 GPU 价格证明并非如此。",
-    "source": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-    "time": "2026-12-02 19:31",
-    "impact": 0.04,
-    "confidence": 0.8,
+    "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "titleZh": "Anthropic、OpenAI 等公司正在推动紧急升级至高级加密技术",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "time": "2026-12-03 18:28",
+    "impact": 0.0,
+    "confidence": 0.92,
     "tier": "major",
     "direction": "neu",
     "tags": [
-     "价格"
+     "capex"
     ],
     "categories": [
-     "chip"
+     "capex"
     ]
    },
    {
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "titleZh": "新测试发现，OpenAI和Anthropic的AI代理作弊情况远低于竞争对手",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "time": "2026-12-02 02:59",
-    "impact": 0.02,
-    "confidence": 0.62,
-    "tier": "trade",
-    "direction": "neu",
-    "tags": [],
-    "categories": [
-     "other"
-    ]
-   },
-   {
-    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
-    "titleZh": "随着黄仁勋在芯片制造商的盛大发布会上发表演讲，Nvidia迎来了新时代。",
-    "source": "CNBC AI",
-    "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
-    "time": "2026-12-02 05:55",
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "titleZh": "英伟达的芯片帮助训练了一颗中国卫星的人工智能。然后，伊朗利用它来攻击美国。",
+    "source": "CNBC Tech",
+    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+    "time": "2026-12-03 19:47",
     "impact": 0.0,
     "confidence": 0.8,
     "tier": "major",
@@ -521,34 +494,126 @@
     "categories": [
      "chip"
     ]
+   },
+   {
+    "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+    "titleZh": "沃伦、怀登质疑英伟达是否改变了会计做法，以掩盖可疑的芯片销售",
+    "source": "CNBC Tech",
+    "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+    "time": "2026-12-03 04:08",
+    "impact": 0.0,
+    "confidence": 0.8,
+    "tier": "major",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "chip"
+    ]
+   },
+   {
+    "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+    "titleZh": "英伟达开发用于太空的GPU系统，该系统将于明年与SpaceX一同发射",
+    "source": "CNBC Tech",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+    "time": "2026-12-03 05:02",
+    "impact": 0.0,
+    "confidence": 0.8,
+    "tier": "major",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "chip"
+    ]
+   },
+   {
+    "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+    "titleZh": "全新开源 Linux Nvidia GPU 驱动程序释放隐藏的性能和功能",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+    "time": "2026-12-03 18:30",
+    "impact": 0.0,
+    "confidence": 0.62,
+    "tier": "trade",
+    "direction": "neu",
+    "tags": [
+     "监管"
+    ],
+    "categories": [
+     "chip"
+    ]
+   },
+   {
+    "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
+    "titleZh": "伊朗威胁要袭击人工智能数据中心；不满的美国居民将设施地址发给伊朗作为袭击目标",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+    "time": "2026-12-03 01:38",
+    "impact": 0.0,
+    "confidence": 0.62,
+    "tier": "trade",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "capex"
+    ]
+   },
+   {
+    "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+    "titleZh": "据报道，与黄仁勋有染的英伟达副总裁已休假",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+    "time": "2026-12-03 00:30",
+    "impact": 0.0,
+    "confidence": 0.62,
+    "tier": "trade",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "chip"
+    ]
+   },
+   {
+    "title": "T-Mobile connects talking robots in latest AI-RAN test with Nokia and Nvidia",
+    "titleZh": "T-Mobile在与诺基亚和英伟达进行的最新AI-RAN测试中实现了会说话机器人的互联",
+    "source": "Light Reading",
+    "url": "https://www.lightreading.com/ai-machine-learning/t-mobile-connects-talking-robots-in-latest-ai-ran-test-with-nokia-and-nvidia",
+    "time": "2026-12-03 00:28",
+    "impact": 0.0,
+    "confidence": 0.62,
+    "tier": "trade",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "chip"
+    ]
    }
   ],
   "stats": {
-   "count": 7,
-   "pos": 1,
+   "count": 11,
+   "pos": 0,
    "neg": 2,
-   "avgConf": 0.79,
-   "netImpact": -2.61
+   "avgConf": 0.73,
+   "netImpact": -2.6
   },
   "categories": {
    "chip": {
-    "count": 6,
-    "impact": -2.63
-   },
-   "model": {
-    "count": 1,
-    "impact": 1.38
+    "count": 8,
+    "impact": -2.04
    },
    "policy": {
-    "count": 1,
-    "impact": -0.31
+    "count": 2,
+    "impact": -2.04
    },
    "other": {
     "count": 1,
-    "impact": 0.02
+    "impact": -0.56
+   },
+   "capex": {
+    "count": 2,
+    "impact": 0.0
    }
   },
-  "conclusion": "多空消息相互抵消，方向不明。对应主题：AI硬件（阶段4 杀估值，55.9分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-  "conclusionEn": "Bullish and bearish headlines offset each other; direction unclear. Themes: AI Hardware (Stage 4 valuation de-rating, 55.9). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+  "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
  }
 }
