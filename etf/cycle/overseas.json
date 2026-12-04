@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-04 14:10",
- "score": 29.2,
+ "updatedAt": "2026-12-04 20:12",
+ "score": 28.2,
  "stats": {
-  "count": 33,
+  "count": 21,
   "high": 4,
-  "low": 29,
+  "low": 17,
   "pos": 1,
   "neg": 3,
-  "sources": 8,
+  "sources": 7,
   "official": 10,
   "officialImpact": 0
  },
@@ -18,7 +18,7 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
    "time": "2026-12-03 22:48",
-   "ageH": 15.4,
+   "ageH": 21.4,
    "impact": -3.11,
    "confidence": 0.8,
    "tags": [
@@ -37,7 +37,7 @@
    "tier": "trade",
    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
    "time": "2026-12-04 00:40",
-   "ageH": 13.5,
+   "ageH": 19.5,
    "impact": -1.96,
    "confidence": 0.62,
    "tags": [
@@ -51,19 +51,17 @@
    "status": "ok"
   },
   {
-   "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
-   "source": "Tom's Hardware",
-   "tier": "trade",
-   "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
-   "time": "2026-12-04 05:00",
-   "ageH": 9.2,
-   "impact": -1.47,
-   "confidence": 0.62,
-   "tags": [
-    "监管"
-   ],
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "source": "CNBC Tech",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "time": "2026-12-04 18:35",
+   "ageH": 1.6,
+   "impact": -1.75,
+   "confidence": 0.58,
+   "tags": [],
    "sources": [
-    "Tom's Hardware"
+    "CNBC Tech"
    ],
    "multiSource": false,
    "direction": "neg",
@@ -75,7 +73,7 @@
    "tier": "trade",
    "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
    "time": "2026-11-30 22:00",
-   "ageH": 88.2,
+   "ageH": 94.2,
    "impact": 0.59,
    "confidence": 0.62,
    "tags": [
@@ -112,17 +110,6 @@
    "tags": []
   },
   {
-   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-   "source": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-   "time": "2026-12-01 18:00",
-   "impact": 0.18,
-   "confidence": 0.4,
-   "tags": [
-    "订单"
-   ]
-  },
-  {
    "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
    "source": "Google Cloud Blog",
    "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
@@ -143,21 +130,23 @@
    "tags": []
   },
   {
+   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+   "time": "2026-12-01 18:00",
+   "impact": 0.12,
+   "confidence": 0.4,
+   "tags": [
+    "订单"
+   ]
+  },
+  {
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
    "source": "NVIDIA Blog",
    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
    "time": "2026-12-02 02:00",
    "impact": 0.08,
    "confidence": 0.4,
-   "tags": []
-  },
-  {
-   "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
-   "time": "2026-12-01 00:45",
-   "impact": 0.07,
-   "confidence": 0.62,
    "tags": []
   },
   {
@@ -170,19 +159,30 @@
    "tags": []
   },
   {
-   "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-   "time": "2026-12-03 04:08",
+   "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+   "time": "2026-12-04 16:11",
    "impact": 0.0,
    "confidence": 0.8,
-   "tags": []
+   "tags": [
+    "价格"
+   ]
   },
   {
    "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
    "source": "MarketWatch",
    "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
    "time": "2026-12-04 08:17",
+   "impact": 0.0,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "time": "2026-12-04 04:22",
    "impact": 0.0,
    "confidence": 0.8,
    "tags": []
