@@ -1,25 +1,25 @@
 {
- "updatedAt": "2026-12-03 20:10",
- "score": 39.8,
+ "updatedAt": "2026-12-04 14:10",
+ "score": 29.2,
  "stats": {
-  "count": 29,
-  "high": 5,
-  "low": 24,
-  "pos": 2,
+  "count": 33,
+  "high": 4,
+  "low": 29,
+  "pos": 1,
   "neg": 3,
-  "sources": 7,
-  "official": 11,
+  "sources": 8,
+  "official": 10,
   "officialImpact": 0
  },
  "items": [
   {
-   "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+   "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
    "source": "CNBC Tech",
    "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-   "time": "2026-12-02 12:20",
-   "ageH": 31.8,
-   "impact": -2.58,
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+   "time": "2026-12-03 22:48",
+   "ageH": 15.4,
+   "impact": -3.11,
    "confidence": 0.8,
    "tags": [
     "监管"
@@ -32,38 +32,42 @@
    "status": "high"
   },
   {
-   "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
-   "source": "CNBC Tech",
-   "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-   "time": "2026-12-03 06:41",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "source": "TechCrunch",
+   "tier": "trade",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "time": "2026-12-04 00:40",
    "ageH": 13.5,
-   "impact": -1.73,
-   "confidence": 0.8,
-   "tags": [],
+   "impact": -1.96,
+   "confidence": 0.62,
+   "tags": [
+    "监管"
+   ],
    "sources": [
-    "CNBC Tech"
+    "TechCrunch"
    ],
    "multiSource": false,
    "direction": "neg",
-   "status": "high"
+   "status": "ok"
   },
   {
-   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-   "source": "CNBC Tech",
-   "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-   "time": "2026-12-02 07:53",
-   "ageH": 36.3,
-   "impact": 1.1,
-   "confidence": 0.92,
-   "tags": [],
+   "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+   "source": "Tom's Hardware",
+   "tier": "trade",
+   "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+   "time": "2026-12-04 05:00",
+   "ageH": 9.2,
+   "impact": -1.47,
+   "confidence": 0.62,
+   "tags": [
+    "监管"
+   ],
    "sources": [
-    "CNBC Tech"
+    "Tom's Hardware"
    ],
    "multiSource": false,
-   "direction": "pos",
-   "status": "high"
+   "direction": "neg",
+   "status": "ok"
   },
   {
    "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
@@ -71,8 +75,8 @@
    "tier": "trade",
    "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
    "time": "2026-11-30 22:00",
-   "ageH": 70.2,
-   "impact": 0.86,
+   "ageH": 88.2,
+   "impact": 0.59,
    "confidence": 0.62,
    "tags": [
     "技术"
@@ -83,23 +87,6 @@
    "multiSource": false,
    "direction": "pos",
    "status": "ok"
-  },
-  {
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "source": "TechCrunch",
-   "tier": "trade",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "time": "2026-12-03 10:10",
-   "ageH": 10.0,
-   "impact": -0.56,
-   "confidence": 0.62,
-   "tags": [],
-   "sources": [
-    "TechCrunch"
-   ],
-   "multiSource": false,
-   "direction": "neg",
-   "status": "ok"
   }
  ],
  "pending": [
@@ -108,7 +95,7 @@
    "source": "Google Cloud Blog",
    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
    "time": "2026-12-03 01:00",
-   "impact": -0.52,
+   "impact": -0.42,
    "confidence": 0.4,
    "tags": [
     "订单",
@@ -116,15 +103,13 @@
    ]
   },
   {
-   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
    "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "time": "2026-12-03 01:48",
-   "impact": -0.31,
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "time": "2026-12-04 07:53",
+   "impact": 0.22,
    "confidence": 0.8,
-   "tags": [
-    "监管"
-   ]
+   "tags": []
   },
   {
    "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
@@ -142,19 +127,19 @@
    "source": "Google Cloud Blog",
    "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
    "time": "2026-12-02 22:00",
-   "impact": -0.17,
+   "impact": -0.14,
    "confidence": 0.64,
    "tags": [
     "监管"
    ]
   },
   {
-   "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
-   "time": "2026-12-01 00:45",
-   "impact": 0.1,
-   "confidence": 0.62,
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "time": "2026-12-04 00:00",
+   "impact": 0.14,
+   "confidence": 0.18,
    "tags": []
   },
   {
@@ -167,32 +152,19 @@
    "tags": []
   },
   {
-   "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
-   "source": "Google Cloud Blog",
-   "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
-   "time": "2026-11-25 01:00",
-   "impact": -0.07,
-   "confidence": 0.52,
-   "tags": [
-    "监管"
-   ]
-  },
-  {
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "time": "2026-12-03 18:28",
-   "impact": 0.0,
-   "confidence": 0.92,
-   "tags": [
-    "capex"
-   ]
+   "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
+   "time": "2026-12-01 00:45",
+   "impact": 0.07,
+   "confidence": 0.62,
+   "tags": []
   },
   {
    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "time": "2026-12-03 19:47",
+   "time": "2026-12-04 02:01",
    "impact": 0.0,
    "confidence": 0.8,
    "tags": []
@@ -205,6 +177,15 @@
    "impact": 0.0,
    "confidence": 0.8,
    "tags": []
+  },
+  {
+   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+   "time": "2026-12-04 08:17",
+   "impact": 0.0,
+   "confidence": 0.8,
+   "tags": []
   }
  ],
  "primary": [
@@ -214,7 +195,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
    "title": "FORM 10-Q",
-   "age": 2,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -226,7 +207,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
    "title": "FORM 8-K",
-   "age": 2,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -238,7 +219,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
    "title": "6-K",
-   "age": 8,
+   "age": 9,
    "items": [],
    "labels": [],
    "signal": "",
@@ -250,7 +231,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
    "title": "6-K",
-   "age": 8,
+   "age": 9,
    "items": [],
    "labels": [],
    "signal": "",
@@ -262,7 +243,7 @@
    "date": "2026-11-24",
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
    "title": "8-K",
-   "age": 9,
+   "age": 10,
    "items": [],
    "labels": [],
    "signal": "",
@@ -274,7 +255,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
    "title": "8-K",
-   "age": 10,
+   "age": 11,
    "items": [],
    "labels": [],
    "signal": "",
@@ -286,7 +267,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
    "title": "8-K",
-   "age": 10,
+   "age": 11,
    "items": [],
    "labels": [],
    "signal": "",
@@ -298,7 +279,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm",
    "title": "8-K",
-   "age": 10,
+   "age": 11,
    "items": [],
    "labels": [],
    "signal": "",
@@ -310,7 +291,7 @@
    "date": "2026-11-20",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526470356/d349041d8k.htm",
    "title": "8-K",
-   "age": 13,
+   "age": 14,
    "items": [],
    "labels": [],
    "signal": "",
@@ -321,18 +302,6 @@
    "form": "8-K",
    "date": "2026-11-20",
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
-   "title": "8-K",
-   "age": 13,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "Coherent",
-   "form": "8-K",
-   "date": "2026-11-19",
-   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
    "title": "8-K",
    "age": 14,
    "items": [],
