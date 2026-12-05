@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05 14:12",
- "score": 40.8,
+ "updatedAt": "2026-12-05 20:10",
+ "score": 36.7,
  "days": [
   {
    "date": "2026-12-05",
@@ -68,6 +68,21 @@
      ]
     },
     {
+     "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+     "titleZh": "台积电在亚利桑那州动工兴建第五座芯片制造厂",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+     "time": "2026-12-05 06:57",
+     "impact": 0.0,
+     "confidence": 0.8,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "other"
+     ]
+    },
+    {
      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
      "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都对芯片“饥渴难耐”",
      "source": "TechCrunch",
@@ -80,6 +95,21 @@
      "tags": [],
      "categories": [
       "other"
+     ]
+    },
+    {
+     "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+     "titleZh": "为xAI的Colossus 2数据中心供气的管道在20分钟内向大气中排放了219吨天然气",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+     "time": "2026-12-05 20:00",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "capex"
      ]
     },
     {
@@ -99,10 +129,10 @@
     }
    ],
    "stats": {
-    "count": 6,
+    "count": 8,
     "pos": 0,
     "neg": 2,
-    "avgConf": 0.67,
+    "avgConf": 0.68,
     "netImpact": -2.84
    },
    "categories": {
@@ -111,20 +141,38 @@
      "impact": -1.75
     },
     "other": {
-     "count": 4,
+     "count": 5,
      "impact": -1.47
     },
     "capex": {
-     "count": 1,
+     "count": 2,
      "impact": 0.38
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "云厂商资本开支/数据中心投入信号偏强。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Cloud capex / data-center spending signals are firm. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-04",
    "items": [
+    {
+     "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+     "titleZh": "国会议员指控Nvidia和特朗普违反了对向中国出口GPU征收关税的宪法限制——“他们试图做一些违法的事情，”格雷戈里·米克斯（Gregory Meeks）表示。",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+     "time": "2026-12-04 05:00",
+     "impact": -1.18,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neg",
+     "tags": [
+      "监管"
+     ],
+     "categories": [
+      "chip",
+      "policy"
+     ]
+    },
     {
      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
      "titleZh": "亚马逊首次推出开放权重AI，英伟达发布Nemotron更新，标志着美国吸引开发者的努力",
@@ -171,19 +219,38 @@
      "categories": [
       "capex"
      ]
+    },
+    {
+     "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
+     "titleZh": "中国卫星公司使用16块Nvidia A800 GPU训练军事侦察人工智能，然后向伊朗出售卫星",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+     "time": "2026-12-04 18:30",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
     }
    ],
    "stats": {
-    "count": 3,
+    "count": 5,
     "pos": 0,
-    "neg": 0,
-    "avgConf": 0.77,
-    "netImpact": 0.18
+    "neg": 1,
+    "avgConf": 0.71,
+    "netImpact": -1.0
    },
    "categories": {
     "chip": {
+     "count": 3,
+     "impact": -1.0
+    },
+    "policy": {
      "count": 1,
-     "impact": 0.18
+     "impact": -1.18
     },
     "other": {
      "count": 1,
@@ -194,12 +261,107 @@
      "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-03",
    "items": [
+    {
+     "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+     "titleZh": "微软表示，Windows 11 锁定是由旧版光盘驱动程序导致的",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
+     "time": "2026-12-03 23:00",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "network"
+     ]
+    },
+    {
+     "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+     "titleZh": "众议院特别委员会声称，英伟达与中国共产党达成了秘密协议",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+     "time": "2026-12-03 22:30",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+     "titleZh": "Nvidia 在华盛顿 GTC 大会上推出全新 AI 模型，包括 Nemotron 4 Super 和类似 Jev 的决策模型",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+     "time": "2026-12-03 20:30",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [
+      "价格"
+     ],
+     "categories": [
+      "chip",
+      "model"
+     ]
+    },
+    {
+     "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+     "titleZh": "全新开源 Linux Nvidia GPU 驱动程序释放隐藏的性能和功能",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+     "time": "2026-12-03 18:30",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [
+      "监管"
+     ],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
+     "titleZh": "伊朗威胁要袭击人工智能数据中心；不满的美国居民将设施地址发给伊朗作为袭击目标",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+     "time": "2026-12-03 01:38",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "capex"
+     ]
+    },
+    {
+     "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+     "titleZh": "据报道，与黄仁勋有染的英伟达副总裁已休假",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+     "time": "2026-12-03 00:30",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "chip"
+     ]
+    },
     {
      "title": "T-Mobile connects talking robots in latest AI-RAN test with Nokia and Nvidia",
      "titleZh": "T-Mobile在与诺基亚和英伟达进行的最新AI-RAN测试中实现了会说话机器人的互联",
@@ -217,14 +379,26 @@
     }
    ],
    "stats": {
-    "count": 1,
+    "count": 7,
     "pos": 0,
     "neg": 0,
     "avgConf": 0.62,
     "netImpact": 0.0
    },
    "categories": {
+    "network": {
+     "count": 1,
+     "impact": 0.0
+    },
     "chip": {
+     "count": 5,
+     "impact": 0.0
+    },
+    "model": {
+     "count": 1,
+     "impact": 0.0
+    },
+    "capex": {
      "count": 1,
      "impact": 0.0
     }
@@ -408,6 +582,21 @@
     ]
    },
    {
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "titleZh": "台积电在亚利桑那州动工兴建第五座芯片制造厂",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "time": "2026-12-05 06:57",
+    "impact": 0.0,
+    "confidence": 0.8,
+    "tier": "major",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "other"
+    ]
+   },
+   {
     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
     "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都对芯片“饥渴难耐”",
     "source": "TechCrunch",
@@ -420,6 +609,21 @@
     "tags": [],
     "categories": [
      "other"
+    ]
+   },
+   {
+    "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+    "titleZh": "为xAI的Colossus 2数据中心供气的管道在20分钟内向大气中排放了219吨天然气",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+    "time": "2026-12-05 20:00",
+    "impact": 0.0,
+    "confidence": 0.62,
+    "tier": "trade",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "capex"
     ]
    },
    {
@@ -439,10 +643,10 @@
    }
   ],
   "stats": {
-   "count": 6,
+   "count": 8,
    "pos": 0,
    "neg": 2,
-   "avgConf": 0.67,
+   "avgConf": 0.68,
    "netImpact": -2.84
   },
   "categories": {
@@ -451,15 +655,15 @@
     "impact": -1.75
    },
    "other": {
-    "count": 4,
+    "count": 5,
     "impact": -1.47
    },
    "capex": {
-    "count": 1,
+    "count": 2,
     "impact": 0.38
    }
   },
-  "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-  "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  "conclusion": "云厂商资本开支/数据中心投入信号偏强。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+  "conclusionEn": "Cloud capex / data-center spending signals are firm. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
  }
 }
