@@ -1,33 +1,16 @@
 {
- "updatedAt": "2026-12-04 20:12",
- "score": 28.2,
+ "updatedAt": "2026-12-05 14:12",
+ "score": 40.8,
  "days": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "items": [
-    {
-     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-     "titleZh": "黄仁勋解释了为什么英伟达将于2025年6月禁用Megaspeed",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-     "time": "2026-12-04 00:40",
-     "impact": -1.96,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neg",
-     "tags": [
-      "监管"
-     ],
-     "categories": [
-      "chip"
-     ]
-    },
     {
      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
      "titleZh": "《华尔街日报》报道OpenAI第四季度营收疲软，Neoclouds、芯片股大跌",
      "source": "CNBC Tech",
      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-     "time": "2026-12-04 18:35",
+     "time": "2026-12-05 06:04",
      "impact": -1.75,
      "confidence": 0.58,
      "tier": "major",
@@ -38,74 +21,43 @@
      ]
     },
     {
-     "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
-     "titleZh": "亚马逊首次推出开放权重AI，英伟达发布Nemotron更新，标志着美国吸引开发者的努力",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-     "time": "2026-12-04 07:53",
-     "impact": 0.22,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
-     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-     "titleZh": "英伟达的芯片帮助训练了一颗中国卫星的人工智能。然后，伊朗利用它来攻击美国。",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-     "time": "2026-12-04 02:01",
-     "impact": 0.0,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
-     "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-     "titleZh": "一位早期人工智能投资者表示，英伟达的股票“具有吸引力”，而SK海力士不会像市场所预期的那样走向崩溃。",
-     "source": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-     "time": "2026-12-04 16:11",
-     "impact": 0.0,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neu",
+     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "titleZh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "time": "2026-12-05 05:02",
+     "impact": -1.47,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neg",
      "tags": [
-      "价格"
+      "监管"
      ],
      "categories": [
-      "chip",
-      "memory"
+      "other"
      ]
     },
     {
-     "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-     "titleZh": "英伟达的黄仁勋正饱受抨击，人工智能的波动性正在加剧。以下是标准普尔500指数的实际敞口情况。",
-     "source": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-     "time": "2026-12-04 08:17",
-     "impact": 0.0,
+     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+     "titleZh": "在特朗普发表讲话前，台积电为亚利桑那州芯片制造厂的扩建追加了1000亿美元的投资",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+     "time": "2026-12-05 06:03",
+     "impact": 0.38,
      "confidence": 0.8,
      "tier": "major",
      "direction": "neu",
      "tags": [],
      "categories": [
-      "chip"
+      "capex"
      ]
     },
     {
-     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-     "titleZh": "OpenAI因气候污染而被提起人权申诉",
-     "source": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-     "time": "2026-12-04 04:22",
+     "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+     "titleZh": "受OpenAI增长忧虑影响，人工智能股走低。此外，还有有关 Salesforce 的最新消息",
+     "source": "CNBC AI",
+     "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+     "time": "2026-12-05 03:49",
      "impact": 0.0,
      "confidence": 0.8,
      "tier": "major",
@@ -116,66 +68,138 @@
      ]
     },
     {
-     "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-     "titleZh": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”",
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都对芯片“饥渴难耐”",
      "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-     "time": "2026-12-04 03:52",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "time": "2026-12-05 06:07",
      "impact": 0.0,
      "confidence": 0.62,
      "tier": "trade",
      "direction": "neu",
      "tags": [],
      "categories": [
-      "chip"
+      "other"
+     ]
+    },
+    {
+     "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+     "titleZh": "OpenAI告知员工，公司必须“承受上市公司的压力”",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+     "time": "2026-12-05 04:51",
+     "impact": 0.0,
+     "confidence": 0.58,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "other"
      ]
     }
    ],
    "stats": {
-    "count": 8,
+    "count": 6,
     "pos": 0,
     "neg": 2,
-    "avgConf": 0.73,
-    "netImpact": -3.49
+    "avgConf": 0.67,
+    "netImpact": -2.84
    },
    "categories": {
     "chip": {
-     "count": 7,
-     "impact": -3.49
-    },
-    "memory": {
      "count": 1,
-     "impact": 0.0
+     "impact": -1.75
+    },
+    "other": {
+     "count": 4,
+     "impact": -1.47
+    },
+    "capex": {
+     "count": 1,
+     "impact": 0.38
+    }
+   },
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+     "titleZh": "亚马逊首次推出开放权重AI，英伟达发布Nemotron更新，标志着美国吸引开发者的努力",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+     "time": "2026-12-04 07:53",
+     "impact": 0.18,
+     "confidence": 0.88,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [
+      "官方"
+     ],
+     "categories": [
+      "chip"
+     ]
+    },
+    {
+     "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+     "titleZh": "对OpenAI收入目标的担忧令纳斯达克期货承压",
+     "source": "CNBC Tech",
+     "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+     "time": "2026-12-04 23:19",
+     "impact": 0.0,
+     "confidence": 0.8,
+     "tier": "major",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "other"
+     ]
+    },
+    {
+     "title": "Data centers and startups face big changes with new permitting bill",
+     "titleZh": "新许可法案将给数据中心和初创企业带来重大变化",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+     "time": "2026-12-04 22:14",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [],
+     "categories": [
+      "capex"
+     ]
+    }
+   ],
+   "stats": {
+    "count": 3,
+    "pos": 0,
+    "neg": 0,
+    "avgConf": 0.77,
+    "netImpact": 0.18
+   },
+   "categories": {
+    "chip": {
+     "count": 1,
+     "impact": 0.18
     },
     "other": {
      "count": 1,
      "impact": 0.0
+    },
+    "capex": {
+     "count": 1,
+     "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-03",
    "items": [
-    {
-     "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
-     "titleZh": "美国对中国的打压如何重塑英伟达芯片的市场格局",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-     "time": "2026-12-03 22:48",
-     "impact": -3.11,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neg",
-     "tags": [
-      "监管"
-     ],
-     "categories": [
-      "chip",
-      "policy"
-     ]
-    },
     {
      "title": "T-Mobile connects talking robots in latest AI-RAN test with Nokia and Nvidia",
      "titleZh": "T-Mobile在与诺基亚和英伟达进行的最新AI-RAN测试中实现了会说话机器人的互联",
@@ -193,24 +217,20 @@
     }
    ],
    "stats": {
-    "count": 2,
+    "count": 1,
     "pos": 0,
-    "neg": 1,
-    "avgConf": 0.71,
-    "netImpact": -3.11
+    "neg": 0,
+    "avgConf": 0.62,
+    "netImpact": 0.0
    },
    "categories": {
     "chip": {
-     "count": 2,
-     "impact": -3.11
-    },
-    "policy": {
      "count": 1,
-     "impact": -3.11
+     "impact": 0.0
     }
    },
-   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，55.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 55.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-02",
@@ -246,8 +266,8 @@
      "impact": -0.14
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-01",
@@ -281,15 +301,15 @@
      "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-30",
    "items": [
     {
      "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
-     "titleZh": "AOI的22亿美元超大规模数据中心交易凸显了数据中心的复苏",
+     "titleZh": "",
      "source": "Light Reading",
      "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
      "time": "2026-11-30 22:00",
@@ -318,36 +338,19 @@
      "impact": 0.59
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   }
  ],
  "latest": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
-   {
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "titleZh": "黄仁勋解释了为什么英伟达将于2025年6月禁用Megaspeed",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "time": "2026-12-04 00:40",
-    "impact": -1.96,
-    "confidence": 0.62,
-    "tier": "trade",
-    "direction": "neg",
-    "tags": [
-     "监管"
-    ],
-    "categories": [
-     "chip"
-    ]
-   },
    {
     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
     "titleZh": "《华尔街日报》报道OpenAI第四季度营收疲软，Neoclouds、芯片股大跌",
     "source": "CNBC Tech",
     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-    "time": "2026-12-04 18:35",
+    "time": "2026-12-05 06:04",
     "impact": -1.75,
     "confidence": 0.58,
     "tier": "major",
@@ -358,74 +361,43 @@
     ]
    },
    {
-    "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
-    "titleZh": "亚马逊首次推出开放权重AI，英伟达发布Nemotron更新，标志着美国吸引开发者的努力",
-    "source": "CNBC Tech",
-    "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-    "time": "2026-12-04 07:53",
-    "impact": 0.22,
-    "confidence": 0.8,
-    "tier": "major",
-    "direction": "neu",
-    "tags": [],
-    "categories": [
-     "chip"
-    ]
-   },
-   {
-    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "titleZh": "英伟达的芯片帮助训练了一颗中国卫星的人工智能。然后，伊朗利用它来攻击美国。",
-    "source": "CNBC Tech",
-    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-    "time": "2026-12-04 02:01",
-    "impact": 0.0,
-    "confidence": 0.8,
-    "tier": "major",
-    "direction": "neu",
-    "tags": [],
-    "categories": [
-     "chip"
-    ]
-   },
-   {
-    "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-    "titleZh": "一位早期人工智能投资者表示，英伟达的股票“具有吸引力”，而SK海力士不会像市场所预期的那样走向崩溃。",
-    "source": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-    "time": "2026-12-04 16:11",
-    "impact": 0.0,
-    "confidence": 0.8,
-    "tier": "major",
-    "direction": "neu",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "titleZh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "time": "2026-12-05 05:02",
+    "impact": -1.47,
+    "confidence": 0.62,
+    "tier": "trade",
+    "direction": "neg",
     "tags": [
-     "价格"
+     "监管"
     ],
     "categories": [
-     "chip",
-     "memory"
+     "other"
     ]
    },
    {
-    "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-    "titleZh": "英伟达的黄仁勋正饱受抨击，人工智能的波动性正在加剧。以下是标准普尔500指数的实际敞口情况。",
-    "source": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-    "time": "2026-12-04 08:17",
-    "impact": 0.0,
+    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+    "titleZh": "在特朗普发表讲话前，台积电为亚利桑那州芯片制造厂的扩建追加了1000亿美元的投资",
+    "source": "CNBC Tech",
+    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+    "time": "2026-12-05 06:03",
+    "impact": 0.38,
     "confidence": 0.8,
     "tier": "major",
     "direction": "neu",
     "tags": [],
     "categories": [
-     "chip"
+     "capex"
     ]
    },
    {
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "titleZh": "OpenAI因气候污染而被提起人权申诉",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "time": "2026-12-04 04:22",
+    "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+    "titleZh": "受OpenAI增长忧虑影响，人工智能股走低。此外，还有有关 Salesforce 的最新消息",
+    "source": "CNBC AI",
+    "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+    "time": "2026-12-05 03:49",
     "impact": 0.0,
     "confidence": 0.8,
     "tier": "major",
@@ -436,43 +408,58 @@
     ]
    },
    {
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "titleZh": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都对芯片“饥渴难耐”",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-    "time": "2026-12-04 03:52",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "time": "2026-12-05 06:07",
     "impact": 0.0,
     "confidence": 0.62,
     "tier": "trade",
     "direction": "neu",
     "tags": [],
     "categories": [
-     "chip"
+     "other"
+    ]
+   },
+   {
+    "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+    "titleZh": "OpenAI告知员工，公司必须“承受上市公司的压力”",
+    "source": "CNBC Tech",
+    "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+    "time": "2026-12-05 04:51",
+    "impact": 0.0,
+    "confidence": 0.58,
+    "tier": "major",
+    "direction": "neu",
+    "tags": [],
+    "categories": [
+     "other"
     ]
    }
   ],
   "stats": {
-   "count": 8,
+   "count": 6,
    "pos": 0,
    "neg": 2,
-   "avgConf": 0.73,
-   "netImpact": -3.49
+   "avgConf": 0.67,
+   "netImpact": -2.84
   },
   "categories": {
    "chip": {
-    "count": 7,
-    "impact": -3.49
-   },
-   "memory": {
     "count": 1,
-    "impact": 0.0
+    "impact": -1.75
    },
    "other": {
+    "count": 4,
+    "impact": -1.47
+   },
+   "capex": {
     "count": 1,
-    "impact": 0.0
+    "impact": 0.38
    }
   },
-  "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.7分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-  "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.7). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，54.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+  "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 54.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
  }
 }

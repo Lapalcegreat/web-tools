@@ -1,44 +1,42 @@
 {
- "updatedAt": "2026-12-04 20:12",
- "score": 28.2,
+ "updatedAt": "2026-12-05 14:12",
+ "score": 40.8,
  "stats": {
-  "count": 21,
-  "high": 4,
-  "low": 17,
+  "count": 22,
+  "high": 3,
+  "low": 19,
   "pos": 1,
-  "neg": 3,
-  "sources": 7,
-  "official": 10,
+  "neg": 2,
+  "sources": 6,
+  "official": 9,
   "officialImpact": 0
  },
  "items": [
   {
-   "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "source": "CNBC Tech",
    "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-   "time": "2026-12-03 22:48",
-   "ageH": 21.4,
-   "impact": -3.11,
-   "confidence": 0.8,
-   "tags": [
-    "监管"
-   ],
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "time": "2026-12-05 06:04",
+   "ageH": 8.1,
+   "impact": -1.75,
+   "confidence": 0.58,
+   "tags": [],
    "sources": [
     "CNBC Tech"
    ],
    "multiSource": false,
    "direction": "neg",
-   "status": "high"
+   "status": "ok"
   },
   {
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
    "source": "TechCrunch",
    "tier": "trade",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "time": "2026-12-04 00:40",
-   "ageH": 19.5,
-   "impact": -1.96,
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "time": "2026-12-05 05:02",
+   "ageH": 9.1,
+   "impact": -1.47,
    "confidence": 0.62,
    "tags": [
     "监管"
@@ -51,29 +49,12 @@
    "status": "ok"
   },
   {
-   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "source": "CNBC Tech",
-   "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "time": "2026-12-04 18:35",
-   "ageH": 1.6,
-   "impact": -1.75,
-   "confidence": 0.58,
-   "tags": [],
-   "sources": [
-    "CNBC Tech"
-   ],
-   "multiSource": false,
-   "direction": "neg",
-   "status": "ok"
-  },
-  {
    "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
    "source": "Light Reading",
    "tier": "trade",
    "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
    "time": "2026-11-30 22:00",
-   "ageH": 94.2,
+   "ageH": 112.2,
    "impact": 0.59,
    "confidence": 0.62,
    "tags": [
@@ -101,13 +82,24 @@
    ]
   },
   {
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "time": "2026-12-05 06:03",
+   "impact": 0.38,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
    "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
    "time": "2026-12-04 07:53",
-   "impact": 0.22,
-   "confidence": 0.8,
-   "tags": []
+   "impact": 0.18,
+   "confidence": 0.88,
+   "tags": [
+    "官方"
+   ]
   },
   {
    "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
@@ -121,15 +113,6 @@
    ]
   },
   {
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "source": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "time": "2026-12-04 00:00",
-   "impact": 0.14,
-   "confidence": 0.18,
-   "tags": []
-  },
-  {
    "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
    "source": "NVIDIA Blog",
    "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
@@ -141,61 +124,73 @@
    ]
   },
   {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "time": "2026-12-04 00:00",
+   "impact": 0.11,
+   "confidence": 0.18,
+   "tags": []
+  },
+  {
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
    "source": "NVIDIA Blog",
    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
    "time": "2026-12-02 02:00",
-   "impact": 0.08,
-   "confidence": 0.4,
-   "tags": []
-  },
-  {
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "time": "2026-12-04 02:01",
-   "impact": 0.0,
-   "confidence": 0.8,
-   "tags": []
-  },
-  {
-   "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-   "time": "2026-12-04 16:11",
-   "impact": 0.0,
-   "confidence": 0.8,
+   "impact": 0.06,
+   "confidence": 0.48,
    "tags": [
-    "价格"
+    "官方"
    ]
   },
   {
-   "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-   "time": "2026-12-04 08:17",
+   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+   "time": "2026-12-04 23:19",
    "impact": 0.0,
    "confidence": 0.8,
    "tags": []
   },
   {
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "time": "2026-12-04 04:22",
+   "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+   "source": "CNBC AI",
+   "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+   "time": "2026-12-05 03:49",
    "impact": 0.0,
    "confidence": 0.8,
+   "tags": []
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "time": "2026-12-05 06:07",
+   "impact": 0.0,
+   "confidence": 0.62,
    "tags": []
   }
  ],
  "primary": [
+  {
+   "company": "Amazon",
+   "form": "8-K",
+   "date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "title": "FORM 8-K",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
   {
    "company": "Marvell",
    "form": "10-Q",
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
    "title": "FORM 10-Q",
-   "age": 3,
+   "age": 4,
    "items": [],
    "labels": [],
    "signal": "",
@@ -207,7 +202,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
    "title": "FORM 8-K",
-   "age": 3,
+   "age": 4,
    "items": [],
    "labels": [],
    "signal": "",
@@ -219,7 +214,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
    "title": "6-K",
-   "age": 9,
+   "age": 10,
    "items": [],
    "labels": [],
    "signal": "",
@@ -231,7 +226,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
    "title": "6-K",
-   "age": 9,
+   "age": 10,
    "items": [],
    "labels": [],
    "signal": "",
@@ -243,7 +238,7 @@
    "date": "2026-11-24",
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
    "title": "8-K",
-   "age": 10,
+   "age": 11,
    "items": [],
    "labels": [],
    "signal": "",
@@ -255,7 +250,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
    "title": "8-K",
-   "age": 11,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
@@ -267,7 +262,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
    "title": "8-K",
-   "age": 11,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
@@ -279,31 +274,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm",
    "title": "8-K",
-   "age": 11,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "Coherent",
-   "form": "8-K",
-   "date": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526470356/d349041d8k.htm",
-   "title": "8-K",
-   "age": 14,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "AMD",
-   "form": "8-K",
-   "date": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
-   "title": "8-K",
-   "age": 14,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
