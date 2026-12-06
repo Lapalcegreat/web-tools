@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06 08:10",
+ "updatedAt": "2026-12-06 14:10",
  "score": 34.9,
  "days": [
   {
@@ -476,48 +476,11 @@
    "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
-   "date": "2026-12-02",
-   "items": [
-    {
-     "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-     "titleZh": "Google获得北约对云和人工智能服务中受限工作负载的批准",
-     "source": "Google Cloud Blog",
-     "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
-     "time": "2026-12-02 22:00",
-     "impact": -0.1,
-     "confidence": 0.64,
-     "tier": "vendor",
-     "direction": "neu",
-     "tags": [
-      "监管"
-     ],
-     "categories": [
-      "other"
-     ]
-    }
-   ],
-   "stats": {
-    "count": 1,
-    "pos": 0,
-    "neg": 0,
-    "avgConf": 0.64,
-    "netImpact": -0.1
-   },
-   "categories": {
-    "other": {
-     "count": 1,
-     "impact": -0.1
-    }
-   },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
-  },
-  {
    "date": "2026-12-01",
    "items": [
     {
      "title": "NTT, 1Finity and NEC to build optical network controllers in 2027",
-     "titleZh": "",
+     "titleZh": "NTT、1Finity和NEC将于2027年打造光网络控制器",
      "source": "Light Reading",
      "url": "https://www.lightreading.com/optical-networking/ntt-1finity-and-nec-to-develop-commercial-open-apn-controller-in-2027",
      "time": "2026-12-01 17:59",

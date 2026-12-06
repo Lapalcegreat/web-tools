@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-06 08:10",
+ "updatedAt": "2026-12-06 14:10",
  "score": 34.9,
  "stats": {
-  "count": 36,
+  "count": 34,
   "high": 5,
-  "low": 31,
+  "low": 29,
   "pos": 1,
   "neg": 4,
-  "sources": 8,
+  "sources": 7,
   "official": 9,
   "officialImpact": 0
  },
@@ -18,7 +18,7 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
    "time": "2026-12-05 06:04",
-   "ageH": 26.1,
+   "ageH": 32.1,
    "impact": -1.4,
    "confidence": 0.58,
    "tags": [],
@@ -35,7 +35,7 @@
    "tier": "trade",
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "time": "2026-12-05 05:02",
-   "ageH": 27.1,
+   "ageH": 33.1,
    "impact": -1.18,
    "confidence": 0.62,
    "tags": [
@@ -54,7 +54,7 @@
    "tier": "trade",
    "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
    "time": "2026-12-04 05:00",
-   "ageH": 51.2,
+   "ageH": 57.2,
    "impact": -1.18,
    "confidence": 0.62,
    "tags": [
@@ -73,7 +73,7 @@
    "tier": "major",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
    "time": "2026-12-06 03:49",
-   "ageH": 4.3,
+   "ageH": 10.3,
    "impact": -1.15,
    "confidence": 0.8,
    "tags": [],
@@ -90,7 +90,7 @@
    "tier": "trade",
    "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
    "time": "2026-11-30 22:00",
-   "ageH": 130.2,
+   "ageH": 136.2,
    "impact": 0.59,
    "confidence": 0.62,
    "tags": [
@@ -113,18 +113,6 @@
    "impact": 0.3,
    "confidence": 0.8,
    "tags": []
-  },
-  {
-   "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
-   "source": "Google Cloud Blog",
-   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
-   "time": "2026-12-03 01:00",
-   "impact": -0.29,
-   "confidence": 0.4,
-   "tags": [
-    "订单",
-    "监管"
-   ]
   },
   {
    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
@@ -167,17 +155,6 @@
    "tags": []
   },
   {
-   "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-   "source": "Google Cloud Blog",
-   "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
-   "time": "2026-12-02 22:00",
-   "impact": -0.1,
-   "confidence": 0.64,
-   "tags": [
-    "监管"
-   ]
-  },
-  {
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
    "source": "NVIDIA Blog",
    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
@@ -204,6 +181,24 @@
    "time": "2026-12-04 23:19",
    "impact": 0.0,
    "confidence": 0.8,
+   "tags": []
+  },
+  {
+   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "source": "CNBC AI",
+   "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+   "time": "2026-12-06 03:16",
+   "impact": 0.0,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "time": "2026-12-06 04:22",
+   "impact": 0.0,
+   "confidence": 0.62,
    "tags": []
   }
  ],
