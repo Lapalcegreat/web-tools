@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-05 20:10",
- "score": 36.7,
+ "updatedAt": "2026-12-06 08:10",
+ "score": 34.9,
  "stats": {
-  "count": 34,
-  "high": 4,
-  "low": 30,
+  "count": 36,
+  "high": 5,
+  "low": 31,
   "pos": 1,
-  "neg": 3,
+  "neg": 4,
   "sources": 8,
   "official": 9,
   "officialImpact": 0
@@ -18,8 +18,8 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
    "time": "2026-12-05 06:04",
-   "ageH": 14.1,
-   "impact": -1.75,
+   "ageH": 26.1,
+   "impact": -1.4,
    "confidence": 0.58,
    "tags": [],
    "sources": [
@@ -35,8 +35,8 @@
    "tier": "trade",
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "time": "2026-12-05 05:02",
-   "ageH": 15.1,
-   "impact": -1.47,
+   "ageH": 27.1,
+   "impact": -1.18,
    "confidence": 0.62,
    "tags": [
     "监管"
@@ -54,7 +54,7 @@
    "tier": "trade",
    "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
    "time": "2026-12-04 05:00",
-   "ageH": 39.2,
+   "ageH": 51.2,
    "impact": -1.18,
    "confidence": 0.62,
    "tags": [
@@ -68,12 +68,29 @@
    "status": "ok"
   },
   {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "source": "The Verge",
+   "tier": "major",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "time": "2026-12-06 03:49",
+   "ageH": 4.3,
+   "impact": -1.15,
+   "confidence": 0.8,
+   "tags": [],
+   "sources": [
+    "The Verge"
+   ],
+   "multiSource": false,
+   "direction": "neg",
+   "status": "high"
+  },
+  {
    "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
    "source": "Light Reading",
    "tier": "trade",
    "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
    "time": "2026-11-30 22:00",
-   "ageH": 118.2,
+   "ageH": 130.2,
    "impact": 0.59,
    "confidence": 0.62,
    "tags": [
@@ -89,11 +106,20 @@
  ],
  "pending": [
   {
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "time": "2026-12-05 06:03",
+   "impact": 0.3,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
    "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
    "source": "Google Cloud Blog",
    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
    "time": "2026-12-03 01:00",
-   "impact": -0.42,
+   "impact": -0.29,
    "confidence": 0.4,
    "tags": [
     "订单",
@@ -101,11 +127,11 @@
    ]
   },
   {
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "time": "2026-12-05 06:03",
-   "impact": 0.38,
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "source": "CNBC AI",
+   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "time": "2026-12-05 06:49",
+   "impact": -0.24,
    "confidence": 0.8,
    "tags": []
   },
@@ -118,17 +144,6 @@
    "confidence": 0.88,
    "tags": [
     "官方"
-   ]
-  },
-  {
-   "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-   "source": "Google Cloud Blog",
-   "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
-   "time": "2026-12-02 22:00",
-   "impact": -0.14,
-   "confidence": 0.64,
-   "tags": [
-    "监管"
    ]
   },
   {
@@ -152,6 +167,17 @@
    "tags": []
   },
   {
+   "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+   "source": "Google Cloud Blog",
+   "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+   "time": "2026-12-02 22:00",
+   "impact": -0.1,
+   "confidence": 0.64,
+   "tags": [
+    "监管"
+   ]
+  },
+  {
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
    "source": "NVIDIA Blog",
    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
@@ -163,28 +189,19 @@
    ]
   },
   {
+   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "time": "2026-12-05 21:52",
+   "impact": 0.0,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
    "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
    "time": "2026-12-04 23:19",
-   "impact": 0.0,
-   "confidence": 0.8,
-   "tags": []
-  },
-  {
-   "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-   "source": "CNBC AI",
-   "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-   "time": "2026-12-05 03:49",
-   "impact": 0.0,
-   "confidence": 0.8,
-   "tags": []
-  },
-  {
-   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-   "time": "2026-12-05 06:57",
    "impact": 0.0,
    "confidence": 0.8,
    "tags": []
@@ -197,7 +214,7 @@
    "date": "2026-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
    "title": "FORM 8-K",
-   "age": 1,
+   "age": 2,
    "items": [],
    "labels": [],
    "signal": "",
@@ -209,7 +226,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
    "title": "FORM 10-Q",
-   "age": 4,
+   "age": 5,
    "items": [],
    "labels": [],
    "signal": "",
@@ -221,7 +238,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
    "title": "FORM 8-K",
-   "age": 4,
+   "age": 5,
    "items": [],
    "labels": [],
    "signal": "",
@@ -233,7 +250,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
    "title": "6-K",
-   "age": 10,
+   "age": 11,
    "items": [],
    "labels": [],
    "signal": "",
@@ -245,7 +262,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
    "title": "6-K",
-   "age": 10,
+   "age": 11,
    "items": [],
    "labels": [],
    "signal": "",
@@ -257,7 +274,7 @@
    "date": "2026-11-24",
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
    "title": "8-K",
-   "age": 11,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
@@ -269,7 +286,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
    "title": "8-K",
-   "age": 12,
+   "age": 13,
    "items": [],
    "labels": [],
    "signal": "",
@@ -281,7 +298,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
    "title": "8-K",
-   "age": 12,
+   "age": 13,
    "items": [],
    "labels": [],
    "signal": "",
@@ -293,7 +310,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm",
    "title": "8-K",
-   "age": 12,
+   "age": 13,
    "items": [],
    "labels": [],
    "signal": "",
