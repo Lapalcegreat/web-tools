@@ -1,53 +1,60 @@
 {
- "updatedAt": "2026-12-06 20:10",
- "score": 34.9,
+ "updatedAt": "2026-12-07 20:10",
+ "score": 45.1,
  "days": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+     "titleZh": "尽管受到制裁，但至少有300家公司向俄罗斯输送了价值1.08亿美元的Nvidia GPU。",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+     "time": "2026-12-07 00:06",
+     "impact": 0.0,
+     "confidence": 0.62,
+     "tier": "trade",
+     "direction": "neu",
+     "tags": [
+      "监管"
+     ],
+     "categories": [
+      "chip"
+     ]
+    }
+   ],
+   "stats": {
+    "count": 1,
+    "pos": 0,
+    "neg": 0,
+    "avgConf": 0.62,
+    "netImpact": 0.0
+   },
+   "categories": {
+    "chip": {
+     "count": 1,
+     "impact": 0.0
+    }
+   },
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  },
   {
    "date": "2026-12-06",
    "items": [
-    {
-     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "titleZh": "OpenAI和Anthropic发现了互联网加密技术的“弱点”",
-     "source": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "time": "2026-12-06 03:49",
-     "impact": -1.15,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neg",
-     "tags": [],
-     "categories": [
-      "other"
-     ]
-    },
     {
      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
      "titleZh": "OpenAI和Anthropic表示，他们正在加紧努力，以防止加密攻击",
      "source": "CNBC Tech",
      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
      "time": "2026-12-06 18:24",
-     "impact": -0.15,
+     "impact": -0.12,
      "confidence": 0.8,
      "tier": "major",
      "direction": "neu",
      "tags": [],
      "categories": [
       "other"
-     ]
-    },
-    {
-     "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-     "titleZh": "网络安全股飙升，英伟达股价下挫，Salesforce表现平平",
-     "source": "CNBC AI",
-     "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-     "time": "2026-12-06 03:16",
-     "impact": 0.0,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
      ]
     },
     {
@@ -82,43 +89,28 @@
     }
    ],
    "stats": {
-    "count": 5,
+    "count": 3,
     "pos": 0,
-    "neg": 1,
-    "avgConf": 0.73,
-    "netImpact": -1.3
+    "neg": 0,
+    "avgConf": 0.68,
+    "netImpact": -0.12
    },
    "categories": {
     "other": {
-     "count": 3,
-     "impact": -1.3
+     "count": 2,
+     "impact": -0.12
     },
     "chip": {
-     "count": 2,
+     "count": 1,
      "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-05",
    "items": [
-    {
-     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-     "titleZh": "《华尔街日报》报道OpenAI第四季度营收疲软，Neoclouds、芯片股大跌",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-     "time": "2026-12-05 06:04",
-     "impact": -1.4,
-     "confidence": 0.58,
-     "tier": "major",
-     "direction": "neg",
-     "tags": [],
-     "categories": [
-      "chip"
-     ]
-    },
     {
      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
      "titleZh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
@@ -149,21 +141,6 @@
      "tags": [],
      "categories": [
       "capex"
-     ]
-    },
-    {
-     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-     "titleZh": "在国会作证后，Jensen Huang再次离开英伟达的可能性增加",
-     "source": "CNBC AI",
-     "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-     "time": "2026-12-05 06:49",
-     "impact": -0.24,
-     "confidence": 0.8,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
      ]
     },
     {
@@ -228,17 +205,13 @@
     }
    ],
    "stats": {
-    "count": 8,
+    "count": 6,
     "pos": 0,
-    "neg": 2,
-    "avgConf": 0.68,
-    "netImpact": -2.52
+    "neg": 1,
+    "avgConf": 0.67,
+    "netImpact": -0.88
    },
    "categories": {
-    "chip": {
-     "count": 3,
-     "impact": -1.64
-    },
     "other": {
      "count": 3,
      "impact": -1.18
@@ -246,10 +219,14 @@
     "capex": {
      "count": 2,
      "impact": 0.3
+    },
+    "chip": {
+     "count": 1,
+     "impact": 0.0
     }
    },
-   "conclusion": "云厂商资本开支/数据中心投入信号偏强。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Cloud capex / data-center spending signals are firm. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "云厂商资本开支/数据中心投入信号偏强。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Cloud capex / data-center spending signals are firm. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-04",
@@ -260,7 +237,7 @@
      "source": "Tom's Hardware",
      "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
      "time": "2026-12-04 05:00",
-     "impact": -1.18,
+     "impact": -0.81,
      "confidence": 0.62,
      "tier": "trade",
      "direction": "neg",
@@ -270,23 +247,6 @@
      "categories": [
       "chip",
       "policy"
-     ]
-    },
-    {
-     "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
-     "titleZh": "亚马逊首次推出开放权重AI，英伟达发布Nemotron更新，标志着美国吸引开发者的努力",
-     "source": "CNBC Tech",
-     "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-     "time": "2026-12-04 07:53",
-     "impact": 0.18,
-     "confidence": 0.88,
-     "tier": "major",
-     "direction": "neu",
-     "tags": [
-      "官方"
-     ],
-     "categories": [
-      "chip"
      ]
     },
     {
@@ -302,21 +262,6 @@
      "tags": [],
      "categories": [
       "other"
-     ]
-    },
-    {
-     "title": "Data centers and startups face big changes with new permitting bill",
-     "titleZh": "新许可法案将给数据中心和初创企业带来重大变化",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-     "time": "2026-12-04 22:14",
-     "impact": 0.0,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "capex"
      ]
     },
     {
@@ -336,32 +281,28 @@
     }
    ],
    "stats": {
-    "count": 5,
+    "count": 3,
     "pos": 0,
     "neg": 1,
-    "avgConf": 0.71,
-    "netImpact": -1.0
+    "avgConf": 0.68,
+    "netImpact": -0.81
    },
    "categories": {
     "chip": {
-     "count": 3,
-     "impact": -1.0
+     "count": 2,
+     "impact": -0.81
     },
     "policy": {
      "count": 1,
-     "impact": -1.18
+     "impact": -0.81
     },
     "other": {
      "count": 1,
      "impact": 0.0
-    },
-    "capex": {
-     "count": 1,
-     "impact": 0.0
     }
    },
-   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-03",
@@ -415,36 +356,6 @@
      ]
     },
     {
-     "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
-     "titleZh": "伊朗威胁要袭击人工智能数据中心；不满的美国居民将设施地址发给伊朗作为袭击目标",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-     "time": "2026-12-03 01:38",
-     "impact": 0.0,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "capex"
-     ]
-    },
-    {
-     "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
-     "titleZh": "据报道，与黄仁勋有染的英伟达副总裁已休假",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
-     "time": "2026-12-03 00:30",
-     "impact": 0.0,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
      "title": "T-Mobile connects talking robots in latest AI-RAN test with Nokia and Nvidia",
      "titleZh": "T-Mobile在与诺基亚和英伟达进行的最新AI-RAN测试中实现了会说话机器人的互联",
      "source": "Light Reading",
@@ -461,7 +372,7 @@
     }
    ],
    "stats": {
-    "count": 6,
+    "count": 4,
     "pos": 0,
     "neg": 0,
     "avgConf": 0.62,
@@ -473,27 +384,23 @@
      "impact": 0.0
     },
     "chip": {
-     "count": 4,
+     "count": 3,
      "impact": 0.0
     },
     "model": {
      "count": 1,
      "impact": 0.0
-    },
-    "capex": {
-     "count": 1,
-     "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-02",
    "items": [
     {
      "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-     "titleZh": "Google获得北约对云和人工智能服务中受限工作负载的批准",
+     "titleZh": "",
      "source": "Google Cloud Blog",
      "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
      "time": "2026-12-02 22:00",
@@ -522,8 +429,8 @@
      "impact": -0.1
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-12-01",
@@ -557,8 +464,8 @@
      "impact": 0.0
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   },
   {
    "date": "2026-11-30",
@@ -594,107 +501,45 @@
      "impact": 0.59
     }
    },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   }
  ],
  "latest": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
    {
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "titleZh": "OpenAI和Anthropic发现了互联网加密技术的“弱点”",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "time": "2026-12-06 03:49",
-    "impact": -1.15,
-    "confidence": 0.8,
-    "tier": "major",
-    "direction": "neg",
-    "tags": [],
-    "categories": [
-     "other"
-    ]
-   },
-   {
-    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-    "titleZh": "OpenAI和Anthropic表示，他们正在加紧努力，以防止加密攻击",
-    "source": "CNBC Tech",
-    "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-    "time": "2026-12-06 18:24",
-    "impact": -0.15,
-    "confidence": 0.8,
-    "tier": "major",
-    "direction": "neu",
-    "tags": [],
-    "categories": [
-     "other"
-    ]
-   },
-   {
-    "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-    "titleZh": "网络安全股飙升，英伟达股价下挫，Salesforce表现平平",
-    "source": "CNBC AI",
-    "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-    "time": "2026-12-06 03:16",
-    "impact": 0.0,
-    "confidence": 0.8,
-    "tier": "major",
-    "direction": "neu",
-    "tags": [],
-    "categories": [
-     "chip"
-    ]
-   },
-   {
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "titleZh": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "time": "2026-12-06 04:22",
-    "impact": 0.0,
-    "confidence": 0.62,
-    "tier": "trade",
-    "direction": "neu",
-    "tags": [],
-    "categories": [
-     "other"
-    ]
-   },
-   {
-    "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
-    "titleZh": "Windows 将获得开源的 Nvidia GPU 驱动程序，该驱动程序将解锁巨大的性能提升和 Linux 中的锁定功能",
+    "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+    "titleZh": "尽管受到制裁，但至少有300家公司向俄罗斯输送了价值1.08亿美元的Nvidia GPU。",
     "source": "Tom's Hardware",
-    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
-    "time": "2026-12-06 20:00",
+    "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+    "time": "2026-12-07 00:06",
     "impact": 0.0,
     "confidence": 0.62,
     "tier": "trade",
     "direction": "neu",
-    "tags": [],
+    "tags": [
+     "监管"
+    ],
     "categories": [
      "chip"
     ]
    }
   ],
   "stats": {
-   "count": 5,
+   "count": 1,
    "pos": 0,
-   "neg": 1,
-   "avgConf": 0.73,
-   "netImpact": -1.3
+   "neg": 0,
+   "avgConf": 0.62,
+   "netImpact": 0.0
   },
   "categories": {
-   "other": {
-    "count": 3,
-    "impact": -1.3
-   },
    "chip": {
-    "count": 2,
+    "count": 1,
     "impact": 0.0
    }
   },
-  "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.4分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-  "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.4). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+  "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，55.0分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+  "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 55.0). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
  }
 }

@@ -1,41 +1,24 @@
 {
- "updatedAt": "2026-12-06 20:10",
- "score": 34.9,
+ "updatedAt": "2026-12-07 20:10",
+ "score": 45.1,
  "stats": {
-  "count": 36,
-  "high": 5,
-  "low": 31,
+  "count": 29,
+  "high": 3,
+  "low": 26,
   "pos": 1,
-  "neg": 4,
-  "sources": 8,
+  "neg": 2,
+  "sources": 6,
   "official": 9,
   "officialImpact": 0
  },
  "items": [
-  {
-   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "source": "CNBC Tech",
-   "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "time": "2026-12-05 06:04",
-   "ageH": 38.1,
-   "impact": -1.4,
-   "confidence": 0.58,
-   "tags": [],
-   "sources": [
-    "CNBC Tech"
-   ],
-   "multiSource": false,
-   "direction": "neg",
-   "status": "ok"
-  },
   {
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
    "source": "TechCrunch",
    "tier": "trade",
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "time": "2026-12-05 05:02",
-   "ageH": 39.1,
+   "ageH": 63.1,
    "impact": -1.18,
    "confidence": 0.62,
    "tags": [
@@ -54,8 +37,8 @@
    "tier": "trade",
    "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
    "time": "2026-12-04 05:00",
-   "ageH": 63.2,
-   "impact": -1.18,
+   "ageH": 87.2,
+   "impact": -0.81,
    "confidence": 0.62,
    "tags": [
     "监管"
@@ -68,29 +51,12 @@
    "status": "ok"
   },
   {
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "source": "The Verge",
-   "tier": "major",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "time": "2026-12-06 03:49",
-   "ageH": 16.3,
-   "impact": -1.15,
-   "confidence": 0.8,
-   "tags": [],
-   "sources": [
-    "The Verge"
-   ],
-   "multiSource": false,
-   "direction": "neg",
-   "status": "high"
-  },
-  {
    "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
    "source": "Light Reading",
    "tier": "trade",
    "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
    "time": "2026-11-30 22:00",
-   "ageH": 142.2,
+   "ageH": 166.2,
    "impact": 0.59,
    "confidence": 0.62,
    "tags": [
@@ -127,31 +93,11 @@
    ]
   },
   {
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "source": "CNBC AI",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "time": "2026-12-05 06:49",
-   "impact": -0.24,
-   "confidence": 0.8,
-   "tags": []
-  },
-  {
-   "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "time": "2026-12-04 07:53",
-   "impact": 0.18,
-   "confidence": 0.88,
-   "tags": [
-    "官方"
-   ]
-  },
-  {
    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
    "time": "2026-12-06 18:24",
-   "impact": -0.15,
+   "impact": -0.12,
    "confidence": 0.8,
    "tags": []
   },
@@ -167,15 +113,6 @@
    ]
   },
   {
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "source": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "time": "2026-12-04 00:00",
-   "impact": 0.11,
-   "confidence": 0.18,
-   "tags": []
-  },
-  {
    "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
    "source": "Google Cloud Blog",
    "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
@@ -185,6 +122,15 @@
    "tags": [
     "监管"
    ]
+  },
+  {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "time": "2026-12-04 00:00",
+   "impact": 0.07,
+   "confidence": 0.18,
+   "tags": []
   },
   {
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
@@ -205,6 +151,24 @@
    "impact": 0.0,
    "confidence": 0.8,
    "tags": []
+  },
+  {
+   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+   "time": "2026-12-04 23:19",
+   "impact": 0.0,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "time": "2026-12-06 04:22",
+   "impact": 0.0,
+   "confidence": 0.62,
+   "tags": []
   }
  ],
  "primary": [
@@ -214,7 +178,7 @@
    "date": "2026-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
    "title": "FORM 8-K",
-   "age": 2,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -226,7 +190,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
    "title": "FORM 10-Q",
-   "age": 5,
+   "age": 6,
    "items": [],
    "labels": [],
    "signal": "",
@@ -238,7 +202,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
    "title": "FORM 8-K",
-   "age": 5,
+   "age": 6,
    "items": [],
    "labels": [],
    "signal": "",
@@ -250,7 +214,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
    "title": "6-K",
-   "age": 11,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
@@ -262,7 +226,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
    "title": "6-K",
-   "age": 11,
+   "age": 12,
    "items": [],
    "labels": [],
    "signal": "",
@@ -274,7 +238,7 @@
    "date": "2026-11-24",
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
    "title": "8-K",
-   "age": 12,
+   "age": 13,
    "items": [],
    "labels": [],
    "signal": "",
@@ -286,7 +250,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
    "title": "8-K",
-   "age": 13,
+   "age": 14,
    "items": [],
    "labels": [],
    "signal": "",
@@ -298,7 +262,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
    "title": "8-K",
-   "age": 13,
+   "age": 14,
    "items": [],
    "labels": [],
    "signal": "",
@@ -310,7 +274,7 @@
    "date": "2026-11-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm",
    "title": "8-K",
-   "age": 13,
+   "age": 14,
    "items": [],
    "labels": [],
    "signal": "",
