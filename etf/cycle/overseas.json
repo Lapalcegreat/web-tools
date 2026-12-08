@@ -1,69 +1,49 @@
 {
- "updatedAt": "2026-12-07 20:10",
- "score": 45.1,
+ "updatedAt": "2026-12-08 20:10",
+ "score": 45.8,
  "stats": {
-  "count": 29,
-  "high": 3,
-  "low": 26,
+  "count": 23,
+  "high": 2,
+  "low": 21,
   "pos": 1,
-  "neg": 2,
+  "neg": 1,
   "sources": 6,
-  "official": 9,
+  "official": 7,
   "officialImpact": 0
  },
  "items": [
   {
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
    "source": "TechCrunch",
    "tier": "trade",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "time": "2026-12-05 05:02",
-   "ageH": 63.1,
-   "impact": -1.18,
-   "confidence": 0.62,
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "time": "2026-12-07 23:47",
+   "ageH": 20.4,
+   "impact": -2.17,
+   "confidence": 0.7,
    "tags": [
-    "监管"
+    "官方"
    ],
    "sources": [
     "TechCrunch"
    ],
    "multiSource": false,
+   "official": true,
    "direction": "neg",
-   "status": "ok"
+   "status": "high"
   },
   {
-   "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
-   "source": "Tom's Hardware",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "source": "TechCrunch",
    "tier": "trade",
-   "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
-   "time": "2026-12-04 05:00",
-   "ageH": 87.2,
-   "impact": -0.81,
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "time": "2026-12-08 05:23",
+   "ageH": 14.8,
+   "impact": 0.97,
    "confidence": 0.62,
-   "tags": [
-    "监管"
-   ],
+   "tags": [],
    "sources": [
-    "Tom's Hardware"
-   ],
-   "multiSource": false,
-   "direction": "neg",
-   "status": "ok"
-  },
-  {
-   "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
-   "source": "Light Reading",
-   "tier": "trade",
-   "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
-   "time": "2026-11-30 22:00",
-   "ageH": 166.2,
-   "impact": 0.59,
-   "confidence": 0.62,
-   "tags": [
-    "技术"
-   ],
-   "sources": [
-    "Light Reading"
+    "TechCrunch"
    ],
    "multiSource": false,
    "direction": "pos",
@@ -72,13 +52,15 @@
  ],
  "pending": [
   {
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "time": "2026-12-05 06:03",
-   "impact": 0.3,
-   "confidence": 0.8,
-   "tags": []
+   "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
+   "source": "Light Reading",
+   "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
+   "time": "2026-11-30 22:00",
+   "impact": 0.37,
+   "confidence": 0.62,
+   "tags": [
+    "技术"
+   ]
   },
   {
    "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
@@ -93,6 +75,15 @@
    ]
   },
   {
+   "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+   "time": "2026-12-08 10:17",
+   "impact": 0.18,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "source": "CNBC Tech",
    "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
@@ -100,17 +91,6 @@
    "impact": -0.12,
    "confidence": 0.8,
    "tags": []
-  },
-  {
-   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-   "source": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-   "time": "2026-12-01 18:00",
-   "impact": 0.12,
-   "confidence": 0.4,
-   "tags": [
-    "订单"
-   ]
   },
   {
    "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
@@ -121,6 +101,17 @@
    "confidence": 0.64,
    "tags": [
     "监管"
+   ]
+  },
+  {
+   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+   "time": "2026-12-01 18:00",
+   "impact": 0.08,
+   "confidence": 0.4,
+   "tags": [
+    "订单"
    ]
   },
   {
@@ -153,19 +144,10 @@
    "tags": []
   },
   {
-   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-   "time": "2026-12-04 23:19",
-   "impact": 0.0,
-   "confidence": 0.8,
-   "tags": []
-  },
-  {
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "time": "2026-12-06 04:22",
+   "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+   "time": "2026-12-07 23:00",
    "impact": 0.0,
    "confidence": 0.62,
    "tags": []
@@ -173,12 +155,24 @@
  ],
  "primary": [
   {
+   "company": "Coherent",
+   "form": "8-K",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
+   "title": "8-K",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
    "company": "Amazon",
    "form": "8-K",
    "date": "2026-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
    "title": "FORM 8-K",
-   "age": 3,
+   "age": 4,
    "items": [],
    "labels": [],
    "signal": "",
@@ -190,7 +184,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
    "title": "FORM 10-Q",
-   "age": 6,
+   "age": 7,
    "items": [],
    "labels": [],
    "signal": "",
@@ -202,7 +196,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
    "title": "FORM 8-K",
-   "age": 6,
+   "age": 7,
    "items": [],
    "labels": [],
    "signal": "",
@@ -214,7 +208,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
    "title": "6-K",
-   "age": 12,
+   "age": 13,
    "items": [],
    "labels": [],
    "signal": "",
@@ -226,7 +220,7 @@
    "date": "2026-11-25",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
    "title": "6-K",
-   "age": 12,
+   "age": 13,
    "items": [],
    "labels": [],
    "signal": "",
@@ -237,42 +231,6 @@
    "form": "8-K",
    "date": "2026-11-24",
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
-   "title": "8-K",
-   "age": 13,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "NVIDIA",
-   "form": "8-K",
-   "date": "2026-11-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-   "title": "8-K",
-   "age": 14,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "Meta",
-   "form": "8-K",
-   "date": "2026-11-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
-   "title": "8-K",
-   "age": 14,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "Lumentum",
-   "form": "8-K",
-   "date": "2026-11-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026075535/lite-20261118.htm",
    "title": "8-K",
    "age": 14,
    "items": [],
