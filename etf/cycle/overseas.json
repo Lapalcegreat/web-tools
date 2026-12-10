@@ -1,31 +1,53 @@
 {
- "updatedAt": "2026-12-08 20:10",
- "score": 45.8,
+ "updatedAt": "2026-12-10 20:10",
+ "score": 49.7,
  "stats": {
-  "count": 23,
-  "high": 2,
-  "low": 21,
-  "pos": 1,
-  "neg": 1,
-  "sources": 6,
-  "official": 7,
+  "count": 35,
+  "high": 7,
+  "low": 28,
+  "pos": 3,
+  "neg": 4,
+  "sources": 9,
+  "official": 11,
   "officialImpact": 0
  },
  "items": [
   {
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "source": "TechCrunch",
-   "tier": "trade",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "time": "2026-12-07 23:47",
-   "ageH": 20.4,
-   "impact": -2.17,
-   "confidence": 0.7,
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "source": "CNBC Tech",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "time": "2026-12-10 07:12",
+   "ageH": 13.0,
+   "impact": 1.91,
+   "confidence": 0.95,
    "tags": [
+    "capex",
     "官方"
    ],
    "sources": [
-    "TechCrunch"
+    "CNBC Tech"
+   ],
+   "multiSource": false,
+   "official": true,
+   "direction": "pos",
+   "status": "high"
+  },
+  {
+   "title": "Facebook owner Meta abandons use of NDAs for AI data center building",
+   "source": "Tom's Hardware",
+   "tier": "trade",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+   "time": "2026-12-08 21:10",
+   "ageH": 47.0,
+   "impact": -1.57,
+   "confidence": 0.82,
+   "tags": [
+    "监管",
+    "官方"
+   ],
+   "sources": [
+    "Tom's Hardware"
    ],
    "multiSource": false,
    "official": true,
@@ -33,86 +55,168 @@
    "status": "high"
   },
   {
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "source": "TechCrunch",
+   "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
+   "source": "Tom's Hardware",
    "tier": "trade",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "time": "2026-12-08 05:23",
-   "ageH": 14.8,
-   "impact": 0.97,
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
+   "time": "2026-12-08 22:29",
+   "ageH": 45.7,
+   "impact": -1.39,
    "confidence": 0.62,
+   "tags": [
+    "监管"
+   ],
+   "sources": [
+    "Tom's Hardware"
+   ],
+   "multiSource": false,
+   "direction": "neg",
+   "status": "ok"
+  },
+  {
+   "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+   "source": "CNBC Tech",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "time": "2026-12-10 15:18",
+   "ageH": 4.9,
+   "impact": 1.2,
+   "confidence": 0.88,
+   "tags": [
+    "官方"
+   ],
+   "sources": [
+    "CNBC Tech"
+   ],
+   "multiSource": false,
+   "official": true,
+   "direction": "pos",
+   "status": "high"
+  },
+  {
+   "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+   "source": "CNBC Tech",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+   "time": "2026-12-09 08:24",
+   "ageH": 35.8,
+   "impact": 0.96,
+   "confidence": 0.92,
    "tags": [],
    "sources": [
-    "TechCrunch"
+    "CNBC Tech"
    ],
    "multiSource": false,
    "direction": "pos",
-   "status": "ok"
+   "status": "high"
+  },
+  {
+   "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+   "source": "CNBC Tech",
+   "tier": "major",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+   "time": "2026-12-08 19:59",
+   "ageH": 48.2,
+   "impact": -0.67,
+   "confidence": 0.88,
+   "tags": [
+    "监管",
+    "官方"
+   ],
+   "sources": [
+    "CNBC Tech"
+   ],
+   "multiSource": false,
+   "official": true,
+   "direction": "neg",
+   "status": "high"
+  },
+  {
+   "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+   "source": "MarketWatch",
+   "tier": "major",
+   "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+   "time": "2026-12-10 19:50",
+   "ageH": 0.3,
+   "impact": -0.53,
+   "confidence": 0.95,
+   "tags": [
+    "官方"
+   ],
+   "sources": [
+    "MarketWatch"
+   ],
+   "multiSource": false,
+   "official": true,
+   "direction": "neg",
+   "status": "high"
   }
  ],
  "pending": [
   {
-   "title": "AOI's $2.2B hyperscaler deal spotlights a swing back to data centers",
-   "source": "Light Reading",
-   "url": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
-   "time": "2026-11-30 22:00",
-   "impact": 0.37,
-   "confidence": 0.62,
-   "tags": [
-    "技术"
-   ]
-  },
-  {
-   "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
-   "source": "Google Cloud Blog",
-   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
-   "time": "2026-12-03 01:00",
-   "impact": -0.29,
-   "confidence": 0.4,
+   "title": "New Data Center Demos an Energy-Saving Mode",
+   "source": "IEEE Spectrum AI",
+   "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+   "time": "2026-12-09 22:00",
+   "impact": -1.07,
+   "confidence": 0.1,
    "tags": [
     "订单",
+    "价格",
     "监管"
    ]
   },
   {
-   "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-   "time": "2026-12-08 10:17",
-   "impact": 0.18,
-   "confidence": 0.8,
-   "tags": []
-  },
-  {
-   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-   "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-   "time": "2026-12-06 18:24",
-   "impact": -0.12,
-   "confidence": 0.8,
-   "tags": []
-  },
-  {
-   "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-   "source": "Google Cloud Blog",
-   "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
-   "time": "2026-12-02 22:00",
-   "impact": -0.1,
-   "confidence": 0.64,
+   "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+   "time": "2026-12-09 05:30",
+   "impact": -0.29,
+   "confidence": 0.7,
    "tags": [
-    "监管"
+    "监管",
+    "官方"
    ]
   },
   {
-   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-   "source": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-   "time": "2026-12-01 18:00",
-   "impact": 0.08,
-   "confidence": 0.4,
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "time": "2026-12-10 17:28",
+   "impact": 0.22,
+   "confidence": 0.88,
    "tags": [
-    "订单"
+    "官方"
    ]
+  },
+  {
+   "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+   "time": "2026-12-10 19:00",
+   "impact": -0.21,
+   "confidence": 0.78,
+   "tags": [
+    "官方"
+   ]
+  },
+  {
+   "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+   "time": "2026-12-09 20:28",
+   "impact": -0.16,
+   "confidence": 0.62,
+   "tags": []
+  },
+  {
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "time": "2026-12-10 00:30",
+   "impact": -0.13,
+   "confidence": 0.62,
+   "tags": []
   },
   {
    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
@@ -120,47 +224,136 @@
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
    "time": "2026-12-04 00:00",
    "impact": 0.07,
-   "confidence": 0.18,
-   "tags": []
+   "confidence": 0.26,
+   "tags": [
+    "官方"
+   ]
   },
   {
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
    "source": "NVIDIA Blog",
    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
    "time": "2026-12-02 02:00",
-   "impact": 0.06,
-   "confidence": 0.48,
+   "impact": 0.04,
+   "confidence": 0.56,
    "tags": [
     "官方"
    ]
   },
   {
-   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
    "source": "CNBC Tech",
-   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-   "time": "2026-12-05 21:52",
+   "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+   "time": "2026-12-10 05:40",
    "impact": 0.0,
-   "confidence": 0.8,
+   "confidence": 0.92,
    "tags": []
   },
   {
-   "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
-   "time": "2026-12-07 23:00",
+   "title": "TSMC’s November sales jump as AI chip demand stays strong",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+   "time": "2026-12-10 13:56",
    "impact": 0.0,
-   "confidence": 0.62,
-   "tags": []
+   "confidence": 0.88,
+   "tags": [
+    "订单",
+    "官方"
+   ]
   }
  ],
  "primary": [
+  {
+   "company": "TSMC",
+   "form": "6-K",
+   "date": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+   "title": "6-K",
+   "age": 0,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
+   "company": "NVIDIA",
+   "form": "10-Q",
+   "date": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "title": "10-Q",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
+   "company": "NVIDIA",
+   "form": "8-K",
+   "date": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "title": "8-K",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
+   "company": "Microsoft",
+   "form": "8-K",
+   "date": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+   "title": "8-K",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
+   "company": "Broadcom",
+   "form": "8-K",
+   "date": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "title": "8-K",
+   "age": 1,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
+   "company": "Meta",
+   "form": "8-K",
+   "date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+   "title": "8-K",
+   "age": 2,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
+  {
+   "company": "AMD",
+   "form": "8-K",
+   "date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+   "title": "8-K",
+   "age": 2,
+   "items": [],
+   "labels": [],
+   "signal": "",
+   "impact": 0.0
+  },
   {
    "company": "Coherent",
    "form": "8-K",
    "date": "2026-12-07",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
    "title": "8-K",
-   "age": 1,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -172,7 +365,7 @@
    "date": "2026-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
    "title": "FORM 8-K",
-   "age": 4,
+   "age": 6,
    "items": [],
    "labels": [],
    "signal": "",
@@ -184,7 +377,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
    "title": "FORM 10-Q",
-   "age": 7,
+   "age": 9,
    "items": [],
    "labels": [],
    "signal": "",
@@ -196,43 +389,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
    "title": "FORM 8-K",
-   "age": 7,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "TSMC",
-   "form": "6-K",
-   "date": "2026-11-25",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
-   "title": "6-K",
-   "age": 13,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "TSMC",
-   "form": "6-K",
-   "date": "2026-11-25",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
-   "title": "6-K",
-   "age": 13,
-   "items": [],
-   "labels": [],
-   "signal": "",
-   "impact": 0.0
-  },
-  {
-   "company": "Alphabet",
-   "form": "8-K",
-   "date": "2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
-   "title": "8-K",
-   "age": 14,
+   "age": 9,
    "items": [],
    "labels": [],
    "signal": "",
