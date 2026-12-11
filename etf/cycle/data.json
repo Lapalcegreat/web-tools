@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10 21:32",
+ "updatedAt": "2026-12-11 18:49",
  "themes": [
   {
    "id": "ai",
@@ -10,19 +10,19 @@
     {
      "code": "300308",
      "name": "中际旭创",
-     "price": 404.52,
-     "chg": 2.232275289232,
-     "mcap": 484786707831.9,
-     "pe": 18.71527721,
-     "pb": 5.13746474,
-     "pePct": 4.24,
-     "pbPct": 33.68,
-     "ps": 5.8561714,
-     "psPct": 36.8,
-     "peg": 0.08835961508216766,
-     "drawdown": -70.7,
-     "turnover": 2.77,
-     "amtRatio": 1.45,
+     "price": 413.55,
+     "chg": 0.773787933744,
+     "mcap": 488537928881.5,
+     "pe": 18.86009377,
+     "pb": 5.17721782,
+     "pePct": 4.5600000000000005,
+     "pbPct": 34.0,
+     "ps": 5.90148574,
+     "psPct": 36.88,
+     "peg": 0.08904333113700047,
+     "drawdown": -70.1,
+     "turnover": 3.52,
+     "amtRatio": 1.41,
      "revYoy": 178.134819531741,
      "proYoy": 211.808043670134,
      "proQoq": 26.645946114878,
@@ -43,27 +43,27 @@
       "growth": 82.5,
       "quality": 71.9,
       "supply": 89.6,
-      "valuation": 89.5,
-      "crowd": 71.7,
-      "total": 81.7
+      "valuation": 89.2,
+      "crowd": 68.2,
+      "total": 81.2
      }
     },
     {
      "code": "300502",
      "name": "新易盛",
-     "price": 177.4,
-     "chg": 3.455467869222,
-     "mcap": 255976132264.28,
-     "pe": 17.56008159,
-     "pb": 9.15584954,
-     "pePct": 13.44,
-     "pbPct": 53.44,
-     "ps": 6.36963175,
-     "psPct": 24.16,
-     "peg": 0.22021609302274014,
-     "drawdown": -70.9,
-     "turnover": 5.07,
-     "amtRatio": 1.93,
+     "price": 183.53,
+     "chg": -1.923391271182,
+     "mcap": 251052709680.0,
+     "pe": 17.22233251,
+     "pb": 8.97974673,
+     "pePct": 12.64,
+     "pbPct": 52.480000000000004,
+     "ps": 6.24711881,
+     "psPct": 23.52,
+     "peg": 0.21598047586809202,
+     "drawdown": -69.9,
+     "turnover": 6.11,
+     "amtRatio": 1.88,
      "revYoy": 92.973636160318,
      "proYoy": 79.740228558985,
      "proQoq": 11.116600945351,
@@ -84,27 +84,27 @@
       "growth": 71.9,
       "quality": 58.3,
       "supply": 32.6,
-      "valuation": 79.9,
-      "crowd": 48.2,
-      "total": 61.5
+      "valuation": 80.6,
+      "crowd": 43.3,
+      "total": 61.1
      }
     },
     {
      "code": "002384",
      "name": "东山精密",
-     "price": 74.43,
-     "chg": 1.500068184917,
-     "mcap": 144915852479.76,
-     "pe": 26.58258581,
-     "pb": 5.50192824,
-     "pePct": 60.4,
-     "pbPct": 76.55999999999999,
-     "ps": 2.48000978,
-     "psPct": 73.52,
-     "peg": 0.07998560828293644,
-     "drawdown": -73.0,
-     "turnover": 7.67,
-     "amtRatio": 1.69,
+     "price": 72.75,
+     "chg": -2.257154373237,
+     "mcap": 141644877978.0,
+     "pe": 25.98257581,
+     "pb": 5.37774123,
+     "pePct": 59.12,
+     "pbPct": 76.16000000000001,
+     "ps": 2.42403213,
+     "psPct": 73.2,
+     "peg": 0.07818020962199088,
+     "drawdown": -73.6,
+     "turnover": 6.57,
+     "amtRatio": 1.63,
      "revYoy": 67.633165441457,
      "proYoy": 332.342109795156,
      "proQoq": 52.066802256515,
@@ -125,27 +125,27 @@
       "growth": 95.9,
       "quality": 50.0,
       "supply": 56.5,
-      "valuation": 50.7,
-      "crowd": 38.6,
-      "total": 62.7
+      "valuation": 51.4,
+      "crowd": 46.0,
+      "total": 63.7
      }
     },
     {
      "code": "300394",
      "name": "天孚通信",
-     "price": 138.55,
-     "chg": 0.991325898389,
-     "mcap": 151133816635.15,
-     "pe": 57.34823947,
-     "pb": 22.96936873,
-     "pePct": 54.879999999999995,
-     "pbPct": 76.48,
-     "ps": 25.2052299,
-     "psPct": 65.60000000000001,
-     "peg": 1.3595707732827127,
-     "drawdown": -60.9,
-     "turnover": 4.65,
-     "amtRatio": 1.38,
+     "price": 134.67,
+     "chg": -2.800433056658,
+     "mcap": 146901415274.31,
+     "pe": 55.74224041,
+     "pb": 22.32612693,
+     "pePct": 52.400000000000006,
+     "pbPct": 76.24,
+     "ps": 24.49937431,
+     "psPct": 63.75999999999999,
+     "peg": 1.321496903813054,
+     "drawdown": -62.0,
+     "turnover": 4.93,
+     "amtRatio": 1.35,
      "revYoy": 21.250922102987,
      "proYoy": 42.181135838579,
      "proQoq": 13.480540820735,
@@ -166,27 +166,27 @@
       "growth": 48.7,
       "quality": 87.5,
       "supply": 27.8,
-      "valuation": 45.5,
-      "crowd": 62.4,
-      "total": 54.7
+      "valuation": 47.2,
+      "crowd": 61.4,
+      "total": 54.9
      }
     },
     {
      "code": "300476",
      "name": "胜宏科技",
-     "price": 130.35,
-     "chg": 4.656764351666,
-     "mcap": 128106000374.55,
-     "pe": 28.78187867,
-     "pb": 3.34372079,
-     "pePct": 37.44,
-     "pbPct": 44.64,
-     "ps": 5.4200551,
-     "psPct": 68.64,
-     "peg": 6.721894624825269,
-     "drawdown": -66.8,
-     "turnover": 4.51,
-     "amtRatio": 1.16,
+     "price": 127.5,
+     "chg": -2.186421173763,
+     "mcap": 125305063657.5,
+     "pe": 28.15258558,
+     "pb": 3.27061297,
+     "pePct": 35.120000000000005,
+     "pbPct": 43.76,
+     "ps": 5.30154986,
+     "psPct": 68.32000000000001,
+     "peg": 6.574925697341055,
+     "drawdown": -67.6,
+     "turnover": 3.68,
+     "amtRatio": 1.13,
      "revYoy": 30.76538658107,
      "proYoy": 4.281810453217,
      "proQoq": -11.435776622577,
@@ -207,9 +207,9 @@
       "growth": 23.7,
       "quality": 54.1,
       "supply": 32.2,
-      "valuation": 45.1,
-      "crowd": 67.9,
-      "total": 41.6
+      "valuation": 46.5,
+      "crowd": 73.2,
+      "total": 42.5
      }
     }
    ],
@@ -217,13 +217,13 @@
     "growth": 71.9,
     "quality": 58.3,
     "supply": 32.6,
-    "valuation": 50.7,
-    "crowd": 62.4,
-    "total": 56.9,
-    "drawdown": -70.7,
+    "valuation": 51.4,
+    "crowd": 61.4,
+    "total": 56.1,
+    "drawdown": -69.9,
     "accel": -11.2,
-    "news": 59.2,
-    "newsDomestic": 65.5,
+    "news": 49.4,
+    "newsDomestic": 49.2,
     "overseas": 49.7,
     "industry": 57.6
    },
@@ -231,11 +231,11 @@
    "stageEn": "Stage 4 Valuation De-rating",
    "reasons": [
     "增速二阶导 -11pct",
-    "股价距 2 年高点 -71%"
+    "股价距 2 年高点 -70%"
    ],
    "reasonsEn": [
     "Growth acceleration -11pct",
-    "price -71% from 2-year high"
+    "price -70% from 2-year high"
    ],
    "inputs": {
     "capexGrowth": 45,
@@ -248,95 +248,95 @@
    "overseasAt": "2026-12-10 20:10",
    "news": [
     {
-     "date": "2026-12-10 21:10",
-     "title": "科创板晚报|DeepSeek计划明年2月初前提交IPO文件 沐曦股份拟1亿元-2亿元回购",
-     "url": "https://finance.eastmoney.com/a/202612103952597883.html",
-     "media": "科创板日报"
+     "date": "2026-12-11 18:43",
+     "title": "富乐德募投项目延期至2028年2月28日",
+     "url": "https://finance.eastmoney.com/a/202612113953613425.html",
+     "media": "财中社"
     },
     {
-     "date": "2026-12-10 20:58",
-     "title": "第三季度晶圆代工景气上行巨头产值突破600亿美元 国产代工厂盈利弹性凸显",
-     "url": "https://finance.eastmoney.com/a/202612103952586240.html",
-     "media": "证券时报网"
+     "date": "2026-12-11 18:42",
+     "title": "奥比中光：1010万股限售股将于12月22日上市流通",
+     "url": "https://finance.eastmoney.com/a/202612113953613557.html",
+     "media": "财中社"
     },
     {
-     "date": "2026-12-10 20:51",
-     "title": "宝利国际：拟3.142亿元取得创凯智能60.4231%股权",
-     "url": "https://finance.eastmoney.com/a/202612103952568627.html",
-     "media": "上海证券报·中国证券网"
-    },
-    {
-     "date": "2026-12-10 20:49",
-     "title": "双第一！这座城市IPO数量领跑全国",
-     "url": "https://finance.eastmoney.com/a/202612103952566978.html",
-     "media": "21世纪经济报道"
-    },
-    {
-     "date": "2026-12-10 20:41",
-     "title": "12月10日晚间上市公司利好消息一览(附名单)",
-     "url": "https://finance.eastmoney.com/a/202612103952569122.html",
-     "media": "东方财富研究中心"
-    },
-    {
-     "date": "2026-12-10 20:36",
-     "title": "国民技术“AH”股短线齐涨 算力链突破口还是市场情绪？",
-     "url": "https://finance.eastmoney.com/a/202612103952560492.html",
+     "date": "2026-12-11 18:40",
+     "title": "思林杰：拟2.16亿元收购光通信测试仪器仪表与方案提供商深圳威湃90%股权",
+     "url": "https://finance.eastmoney.com/a/202612113953608438.html",
      "media": "财联社"
     },
     {
-     "date": "2026-12-10 20:28",
-     "title": "突发！60亿光刻胶概念股被科创半导体ETF华夏举牌|盘后公告集锦",
-     "url": "https://finance.eastmoney.com/a/202612103952555077.html",
-     "media": "财联社"
-    },
-    {
-     "date": "2026-12-10 20:26",
-     "title": "【财闻联播】DeepSeek新消息，事关IPO！沐曦股份，拟回购",
-     "url": "https://forex.eastmoney.com/a/202612103952555474.html",
-     "media": "证券时报网"
-    },
-    {
-     "date": "2026-12-10 20:19",
-     "title": "光通信概念股Ciena盘前跌超5%",
-     "url": "https://finance.eastmoney.com/a/202612103952554557.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-12-10 20:16",
-     "title": "光通信概念股Ciena盘前跌超5%",
-     "url": "https://finance.eastmoney.com/a/202612103952548953.html",
-     "media": "东方财富Choice数据"
-    },
-    {
-     "date": "2026-12-10 20:14",
-     "title": "欲切入光通信领域！宝利国际拟3.14亿元取得创凯智能60.42%股权",
-     "url": "https://finance.eastmoney.com/a/202612103952550015.html",
-     "media": "北京商报"
-    },
-    {
-     "date": "2026-12-10 20:01",
-     "title": "美股前瞻：三大股指期货齐跌 11月CPI数据今晚21：30揭晓",
-     "url": "https://stock.eastmoney.com/a/202612103952550320.html",
+     "date": "2026-12-11 18:39",
+     "title": "晚报丨内塔尼亚胡下台、美国国会施压，国际油价创四个月新低；存储超级周期显裂痕；黄仁勋承诺收紧AI芯片管控；MiniMax称M4内部版已攻破多项密码学难题",
+     "url": "https://hk.eastmoney.com/a/202612113953605367.html",
      "media": "东方财富(国际)"
     },
     {
-     "date": "2026-12-10 19:58",
-     "title": "宝利国际：3.14亿元控股创凯智能，切入光通信装备赛道蓄力转型",
-     "url": "https://finance.eastmoney.com/a/202612103952547468.html",
-     "media": "证券时报网"
+     "date": "2026-12-11 18:39",
+     "title": "利好频传！可控核聚变产业加速演进，重磅产业大会临近有望带来边际催化丨机会前瞻",
+     "url": "https://finance.eastmoney.com/a/202612113953608952.html",
+     "media": "21世纪经济报道"
     },
     {
-     "date": "2026-12-10 19:55",
-     "title": "剑桥科技15.2亿元入股苏州鼎芯：76亿元作价未经评估，标的估值一年陡增约12倍",
-     "url": "https://finance.eastmoney.com/a/202612103952530797.html",
-     "media": "时代财经"
+     "date": "2026-12-11 18:36",
+     "title": "市场专家：科创板整体趋势向好 多层次金融支持有力有效",
+     "url": "https://finance.eastmoney.com/a/202612113953606773.html",
+     "media": "财联社"
+    },
+    {
+     "date": "2026-12-11 18:28",
+     "title": "远东股份：拟在泰国投资建设生产基地 总投资金额19.48亿元",
+     "url": "https://finance.eastmoney.com/a/202612113953607447.html",
+     "media": "上海证券报·中国证券网"
+    },
+    {
+     "date": "2026-12-11 18:24",
+     "title": "停牌前大涨10.20%，珂玛科技组合拳收购沈阳晶润，回应内幕信息泄露质疑",
+     "url": "https://finance.eastmoney.com/a/202612113953609537.html",
+     "media": "蓝鲸财经"
+    },
+    {
+     "date": "2026-12-11 18:20",
+     "title": "清新环境：清新环境联合体前期重大合同进展，变更诉讼请求金额至3.28亿元",
+     "url": "https://finance.eastmoney.com/a/202612113953610438.html",
+     "media": "南方财经网"
+    },
+    {
+     "date": "2026-12-11 18:05",
+     "title": "炬光科技调整2026年度定增方案",
+     "url": "https://finance.eastmoney.com/a/202612113953597269.html",
+     "media": "财中社"
+    },
+    {
+     "date": "2026-12-11 17:57",
+     "title": "金融AI如何兑现业务价值？百度杨熙：“有据可依”贯穿投研全程",
+     "url": "https://finance.eastmoney.com/a/202612113953589268.html",
+     "media": "21世纪经济报道"
+    },
+    {
+     "date": "2026-12-11 17:51",
+     "title": "【调研快报】金达威接待广发基金等44家机构调研",
+     "url": "https://stock.eastmoney.com/a/202612113953577494.html",
+     "media": "东方财富Choice数据"
+    },
+    {
+     "date": "2026-12-11 17:50",
+     "title": "邹迎光任中信证券董事长完成工商变更",
+     "url": "https://finance.eastmoney.com/a/202612113953593372.html",
+     "media": "南方财经网"
+    },
+    {
+     "date": "2026-12-11 17:43",
+     "title": "40.07亿元主力资金今日撤离电子板块",
+     "url": "https://finance.eastmoney.com/a/202612113953582396.html",
+     "media": "证券时报网"
     }
    ],
    "newsStats": {
-    "count": 14,
-    "pos": 7,
+    "count": 30,
+    "pos": 2,
     "neg": 1,
-    "score": 65.5
+    "score": 49.2
    }
   },
   {
@@ -349,15 +349,15 @@
      "code": "300750",
      "name": "宁德时代",
      "price": 202.12,
-     "chg": 1.272672612486,
-     "mcap": 935259706534.32,
-     "pe": 10.66464291,
-     "pb": 2.41743516,
-     "pePct": 0.24,
-     "pbPct": 0.24,
-     "ps": 1.6048597,
-     "psPct": 1.04,
-     "peg": 0.33746309707360955,
+     "chg": 2.087868592915,
+     "mcap": 954786700209.24,
+     "pe": 10.88730664,
+     "pb": 2.46790803,
+     "pePct": 0.5599999999999999,
+     "pbPct": 0.5599999999999999,
+     "ps": 1.63836706,
+     "psPct": 2.0,
+     "peg": 0.3445088830943777,
      "drawdown": -55.9,
      "turnover": 1.06,
      "amtRatio": 1.34,
@@ -381,23 +381,23 @@
       "growth": 49.2,
       "quality": 42.9,
       "supply": 42.5,
-      "valuation": 99.8,
+      "valuation": 99.6,
       "crowd": 81.3,
-      "total": 61.5
+      "total": 61.4
      }
     },
     {
      "code": "601012",
      "name": "隆基绿能",
      "price": 10.72,
-     "chg": 0.18691588785,
-     "mcap": 81236908609.76,
-     "pe": -10.5101752,
-     "pb": 1.75625713,
+     "chg": -1.585820895522,
+     "mcap": 79948636738.15,
+     "pe": -10.34350265,
+     "pb": 1.72840604,
      "pePct": null,
-     "pbPct": 6.239999999999999,
-     "ps": 1.28342756,
-     "psPct": 21.759999999999998,
+     "pbPct": 5.6000000000000005,
+     "ps": 1.2630747,
+     "psPct": 19.919999999999998,
      "peg": null,
      "drawdown": -53.0,
      "turnover": 0.84,
@@ -422,26 +422,26 @@
       "growth": 15.9,
       "quality": 21.8,
       "supply": 34.6,
-      "valuation": 84.4,
+      "valuation": 85.8,
       "crowd": 95.8,
-      "total": 44.4
+      "total": 44.7
      }
     },
     {
      "code": "300274",
      "name": "阳光电源",
-     "price": 67.49,
-     "chg": 1.902461120338,
-     "mcap": 139921039005.76,
-     "pe": 17.10714875,
-     "pb": 2.82985657,
-     "pePct": 34.96,
-     "pbPct": 0.48,
-     "ps": 1.95297736,
-     "psPct": 16.0,
+     "price": 66.25,
+     "chg": -1.837309230997,
+     "mcap": 137350256840.0,
+     "pe": 16.79283753,
+     "pb": 2.77786335,
+     "pePct": 33.68,
+     "pbPct": 0.24,
+     "ps": 1.91709513,
+     "psPct": 13.52,
      "peg": null,
-     "drawdown": -66.9,
-     "turnover": 2.76,
+     "drawdown": -67.5,
+     "turnover": 2.47,
      "amtRatio": 0.79,
      "revYoy": -26.413954050989,
      "proYoy": -44.458235484251,
@@ -463,24 +463,24 @@
       "growth": 6.9,
       "quality": 41.5,
       "supply": 22.9,
-      "valuation": 76.5,
-      "crowd": 85.8,
-      "total": 41.5
+      "valuation": 77.5,
+      "crowd": 87.5,
+      "total": 41.9
      }
     },
     {
      "code": "002460",
      "name": "赣锋锂业",
      "price": 33.54,
-     "chg": 1.329305135952,
-     "mcap": 70323130310.16,
-     "pe": 10.65547112,
-     "pb": 1.4613515,
-     "pePct": 40.57471264367816,
-     "pbPct": 9.28,
-     "ps": 1.57619814,
-     "psPct": 0.72,
-     "peg": 0.0005453018182948486,
+     "chg": -0.626118067979,
+     "mcap": 69882824485.32,
+     "pe": 10.58875529,
+     "pb": 1.45220172,
+     "pePct": 40.3448275862069,
+     "pbPct": 8.64,
+     "ps": 1.56632928,
+     "psPct": 0.5599999999999999,
+     "peg": 0.0005418875850809118,
      "drawdown": -63.3,
      "turnover": 1.87,
      "amtRatio": 0.57,
@@ -504,7 +504,7 @@
       "growth": 91.8,
       "quality": 51.6,
       "supply": 92.7,
-      "valuation": 77.4,
+      "valuation": 77.7,
       "crowd": 95.0,
       "total": 80.2
      }
@@ -512,18 +512,18 @@
     {
      "code": "600438",
      "name": "通威股份",
-     "price": 11.39,
-     "chg": 1.154529307282,
-     "mcap": 51277682661.06,
-     "pe": -4.64387524,
-     "pb": 1.67232006,
+     "price": 11.43,
+     "chg": 0.351185250219,
+     "mcap": 51457762319.22,
+     "pe": -4.66018384,
+     "pb": 1.678193,
      "pePct": null,
-     "pbPct": 14.16,
-     "ps": 0.6585396,
-     "psPct": 7.12,
+     "pbPct": 15.040000000000001,
+     "ps": 0.6608523,
+     "psPct": 7.359999999999999,
      "peg": null,
-     "drawdown": -62.3,
-     "turnover": 0.46,
+     "drawdown": -62.2,
+     "turnover": 0.75,
      "amtRatio": 0.52,
      "revYoy": -9.694357384684,
      "proYoy": -28.245354546407,
@@ -545,9 +545,9 @@
       "growth": 4.4,
       "quality": 7.8,
       "supply": 34.1,
-      "valuation": 90.1,
+      "valuation": 89.6,
       "crowd": 100.0,
-      "total": 39.8
+      "total": 39.6
      }
     }
    ],
@@ -555,13 +555,13 @@
     "growth": 15.9,
     "quality": 41.5,
     "supply": 34.6,
-    "valuation": 84.4,
+    "valuation": 85.8,
     "crowd": 95.0,
-    "total": 49.4,
-    "drawdown": -62.3,
+    "total": 49.6,
+    "drawdown": -62.2,
     "accel": -10.4,
-    "news": 55.4,
-    "newsDomestic": 59.2,
+    "news": 55.0,
+    "newsDomestic": 58.5,
     "overseas": 49.7,
     "industry": null
    },
@@ -578,95 +578,95 @@
    "overseasAt": "2026-12-10 20:10",
    "news": [
     {
-     "date": "2026-12-10 21:17",
-     "title": "湖北能源：11月份完成发电量26.51亿千瓦时 同比增加1.30%",
-     "url": "https://finance.eastmoney.com/a/202612103952612218.html",
-     "media": "中国证券报·中证网"
-    },
-    {
-     "date": "2026-12-10 21:13",
-     "title": "华为的船票，难救深蓝的目标",
-     "url": "https://finance.eastmoney.com/a/202612103952613751.html",
-     "media": "国际金融报"
-    },
-    {
-     "date": "2026-12-10 21:12",
-     "title": "【调研快报】格林美接待财达证券等4家机构调研",
-     "url": "https://stock.eastmoney.com/a/202612103952582894.html",
-     "media": "东方财富Choice数据"
-    },
-    {
-     "date": "2026-12-10 21:08",
-     "title": "碳排放双控倒逼长时储能、构网型并网技术破局",
-     "url": "https://finance.eastmoney.com/a/202612103952601082.html",
+     "date": "2026-12-11 18:35",
+     "title": "晚间公告丨12月11日这些公告有看头",
+     "url": "https://finance.eastmoney.com/a/202612113953606935.html",
      "media": "第一财经"
     },
     {
-     "date": "2026-12-10 21:01",
-     "title": "宝济药业-B达成最高11.25亿元商业化合作丨港股公告精选",
-     "url": "https://finance.eastmoney.com/a/202612103952579380.html",
-     "media": "21世纪经济报道"
-    },
-    {
-     "date": "2026-12-10 21:00",
-     "title": "12月10日东方财富财经晚报（附新闻联播）",
-     "url": "https://finance.eastmoney.com/a/202612103952555111.html",
-     "media": "东方财富Choice数据"
-    },
-    {
-     "date": "2026-12-10 20:56",
-     "title": "绿控传动：补能成网推动电动重卡驶向干线，500公里内工况升级",
-     "url": "https://finance.eastmoney.com/a/202612103952577610.html",
-     "media": "证券时报网"
-    },
-    {
-     "date": "2026-12-10 20:54",
-     "title": "美联储明年或再加息两次，A股趋势性修复待验证",
-     "url": "https://forex.eastmoney.com/a/202612103952571825.html",
-     "media": "第一财经"
-    },
-    {
-     "date": "2026-12-10 20:52",
-     "title": "电科芯片两募投项目双双延期一年，“实体清单”与“非标”设备定制等影响进度",
-     "url": "https://finance.eastmoney.com/a/202612103952569741.html",
-     "media": "深圳商报·读创"
-    },
-    {
-     "date": "2026-12-10 20:51",
-     "title": "京津冀产融协同服务联盟启动",
-     "url": "https://finance.eastmoney.com/a/202612103952571371.html",
+     "date": "2026-12-11 18:23",
+     "title": "林洋能源中标约2.49亿元加纳智能电表订单",
+     "url": "https://finance.eastmoney.com/a/202612113953606864.html",
      "media": "上海证券报·中国证券网"
     },
     {
-     "date": "2026-12-10 20:50",
-     "title": "奥飞数据：关于向控股子公司提供财务资助延期的公告",
-     "url": "https://finance.eastmoney.com/a/202612103952593634.html",
+     "date": "2026-12-11 18:16",
+     "title": "【调研快报】大连热电接待投资者调研",
+     "url": "https://stock.eastmoney.com/a/202612113953596555.html",
+     "media": "东方财富Choice数据"
+    },
+    {
+     "date": "2026-12-11 18:06",
+     "title": "稳预期信号增强，科创板企业加码研发投入与产业链协同",
+     "url": "https://finance.eastmoney.com/a/202612113953592419.html",
+     "media": "澎湃新闻"
+    },
+    {
+     "date": "2026-12-11 18:04",
+     "title": "汽车视点丨智驾收费模式迎“大考” 三大短板亟待补齐",
+     "url": "https://finance.eastmoney.com/a/202612113953589045.html",
+     "media": "新华财经"
+    },
+    {
+     "date": "2026-12-11 18:01",
+     "title": "300093，再签算力大单！占去年营收超52%",
+     "url": "https://finance.eastmoney.com/a/202612113953596659.html",
+     "media": "证券时报网"
+    },
+    {
+     "date": "2026-12-11 17:59",
+     "title": "一代法系神车降至9万多上市",
+     "url": "https://finance.eastmoney.com/a/202612113953601356.html",
+     "media": "国际金融报"
+    },
+    {
+     "date": "2026-12-11 17:57",
+     "title": "永贵智能：签订2145万元换电动力电池柜销售合同",
+     "url": "https://finance.eastmoney.com/a/202612113953589935.html",
+     "media": "第一财经"
+    },
+    {
+     "date": "2026-12-11 17:46",
+     "title": "大唐新能源：前11月发电量同比下降超6%",
+     "url": "https://finance.eastmoney.com/a/202612113953588425.html",
+     "media": "财中社"
+    },
+    {
+     "date": "2026-12-11 17:42",
+     "title": "14.76亿元资金今日流入公用事业股",
+     "url": "https://finance.eastmoney.com/a/202612113953580730.html",
+     "media": "证券时报网"
+    },
+    {
+     "date": "2026-12-11 17:40",
+     "title": "科技创新主线清晰 科创板公司加力培育新质生产力",
+     "url": "https://finance.eastmoney.com/a/202612113953608696.html",
      "media": "证券日报"
     },
     {
-     "date": "2026-12-10 20:49",
-     "title": "达成合作意向40余项 京津冀产融对接交出年度成绩单",
-     "url": "https://finance.eastmoney.com/a/202612103952566225.html",
-     "media": "北京商报"
+     "date": "2026-12-11 17:31",
+     "title": "奋进“两个攀升”·新观察丨产业蝶变 向新攀高",
+     "url": "https://finance.eastmoney.com/a/202612113953573466.html",
+     "media": "山西日报"
     },
     {
-     "date": "2026-12-10 20:49",
-     "title": "双第一！这座城市IPO数量领跑全国",
-     "url": "https://finance.eastmoney.com/a/202612103952566978.html",
-     "media": "21世纪经济报道"
+     "date": "2026-12-11 17:18",
+     "title": "又抢跑！奥迪E7X拿下L3级路试牌照：豪华品牌智驾竞赛进入“落地”阶段",
+     "url": "https://finance.eastmoney.com/a/202612113953554820.html",
+     "media": "时代周报"
     },
     {
-     "date": "2026-12-10 20:47",
-     "title": "振华重工前三季度净利增长46.72％，抢抓海工与港机后市场机遇",
-     "url": "https://finance.eastmoney.com/a/202612103952575326.html",
-     "media": "华夏时报网"
+     "date": "2026-12-11 17:18",
+     "title": "突发！申通地铁取消第三次临时股东会，公司称系业务发展实际需要",
+     "url": "https://finance.eastmoney.com/a/202612113953560175.html",
+     "media": "深圳商报·读创"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 11,
+    "pos": 9,
     "neg": 1,
-    "score": 59.2
+    "score": 58.5
    }
   },
   {
@@ -678,18 +678,18 @@
     {
      "code": "688836",
      "name": "宇树科技",
-     "price": 726.88,
-     "chg": 1.472784889646,
-     "mcap": 293997039459.2,
-     "pe": 524.48533729,
-     "pb": 32.99448932,
-     "pePct": 88.1578947368421,
-     "pbPct": 51.31578947368421,
-     "ps": 125.1333815,
-     "psPct": 82.89473684210526,
-     "peg": 1.9386480820403555,
-     "drawdown": -14.0,
-     "turnover": 953.15,
+     "price": 736.0,
+     "chg": 1.254677525864,
+     "mcap": 297685754240.0,
+     "pe": 531.06593694,
+     "pb": 33.40846376,
+     "pePct": 88.31168831168831,
+     "pbPct": 51.94805194805194,
+     "ps": 126.70340192,
+     "psPct": 83.11688311688312,
+     "peg": 1.9629718638186329,
+     "drawdown": -12.9,
+     "turnover": 1114.99,
      "amtRatio": null,
      "revYoy": 55.711211692603,
      "proYoy": 270.541797734635,
@@ -711,27 +711,27 @@
       "growth": 61.0,
       "quality": 50.1,
       "supply": 26.3,
-      "valuation": 29.1,
-      "crowd": 3.4,
-      "total": 39.3
+      "valuation": 28.7,
+      "crowd": 2.5,
+      "total": 39.1
      }
     },
     {
      "code": "688585",
      "name": "上纬新材",
-     "price": 176.14,
-     "chg": 1.474824288513,
-     "mcap": 71048134769.92,
-     "pe": -160.9458262,
-     "pb": 76.36468664,
+     "price": 175.0,
+     "chg": -0.647212444646,
+     "mcap": 70588302400.0,
+     "pe": -159.90416478,
+     "pb": 75.87044489,
      "pePct": null,
-     "pbPct": 98.56,
-     "ps": 41.15429938,
-     "psPct": 98.24000000000001,
+     "pbPct": 98.48,
+     "ps": 40.88794363,
+     "psPct": 98.08,
      "peg": null,
-     "drawdown": -26.7,
-     "turnover": 197.54,
-     "amtRatio": 1.95,
+     "drawdown": -27.2,
+     "turnover": 177.61,
+     "amtRatio": 1.92,
      "revYoy": -5.50747230798,
      "proYoy": -796.937164649663,
      "proQoq": -184.155985186628,
@@ -752,26 +752,26 @@
       "growth": 1.5,
       "quality": 19.5,
       "supply": 30.2,
-      "valuation": 1.6,
-      "crowd": 11.1,
-      "total": 11.4
+      "valuation": 1.8,
+      "crowd": 12.0,
+      "total": 11.5
      }
     },
     {
      "code": "688017",
      "name": "绿的谐波",
-     "price": 289.82,
-     "chg": 1.794808752766,
-     "mcap": 53132736827.5,
-     "pe": 347.77089545,
-     "pb": 14.6841799,
-     "pePct": 72.64,
-     "pbPct": 89.68,
-     "ps": 70.37988094,
-     "psPct": 82.0,
-     "peg": 11.464362023462463,
-     "drawdown": -40.6,
-     "turnover": 360.59,
+     "price": 295.15,
+     "chg": 1.839072527776,
+     "mcap": 54109886393.75,
+     "pe": 354.16665445,
+     "pb": 14.95423262,
+     "pePct": 73.11999999999999,
+     "pbPct": 91.28,
+     "ps": 71.674218,
+     "psPct": 84.48,
+     "peg": 11.67519995599256,
+     "drawdown": -39.5,
+     "turnover": 418.68,
      "amtRatio": 0.85,
      "revYoy": 45.303519637989,
      "proYoy": 30.334954072304,
@@ -793,27 +793,27 @@
       "growth": 49.5,
       "quality": 32.6,
       "supply": 56.5,
-      "valuation": 16.3,
-      "crowd": 43.1,
-      "total": 38.8
+      "valuation": 15.6,
+      "crowd": 42.4,
+      "total": 38.6
      }
     },
     {
      "code": "002472",
      "name": "双环传动",
-     "price": 41.84,
-     "chg": -1.171128107075,
-     "mcap": 35147404564.2,
-     "pe": 27.39221189,
-     "pb": 3.29631164,
-     "pePct": 34.4,
-     "pbPct": 55.76,
-     "ps": 3.59963625,
-     "psPct": 56.56,
-     "peg": 11.393666675891835,
-     "drawdown": -18.1,
-     "turnover": 4.45,
-     "amtRatio": 1.1,
+     "price": 42.24,
+     "chg": 2.152357920193,
+     "mcap": 35903902510.08,
+     "pe": 27.98179033,
+     "pb": 3.36726006,
+     "pePct": 39.04,
+     "pbPct": 58.8,
+     "ps": 3.67711331,
+     "psPct": 62.56,
+     "peg": 11.638899162104627,
+     "drawdown": -17.4,
+     "turnover": 3.72,
+     "amtRatio": 1.08,
      "revYoy": 10.082666089577,
      "proYoy": 2.404161247578,
      "proQoq": 0.951419987885,
@@ -834,26 +834,26 @@
       "growth": 28.5,
       "quality": 55.7,
       "supply": 43.6,
-      "valuation": 43.9,
-      "crowd": 44.5,
-      "total": 42.3
+      "valuation": 40.8,
+      "crowd": 48.6,
+      "total": 42.0
      }
     },
     {
      "code": "002050",
      "name": "三花智控",
-     "price": 33.61,
-     "chg": 0.059541530217,
-     "mcap": 141409552270.35,
-     "pe": 36.37236763,
-     "pb": 4.31436907,
-     "pePct": 44.56,
-     "pbPct": 11.600000000000001,
-     "ps": 4.3839847,
-     "psPct": 50.8,
+     "price": 33.41,
+     "chg": -0.595060993752,
+     "mcap": 140568079183.35,
+     "pe": 36.15592986,
+     "pb": 4.28869594,
+     "pePct": 43.120000000000005,
+     "pbPct": 10.96,
+     "ps": 4.35789731,
+     "psPct": 49.04,
      "peg": null,
-     "drawdown": -42.2,
-     "turnover": 1.34,
+     "drawdown": -42.6,
+     "turnover": 1.44,
      "amtRatio": 0.58,
      "revYoy": 5.177828385183,
      "proYoy": -5.399228241674,
@@ -875,27 +875,27 @@
       "growth": 22.7,
       "quality": 56.9,
       "supply": 45.8,
-      "valuation": 66.4,
-      "crowd": 87.4,
-      "total": 51.1
+      "valuation": 67.6,
+      "crowd": 87.0,
+      "total": 51.3
      }
     },
     {
      "code": "601689",
      "name": "拓普集团",
-     "price": 48.42,
-     "chg": -1.094589012805,
-     "mcap": 83224945926.2,
-     "pe": 33.63189237,
-     "pb": 3.36365327,
-     "pePct": 34.48,
-     "pbPct": 7.68,
-     "ps": 2.66162351,
-     "psPct": 7.6,
+     "price": 47.89,
+     "chg": 2.359574023805,
+     "mcap": 85188700131.6,
+     "pe": 34.42546176,
+     "pb": 3.44302116,
+     "pePct": 36.96,
+     "pbPct": 9.520000000000001,
+     "ps": 2.72442648,
+     "psPct": 8.959999999999999,
      "peg": null,
-     "drawdown": -41.6,
-     "turnover": 2.72,
-     "amtRatio": 1.22,
+     "drawdown": -42.3,
+     "turnover": 1.9,
+     "amtRatio": 1.19,
      "revYoy": 8.061041846166,
      "proYoy": -15.483350997238,
      "proQoq": -1.280874392367,
@@ -916,27 +916,27 @@
       "growth": 23.7,
       "quality": 44.5,
       "supply": 47.7,
-      "valuation": 74.5,
-      "crowd": 66.0,
-      "total": 48.3
+      "valuation": 72.2,
+      "crowd": 71.5,
+      "total": 48.4
      }
     },
     {
      "code": "003021",
      "name": "兆威机电",
-     "price": 90.13,
-     "chg": 2.452013757905,
-     "mcap": 24754474881.0,
-     "pe": 126.51842746,
-     "pb": 4.84954721,
-     "pePct": 91.28,
-     "pbPct": 64.88000000000001,
-     "ps": 14.37338459,
-     "psPct": 71.36,
+     "price": 91.34,
+     "chg": -1.082954299329,
+     "mcap": 24486395231.0,
+     "pe": 125.14829071,
+     "pb": 4.79702883,
+     "pePct": 90.08,
+     "pbPct": 63.92,
+     "ps": 14.21772741,
+     "psPct": 70.32000000000001,
      "peg": null,
-     "drawdown": -44.3,
-     "turnover": 4.09,
-     "amtRatio": 1.63,
+     "drawdown": -43.6,
+     "turnover": 4.04,
+     "amtRatio": 1.6,
      "revYoy": 0.534552034891,
      "proYoy": -32.353332924018,
      "proQoq": -9.277134977539,
@@ -957,27 +957,27 @@
       "growth": 16.1,
       "quality": 54.7,
       "supply": 47.6,
-      "valuation": 17.5,
-      "crowd": 50.9,
-      "total": 34.1
+      "valuation": 18.6,
+      "crowd": 51.3,
+      "total": 34.4
      }
     },
     {
      "code": "688322",
      "name": "奥比中光",
-     "price": 110.01,
-     "chg": 3.324880247957,
-     "mcap": 45423649567.32,
-     "pe": 484.50588127,
-     "pb": 11.23583403,
-     "pePct": 82.97213622291022,
-     "pbPct": 85.0232558139535,
-     "ps": 48.44210716,
-     "psPct": 90.79069767441861,
+     "price": 113.31,
+     "chg": 2.999727297518,
+     "mcap": 46786235182.92,
+     "pe": 499.03973645,
+     "pb": 11.57287841,
+     "pePct": 84.25925925925925,
+     "pbPct": 88.2899628252788,
+     "ps": 49.89523827,
+     "psPct": 93.21561338289963,
      "peg": null,
-     "drawdown": -25.9,
-     "turnover": 456.56,
-     "amtRatio": 1.27,
+     "drawdown": -23.6,
+     "turnover": 631.2,
+     "amtRatio": 1.28,
      "revYoy": -0.427769029148,
      "proYoy": -31.621715627213,
      "proQoq": -14.272226335737,
@@ -998,9 +998,9 @@
       "growth": 13.3,
       "quality": 58.4,
       "supply": 38.4,
-      "valuation": 16.3,
-      "crowd": 25.2,
-      "total": 29.5
+      "valuation": 14.4,
+      "crowd": 23.5,
+      "total": 28.9
      }
     }
    ],
@@ -1008,118 +1008,118 @@
     "growth": 23.2,
     "quality": 52.4,
     "supply": 44.7,
-    "valuation": 23.3,
-    "crowd": 43.8,
-    "total": 37.4,
-    "drawdown": -33.6,
+    "valuation": 23.6,
+    "crowd": 45.5,
+    "total": 37.7,
+    "drawdown": -33.4,
     "accel": -0.9,
-    "news": 53.7,
-    "newsDomestic": 56.3,
+    "news": 54.7,
+    "newsDomestic": 58.1,
     "overseas": 49.7,
     "industry": null
    },
    "stage": "阶段1 导入期",
    "stageEn": "Stage 1 Introduction",
    "reasons": [
-    "景气 23 尚未兑现、估值 23 偏贵：估值先行"
+    "景气 23 尚未兑现、估值 24 偏贵：估值先行"
    ],
    "reasonsEn": [
-    "Growth 23 not yet materialized, valuation 23 rich: valuation ahead of earnings"
+    "Growth 23 not yet materialized, valuation 24 rich: valuation ahead of earnings"
    ],
    "inputs": {},
    "industry": null,
    "overseasAt": "2026-12-10 20:10",
    "news": [
     {
-     "date": "2026-12-10 21:16",
-     "title": "【长三角日报】王兴兴：具身智能的“GPT时刻”快到了",
-     "url": "https://finance.eastmoney.com/a/202612103952599227.html",
-     "media": "上观新闻"
-    },
-    {
-     "date": "2026-12-10 21:16",
-     "title": "三德科技：暂无向人形机器人方向发展的计划",
-     "url": "https://finance.eastmoney.com/a/202612103952594184.html",
-     "media": "人民财讯"
-    },
-    {
-     "date": "2026-12-10 20:25",
-     "title": "苹果首款桌面机器人或于2027年底问世",
-     "url": "https://finance.eastmoney.com/a/202612103952555263.html",
-     "media": "21世纪经济报道"
-    },
-    {
-     "date": "2026-12-10 20:08",
-     "title": "优必选入选海外人形机器人指数基金前十大成份股",
-     "url": "https://finance.eastmoney.com/a/202612103952546186.html",
-     "media": "中国经营报"
-    },
-    {
-     "date": "2026-12-10 20:03",
-     "title": "数亿元A+轮融资交割，具身智能在产线上“踩准点”",
-     "url": "https://finance.eastmoney.com/a/202612103952550521.html",
-     "media": "新华日报财经"
-    },
-    {
-     "date": "2026-12-10 19:47",
-     "title": "【明日主题前瞻】宇树科技王兴兴称具身智能“GPT时刻”基本接近临界点",
-     "url": "https://finance.eastmoney.com/a/202612103952527775.html",
+     "date": "2026-12-11 17:36",
+     "title": "全球人形机器人市场Q3出货16000台 工业和商业应用正缓慢扩张",
+     "url": "https://finance.eastmoney.com/a/202612113953564357.html",
      "media": "财联社"
     },
     {
-     "date": "2026-12-10 19:15",
-     "title": "优必选入列中东首只人形机器人ETF前十大成分股",
-     "url": "https://finance.eastmoney.com/a/202612103952473044.html",
-     "media": "中国证券报·中证网"
+     "date": "2026-12-11 17:23",
+     "title": "近三个月表现最好的基金，重仓了汽车零部件",
+     "url": "https://finance.eastmoney.com/a/202612113953586139.html",
+     "media": "财闻"
     },
     {
-     "date": "2026-12-10 19:07",
-     "title": "基金收益排位赛进入冲刺期：杨宗昌果断调仓，暂居第一；重仓AI基金经理回撤明显，对板块依旧乐观；原油基金业绩亮眼",
-     "url": "https://finance.eastmoney.com/a/202612103952465335.html",
-     "media": "中新经纬"
+     "date": "2026-12-11 17:18",
+     "title": "【焦点复盘】科创50弱势震荡跌2.82%，芯片产业链全天低迷，人形机器人概念午后再度活跃",
+     "url": "https://finance.eastmoney.com/a/202612113953557179.html",
+     "media": "财联社"
     },
     {
-     "date": "2026-12-10 19:01",
-     "title": "近三个月绩优基金持仓曝光！人形机器人产业链频获青睐",
-     "url": "https://finance.eastmoney.com/a/202612103952475342.html",
+     "date": "2026-12-11 16:54",
+     "title": "A股这一板块，逾130亿元资金流入！",
+     "url": "https://finance.eastmoney.com/a/202612113953525924.html",
      "media": "证券时报网"
     },
     {
-     "date": "2026-12-10 18:49",
-     "title": "具身基座世界模型发布，具身智能赛道迎新进展，机器人ETF易方达（159530）获1.29亿份净申购",
-     "url": "https://stock.eastmoney.com/a/202612103952477386.html",
-     "media": "21世纪经济报道"
+     "date": "2026-12-11 16:51",
+     "title": "港股收盘 | 三大指数本周表现不一 MINIMAX累计涨近50%",
+     "url": "https://finance.eastmoney.com/a/202612113953517985.html",
+     "media": "财联社"
     },
     {
-     "date": "2026-12-10 18:42",
-     "title": "押中新能源、储能、算力三大赛道 大潮炭能量产“下一个稀土”",
-     "url": "https://finance.eastmoney.com/a/202612103952611350.html",
-     "media": "大河财立方"
+     "date": "2026-12-11 16:44",
+     "title": "A股“股王”年内新高！高股息蓝筹股本周集体走强",
+     "url": "https://finance.eastmoney.com/a/202612113953508416.html",
+     "media": "证券时报"
     },
     {
-     "date": "2026-12-10 18:32",
-     "title": "北京人形旗下具身自进化框架登顶英伟达RoboLab机器人基础模型榜单",
-     "url": "https://finance.eastmoney.com/a/202612103952442073.html",
-     "media": "时代财经"
+     "date": "2026-12-11 16:39",
+     "title": "火了！旅游股成为近期最强板块",
+     "url": "https://finance.eastmoney.com/a/202612113953510913.html",
+     "media": "证券时报"
     },
     {
-     "date": "2026-12-10 18:24",
-     "title": "近三个月绩优基金持仓曝光！这一产业链频获青睐",
-     "url": "https://finance.eastmoney.com/a/202612103952436751.html",
+     "date": "2026-12-11 16:28",
+     "title": "【调研快报】奥比中光接待New harvest Wealth Securities Company等81家机构调研",
+     "url": "https://stock.eastmoney.com/a/202612113953484576.html",
+     "media": "东方财富Choice数据"
+    },
+    {
+     "date": "2026-12-11 16:25",
+     "title": "当机器人切入情绪消费赛道，“萌”能否成为行业新增长点？专访星娱智造CEO吴里佳",
+     "url": "https://finance.eastmoney.com/a/202612113953490941.html",
+     "media": "财闻"
+    },
+    {
+     "date": "2026-12-11 16:20",
+     "title": "瞬恒智能发布工业精密装配应用案例",
+     "url": "https://finance.eastmoney.com/a/202612113953484320.html",
+     "media": "中国经营报"
+    },
+    {
+     "date": "2026-12-11 16:18",
+     "title": "尾盘！A股突变！部分宽基ETF显著放量，发生了什么？",
+     "url": "https://finance.eastmoney.com/a/202612113953486351.html",
+     "media": "证券时报网"
+    },
+    {
+     "date": "2026-12-11 16:07",
+     "title": "松延动力谈“万元时代”人形机器人的供应链和数据挑战｜具身智能机器人“百企百家”系列访谈",
+     "url": "https://finance.eastmoney.com/a/202612113953474272.html",
+     "media": "中国电子报"
+    },
+    {
+     "date": "2026-12-11 16:02",
+     "title": "一条AI新赛道 何以在太湖之滨加速成形",
+     "url": "https://finance.eastmoney.com/a/202612113953469487.html",
+     "media": "上海证券报·中国证券网"
+    },
+    {
+     "date": "2026-12-11 15:58",
+     "title": "A股尾盘突变！创业板指尾盘一度翻红 发生了什么？",
+     "url": "https://finance.eastmoney.com/a/202612113953459819.html",
      "media": "券商中国"
-    },
-    {
-     "date": "2026-12-10 18:15",
-     "title": "解码合肥“科漂”引力：15天“免租”之后，一座城市的“因人定产”",
-     "url": "https://finance.eastmoney.com/a/202612103952447260.html",
-     "media": "每日经济新闻"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 11,
+    "pos": 16,
     "neg": 2,
-    "score": 56.3
+    "score": 58.1
    }
   },
   {
@@ -1131,18 +1131,18 @@
     {
      "code": "002273",
      "name": "水晶光电",
-     "price": 21.46,
-     "chg": -0.279589934762,
-     "mcap": 29755249529.4,
-     "pe": 24.1241844,
-     "pb": 2.80094207,
-     "pePct": 1.52,
-     "pbPct": 52.480000000000004,
-     "ps": 3.73404608,
-     "psPct": 15.28,
-     "peg": 3.8887561962523236,
-     "drawdown": -50.6,
-     "turnover": 1.65,
+     "price": 21.05,
+     "chg": -1.635514018692,
+     "mcap": 29268598252.05,
+     "pe": 23.72962998,
+     "pb": 2.75513227,
+     "pePct": 0.96,
+     "pbPct": 51.2,
+     "ps": 3.67297523,
+     "psPct": 11.92,
+     "peg": 3.8251550431483143,
+     "drawdown": -51.5,
+     "turnover": 2.35,
      "amtRatio": 0.62,
      "revYoy": 20.303132613758,
      "proYoy": 6.203573374759,
@@ -1164,27 +1164,27 @@
       "growth": 33.8,
       "quality": 65.0,
       "supply": 39.6,
-      "valuation": 61.1,
-      "crowd": 90.2,
-      "total": 54.0
+      "valuation": 61.7,
+      "crowd": 86.7,
+      "total": 53.8
      }
     },
     {
      "code": "002241",
      "name": "歌尔股份",
-     "price": 21.41,
-     "chg": -0.56048575432,
-     "mcap": 75992228855.47,
-     "pe": 19.1336727,
-     "pb": 1.91913282,
-     "pePct": 12.10801393728223,
-     "pbPct": 10.879999999999999,
-     "ps": 0.78614808,
-     "psPct": 40.64,
-     "peg": 15.799328822041675,
-     "drawdown": -45.2,
-     "turnover": 1.54,
-     "amtRatio": 0.89,
+     "price": 21.31,
+     "chg": 0.093940817285,
+     "mcap": 76063616576.33,
+     "pe": 19.15164703,
+     "pb": 1.92093567,
+     "pePct": 12.282229965156795,
+     "pbPct": 11.04,
+     "ps": 0.7868866,
+     "psPct": 40.8,
+     "peg": 15.814170841892148,
+     "drawdown": -45.5,
+     "turnover": 1.65,
+     "amtRatio": 0.86,
      "revYoy": 0.167155381965,
      "proYoy": 1.211043387698,
      "proQoq": -0.442517960184,
@@ -1205,27 +1205,27 @@
       "growth": 23.6,
       "quality": 16.1,
       "supply": 43.2,
-      "valuation": 66.2,
-      "crowd": 81.9,
+      "valuation": 66.1,
+      "crowd": 82.0,
       "total": 41.1
      }
     },
     {
      "code": "688608",
      "name": "恒玄科技",
-     "price": 111.65,
-     "chg": -2.870813397129,
-     "mcap": 26546645132.7,
-     "pe": 86.20754383,
-     "pb": 3.7594035,
-     "pePct": 55.120000000000005,
-     "pbPct": 54.559999999999995,
-     "ps": 9.69491162,
-     "psPct": 52.480000000000004,
+     "price": 110.78,
+     "chg": -0.779220779221,
+     "mcap": 26339788157.64,
+     "pe": 85.53579673,
+     "pb": 3.73010945,
+     "pePct": 54.879999999999995,
+     "pbPct": 54.08,
+     "ps": 9.61936685,
+     "psPct": 50.72,
      "peg": null,
-     "drawdown": -50.5,
-     "turnover": 291.94,
-     "amtRatio": 1.35,
+     "drawdown": -50.9,
+     "turnover": 340.46,
+     "amtRatio": 1.36,
      "revYoy": -26.813897173994,
      "proYoy": -57.031058842003,
      "proQoq": -33.099302081716,
@@ -1246,26 +1246,26 @@
       "growth": 6.7,
       "quality": 72.2,
       "supply": 37.6,
-      "valuation": 45.1,
-      "crowd": 38.1,
-      "total": 38.4
+      "valuation": 45.4,
+      "crowd": 38.2,
+      "total": 38.5
      }
     },
     {
      "code": "300622",
      "name": "博士眼镜",
-     "price": 15.13,
-     "chg": 1.611820013432,
-     "mcap": 4826410387.8,
-     "pe": 25.15754397,
-     "pb": 5.22386758,
-     "pePct": 11.28,
-     "pbPct": 31.119999999999997,
-     "ps": 3.32836565,
-     "psPct": 23.44,
-     "peg": 0.5109951041889103,
-     "drawdown": -52.6,
-     "turnover": 4.41,
+     "price": 15.38,
+     "chg": 1.652346331791,
+     "mcap": 4906159402.8,
+     "pe": 25.57323373,
+     "pb": 5.31018396,
+     "pePct": 12.0,
+     "pbPct": 34.4,
+     "ps": 3.38336178,
+     "psPct": 24.72,
+     "peg": 0.5194385131510396,
+     "drawdown": -51.8,
+     "turnover": 4.09,
      "amtRatio": 1.14,
      "revYoy": 8.301823966446,
      "proYoy": 49.232455974176,
@@ -1287,27 +1287,27 @@
       "growth": 42.8,
       "quality": 80.4,
       "supply": 34.9,
-      "valuation": 86.6,
-      "crowd": 64.4,
-      "total": 62.0
+      "valuation": 85.4,
+      "crowd": 65.8,
+      "total": 61.8
      }
     },
     {
      "code": "001314",
      "name": "亿道信息",
-     "price": 38.0,
-     "chg": 1.441537640149,
-     "mcap": 5415586720.0,
-     "pe": 20.84893419,
-     "pb": 2.38086622,
-     "pePct": 1.7222820236813776,
-     "pbPct": 3.4445640473627552,
-     "ps": 0.83123064,
-     "psPct": 1.7222820236813776,
-     "peg": 0.007488430115657855,
+     "price": 38.02,
+     "chg": 0.052631578947,
+     "mcap": 5418437028.8,
+     "pe": 20.85990731,
+     "pb": 2.38211931,
+     "pePct": 1.827956989247312,
+     "pbPct": 3.5483870967741935,
+     "ps": 0.83166813,
+     "psPct": 1.827956989247312,
+     "peg": 0.007492371393495939,
      "drawdown": -40.9,
-     "turnover": 2.91,
-     "amtRatio": 1.15,
+     "turnover": 2.05,
+     "amtRatio": 1.13,
      "revYoy": 67.766945617636,
      "proYoy": 2784.15286889119,
      "proQoq": 4.04007964973,
@@ -1328,27 +1328,27 @@
       "growth": 88.1,
       "quality": 16.3,
       "supply": 11.0,
-      "valuation": 98.3,
-      "crowd": 65.8,
-      "total": 59.1
+      "valuation": 98.2,
+      "crowd": 71.1,
+      "total": 59.6
      }
     },
     {
      "code": "688127",
      "name": "蓝特光学",
-     "price": 39.05,
-     "chg": -0.025601638505,
-     "mcap": 15936609590.0,
-     "pe": 28.13609849,
-     "pb": 6.26940619,
-     "pePct": 0.64,
-     "pbPct": 71.6,
-     "ps": 7.74416702,
-     "psPct": 2.16,
-     "peg": 0.3959726543040468,
-     "drawdown": -62.4,
-     "turnover": 182.78,
-     "amtRatio": 0.79,
+     "price": 38.25,
+     "chg": -2.048655569782,
+     "mcap": 15610123350.0,
+     "pe": 27.55968675,
+     "pb": 6.14096765,
+     "pePct": 0.5599999999999999,
+     "pbPct": 69.6,
+     "ps": 7.58551571,
+     "psPct": 2.0,
+     "peg": 0.3878605385911688,
+     "drawdown": -63.2,
+     "turnover": 168.03,
+     "amtRatio": 0.78,
      "revYoy": 49.65919572158,
      "proYoy": 71.055660496181,
      "proQoq": 1.59387897421,
@@ -1369,9 +1369,9 @@
       "growth": 48.9,
       "quality": 84.9,
       "supply": 62.6,
-      "valuation": 81.8,
-      "crowd": 56.0,
-      "total": 67.3
+      "valuation": 82.3,
+      "crowd": 56.1,
+      "total": 67.4
      }
     }
    ],
@@ -1379,10 +1379,10 @@
     "growth": 38.3,
     "quality": 68.6,
     "supply": 38.6,
-    "valuation": 74.0,
-    "crowd": 65.1,
-    "total": 56.2,
-    "drawdown": -50.5,
+    "valuation": 74.2,
+    "crowd": 68.4,
+    "total": 56.5,
+    "drawdown": -51.2,
     "accel": -0.6,
     "news": 57.7,
     "newsDomestic": 63.0,
@@ -1393,104 +1393,104 @@
    "stageEn": "Stage 4 Valuation De-rating",
    "reasons": [
     "增速二阶导 -1pct",
-    "股价距 2 年高点 -50%"
+    "股价距 2 年高点 -51%"
    ],
    "reasonsEn": [
     "Growth acceleration -1pct",
-    "price -50% from 2-year high"
+    "price -51% from 2-year high"
    ],
    "inputs": {},
    "industry": null,
    "overseasAt": "2026-12-10 20:10",
    "news": [
     {
-     "date": "2026-12-10 21:03",
-     "title": "2026年最后一款旗舰：小米18迎来标准版史上最大升级",
-     "url": "https://finance.eastmoney.com/a/202612103952579721.html",
-     "media": "人民财讯"
-    },
-    {
-     "date": "2026-12-10 20:14",
-     "title": "小米AI眼镜Pro发布，建议零售价2799元",
-     "url": "https://finance.eastmoney.com/a/202612103952549915.html",
-     "media": "北京商报"
-    },
-    {
-     "date": "2026-12-10 20:10",
-     "title": "小米AI眼镜Pro正式发布",
-     "url": "https://finance.eastmoney.com/a/202612103952546983.html",
-     "media": "人民财讯"
-    },
-    {
-     "date": "2026-12-10 16:09",
-     "title": "“百镜大战”正酣！缺少杀手级场景，AI眼镜拿什么留住消费者？",
-     "url": "https://finance.eastmoney.com/a/202612103952319613.html",
-     "media": "科技日报"
-    },
-    {
-     "date": "2026-12-10 16:04",
-     "title": "端侧AI合拢：AI PC与AI眼镜带动SoC与接口芯片",
-     "url": "https://stock.eastmoney.com/a/202612103952319219.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-12-10 15:29",
-     "title": "观点碰撞！AI下半场，机会在哪里？",
-     "url": "https://finance.eastmoney.com/a/202612103952275697.html",
-     "media": "中国基金报"
-    },
-    {
-     "date": "2026-12-10 14:25",
-     "title": "消费投资这一年：钱投向哪里，回报从哪里来？",
-     "url": "https://finance.eastmoney.com/a/202612103952223457.html",
-     "media": "21世纪经济报道"
-    },
-    {
-     "date": "2026-12-10 12:32",
-     "title": "爆发式增长！首次出现在政府工作报告里的智能经济，加速崛起",
-     "url": "https://finance.eastmoney.com/a/202612103952180218.html",
-     "media": "科技日报"
-    },
-    {
-     "date": "2026-12-10 12:14",
-     "title": "4000亿半导体设备龙头，涨停",
-     "url": "https://finance.eastmoney.com/a/202612103952172555.html",
-     "media": "中国证券报"
-    },
-    {
-     "date": "2026-12-10 11:07",
-     "title": "家电龙头ETF鹏华(561270)标的指数涨超1.2%，消费品国家标准升级方案发布",
-     "url": "https://stock.eastmoney.com/a/202612103952282493.html",
-     "media": "界面新闻"
-    },
-    {
-     "date": "2026-12-10 11:01",
-     "title": "三星DRAM价格再涨20%，佰维存储涨超4%！谷歌联手三星加码AI眼镜，小米新款今晚发布！消费电子ETF汇添富(159178)指数涨超1%",
-     "url": "https://stock.eastmoney.com/a/202612103952284056.html",
-     "media": "界面新闻"
-    },
-    {
-     "date": "2026-12-10 10:21",
-     "title": "澳大利亚新州将在公立中小学禁用AI眼镜",
-     "url": "https://finance.eastmoney.com/a/202612103952123939.html",
+     "date": "2026-12-11 18:34",
+     "title": "小K快评：别只盯着5499元！从小米发布会看AI如何“造”手机",
+     "url": "https://finance.eastmoney.com/a/202612113953607041.html",
      "media": "财联社"
     },
     {
-     "date": "2026-12-10 08:32",
-     "title": "一线调研年末家电市场：优惠促销力度大 消费者换新意愿升温",
-     "url": "https://finance.eastmoney.com/a/202612103951873935.html",
-     "media": "中国证券报·中证网"
+     "date": "2026-12-11 13:24",
+     "title": "小米18迎来标准版最大升级，彰显理性消费复利思维",
+     "url": "https://finance.eastmoney.com/a/202612113953357548.html",
+     "media": "经济参考网"
     },
     {
-     "date": "2026-12-10 08:30",
-     "title": "新和成PPS产能利用率高位，玲珑轮胎塞尔维亚配套销量增超300%丨互动易掘金",
-     "url": "https://finance.eastmoney.com/a/202612103951868557.html",
+     "date": "2026-12-11 12:12",
+     "title": "小米18正式发布，标准版史上最大升级",
+     "url": "https://finance.eastmoney.com/a/202612113953331795.html",
+     "media": "中国经营报"
+    },
+    {
+     "date": "2026-12-11 11:22",
+     "title": "王兴兴称具身智能“GPT时刻”已近临界点；芯片元器件再迎涨价",
+     "url": "https://finance.eastmoney.com/a/202612113953318651.html",
      "media": "21世纪经济报道"
+    },
+    {
+     "date": "2026-12-11 10:44",
+     "title": "考虑拆分AI眼镜业务 理想汽车-W(02015)早盘涨超4%",
+     "url": "https://finance.eastmoney.com/a/202612113953297978.html",
+     "media": "财中社"
+    },
+    {
+     "date": "2026-12-11 10:00",
+     "title": "小米18正式发布，恒生科技ETF天弘（520920）近20日累计“吸金”近5亿元, 标的指数估值低于近10年超97%时间",
+     "url": "https://stock.eastmoney.com/a/202612113953271859.html",
+     "media": "21世纪经济报道"
+    },
+    {
+     "date": "2026-12-11 08:36",
+     "title": "财闻早知道丨美股道指大跌1500多点 DeepSeek或春节前提交IPO文件",
+     "url": "https://forex.eastmoney.com/a/202612113953036850.html",
+     "media": "财闻"
+    },
+    {
+     "date": "2026-12-11 08:34",
+     "title": "DeepSeek被曝拟春节前递交IPO申请；三星 AI 眼镜在美国开售｜AI早班车",
+     "url": "https://finance.eastmoney.com/a/202612113953035332.html",
+     "media": "凤凰网科技"
+    },
+    {
+     "date": "2026-12-11 01:45",
+     "title": "新发布的小米手机 名为标准版 实则“升级版”",
+     "url": "https://finance.eastmoney.com/a/202612113952752983.html",
+     "media": "广州日报"
+    },
+    {
+     "date": "2026-12-10 23:44",
+     "title": "小米三星AI眼镜“接力”上新 显示功能成下一竞争锚点",
+     "url": "https://finance.eastmoney.com/a/202612103952730092.html",
+     "media": "财联社"
+    },
+    {
+     "date": "2026-12-10 23:18",
+     "title": "小米18发布 卢伟冰：这一年手机行业面临前所未有的挑战",
+     "url": "https://finance.eastmoney.com/a/202612103952715176.html",
+     "media": "新京报"
+    },
+    {
+     "date": "2026-12-10 23:02",
+     "title": "小米发布“2026年度收官旗舰”，售价5499元起",
+     "url": "https://finance.eastmoney.com/a/202612103952727056.html",
+     "media": "国际金融报"
+    },
+    {
+     "date": "2026-12-10 22:53",
+     "title": "小米18的诚意，卢伟冰的压力",
+     "url": "https://finance.eastmoney.com/a/202612103952700828.html",
+     "media": "北京商报"
+    },
+    {
+     "date": "2026-12-10 22:36",
+     "title": "美股集体低开 英伟达跌1.5%；中央经济工作会议重磅定调；DeepSeek或于明年2月初前提交IPO文件；小米18发布丨每经晚参",
+     "url": "https://finance.eastmoney.com/a/202612103952695187.html",
+     "media": "每日经济新闻"
     }
    ],
    "newsStats": {
     "count": 29,
-    "pos": 12,
+    "pos": 8,
     "neg": 0,
     "score": 63.0
    }
@@ -1504,19 +1504,19 @@
     {
      "code": "600118",
      "name": "中国卫星",
-     "price": 50.78,
-     "chg": -0.196540880503,
-     "mcap": 60046798275.3,
-     "pe": 568.22468444,
-     "pb": 9.31893696,
-     "pePct": 64.41605839416059,
-     "pbPct": 81.84,
-     "ps": 8.63154116,
-     "psPct": 81.12,
-     "peg": 1.2002967769226955,
-     "drawdown": -58.2,
-     "turnover": 1.8,
-     "amtRatio": 0.58,
+     "price": 49.8,
+     "chg": -1.929893658921,
+     "mcap": 58887958923.0,
+     "pe": 557.25855229,
+     "pb": 9.13909139,
+     "pePct": 64.14233576642336,
+     "pbPct": 81.44,
+     "ps": 8.46496159,
+     "psPct": 80.72,
+     "peg": 1.1771323255438797,
+     "drawdown": -59.0,
+     "turnover": 1.48,
+     "amtRatio": 0.57,
      "revYoy": 27.517753430515,
      "proYoy": 473.403491007288,
      "proQoq": 5.029614525128,
@@ -1537,27 +1537,27 @@
       "growth": 75.0,
       "quality": 21.3,
       "supply": 87.4,
-      "valuation": 41.1,
-      "crowd": 94.4,
-      "total": 59.7
+      "valuation": 41.6,
+      "crowd": 96.7,
+      "total": 60.1
      }
     },
     {
      "code": "601698",
      "name": "中国卫通",
-     "price": 20.9,
-     "chg": -0.478468899522,
-     "mcap": 87867216569.6,
-     "pe": 261.0817514,
-     "pb": 5.51290539,
-     "pePct": 78.16,
-     "pbPct": 67.44,
-     "ps": 33.90631476,
-     "psPct": 69.67999999999999,
+     "price": 20.37,
+     "chg": -2.067307692308,
+     "mcap": 86050730842.44,
+     "pe": 255.68438827,
+     "pb": 5.39893668,
+     "pePct": 76.96,
+     "pbPct": 63.839999999999996,
+     "ps": 33.2053669,
+     "psPct": 65.84,
      "peg": null,
-     "drawdown": -61.2,
-     "turnover": 0.63,
-     "amtRatio": 0.35,
+     "drawdown": -62.2,
+     "turnover": 0.33,
+     "amtRatio": 0.34,
      "revYoy": -2.878339437069,
      "proYoy": -36.63665550332,
      "proQoq": -9.963759932918,
@@ -1578,27 +1578,27 @@
       "growth": 14.4,
       "quality": 45.8,
       "supply": 32.7,
-      "valuation": 25.4,
+      "valuation": 27.4,
       "crowd": 100.0,
-      "total": 36.4
+      "total": 36.8
      }
     },
     {
      "code": "600879",
      "name": "航天电子",
-     "price": 12.1,
-     "chg": 0.0,
-     "mcap": 39921521941.4,
-     "pe": 729.02797683,
-     "pb": 1.94017531,
-     "pePct": 98.72,
-     "pbPct": 81.36,
-     "ps": 3.394482,
-     "psPct": 82.88,
+     "price": 11.73,
+     "chg": -3.057851239669,
+     "mcap": 38700781187.82,
+     "pe": 706.7353858,
+     "pb": 1.88084763,
+     "pePct": 98.32,
+     "pbPct": 80.80000000000001,
+     "ps": 3.29068379,
+     "psPct": 81.52000000000001,
      "peg": null,
-     "drawdown": -61.6,
-     "turnover": 3.32,
-     "amtRatio": 0.42,
+     "drawdown": -62.8,
+     "turnover": 3.03,
+     "amtRatio": 0.43,
      "revYoy": -23.581659765341,
      "proYoy": -71.316935284769,
      "proQoq": -41.668708800579,
@@ -1619,26 +1619,26 @@
       "growth": 11.3,
       "quality": 23.0,
       "supply": 22.4,
-      "valuation": 7.1,
-      "crowd": 86.7,
-      "total": 23.2
+      "valuation": 7.5,
+      "crowd": 88.4,
+      "total": 23.5
      }
     },
     {
      "code": "300762",
      "name": "上海瀚讯",
-     "price": 20.05,
-     "chg": 0.0,
-     "mcap": 13039612276.35,
-     "pe": -52.04725191,
-     "pb": 4.52942866,
+     "price": 19.8,
+     "chg": -1.246882793017,
+     "mcap": 12877023594.6,
+     "pe": -51.39828368,
+     "pb": 4.47295199,
      "pePct": null,
-     "pbPct": 57.120000000000005,
-     "ps": 32.4321911,
-     "psPct": 47.44,
+     "pbPct": 55.76,
+     "ps": 32.02779969,
+     "psPct": 46.32,
      "peg": null,
-     "drawdown": -64.0,
-     "turnover": 2.72,
+     "drawdown": -64.5,
+     "turnover": 2.37,
      "amtRatio": 0.5,
      "revYoy": -32.989525445948,
      "proYoy": -267.04855360897,
@@ -1660,27 +1660,27 @@
       "growth": 9.6,
       "quality": 3.7,
       "supply": 11.4,
-      "valuation": 48.7,
-      "crowd": 90.2,
-      "total": 26.2
+      "valuation": 49.9,
+      "crowd": 92.2,
+      "total": 26.7
      }
     },
     {
      "code": "001270",
      "name": "铖昌科技",
-     "price": 81.25,
-     "chg": 4.64,
-     "mcap": 17523225727.02,
-     "pe": 143.88231243,
-     "pb": 10.96043204,
-     "pePct": 61.27659574468085,
-     "pbPct": 78.14207650273224,
-     "ps": 42.39022413,
-     "psPct": 53.551912568306015,
-     "peg": 27.78732391513412,
-     "drawdown": -51.1,
-     "turnover": 3.97,
-     "amtRatio": 0.84,
+     "price": 89.95,
+     "chg": 5.798635615149,
+     "mcap": 18539333734.95,
+     "pe": 152.22552345,
+     "pb": 11.59598756,
+     "pePct": 66.52497343251859,
+     "pbPct": 81.71064604185622,
+     "ps": 44.84827877,
+     "psPct": 60.418562329390355,
+     "peg": 29.398609577628918,
+     "drawdown": -45.9,
+     "turnover": 8.5,
+     "amtRatio": 0.9,
      "revYoy": 2.860534117759,
      "proYoy": 5.177983776683,
      "proQoq": -10.954895342745,
@@ -1701,26 +1701,26 @@
       "growth": 14.7,
       "quality": 83.0,
       "supply": 30.6,
-      "valuation": 24.8,
-      "crowd": 72.6,
-      "total": 41.2
+      "valuation": 21.3,
+      "crowd": 45.1,
+      "total": 37.4
      }
     },
     {
      "code": "688523",
      "name": "航天环宇",
-     "price": 29.34,
-     "chg": -1.212121212121,
-     "mcap": 11937859200.0,
-     "pe": -2150.66272693,
-     "pb": 7.11615499,
+     "price": 28.81,
+     "chg": -1.806407634628,
+     "mcap": 11722212800.0,
+     "pe": -2111.81299124,
+     "pb": 6.98760823,
      "pePct": null,
-     "pbPct": 63.50877192982456,
-     "ps": 31.74054302,
-     "psPct": 73.09941520467837,
+     "pbPct": 62.5,
+     "ps": 31.16717942,
+     "psPct": 72.66355140186917,
      "peg": null,
-     "drawdown": -67.7,
-     "turnover": 107.95,
+     "drawdown": -68.3,
+     "turnover": 101.0,
      "amtRatio": 0.55,
      "revYoy": -27.071329302074,
      "proYoy": -103.238383696454,
@@ -1742,27 +1742,27 @@
       "growth": 6.3,
       "quality": 20.7,
       "supply": 6.8,
-      "valuation": 30.7,
+      "valuation": 31.4,
       "crowd": 60.0,
-      "total": 21.0
+      "total": 21.1
      }
     },
     {
      "code": "003009",
      "name": "中天火箭",
-     "price": 39.5,
-     "chg": 0.432240020341,
-     "mcap": 6506338011.0,
-     "pe": -167.98494939,
-     "pb": 3.18486363,
+     "price": 38.98,
+     "chg": -1.316455696203,
+     "mcap": 6420684953.64,
+     "pe": -165.77350195,
+     "pb": 3.14293631,
      "pePct": null,
-     "pbPct": 1.04,
-     "ps": 6.31589392,
-     "psPct": 41.28,
-     "peg": -0.78176594373876,
-     "drawdown": -60.0,
-     "turnover": 1.04,
-     "amtRatio": 0.51,
+     "pbPct": 0.72,
+     "ps": 6.23274798,
+     "psPct": 39.2,
+     "peg": -0.771474341418206,
+     "drawdown": -60.5,
+     "turnover": 1.02,
+     "amtRatio": 0.47,
      "revYoy": 55.629153449603,
      "proYoy": 214.878827525563,
      "proQoq": 56.42273273208,
@@ -1783,26 +1783,26 @@
       "growth": 71.9,
       "quality": 26.0,
       "supply": 94.0,
-      "valuation": 74.8,
-      "crowd": 99.8,
-      "total": 69.1
+      "valuation": 76.2,
+      "crowd": 99.9,
+      "total": 69.4
      }
     },
     {
      "code": "002465",
      "name": "海格通信",
-     "price": 9.17,
-     "chg": -0.763358778626,
-     "mcap": 22584688926.8,
-     "pe": -30.70608149,
-     "pb": 2.01556828,
+     "price": 9.1,
+     "chg": -1.318681318681,
+     "mcap": 22286868853.04,
+     "pe": -30.30116613,
+     "pb": 1.98898936,
      "pePct": null,
-     "pbPct": 20.080000000000002,
-     "ps": 5.18307829,
-     "psPct": 66.4,
-     "peg": -1.0576930224493115,
-     "drawdown": -65.5,
-     "turnover": 1.49,
+     "pbPct": 17.04,
+     "ps": 5.11473,
+     "psPct": 65.36,
+     "peg": -1.0437454221638753,
+     "drawdown": -65.7,
+     "turnover": 1.6,
      "amtRatio": 0.43,
      "revYoy": -0.970096998621,
      "proYoy": 29.031184699407,
@@ -1824,9 +1824,9 @@
       "growth": 50.0,
       "quality": 31.8,
       "supply": 47.7,
-      "valuation": 52.1,
-      "crowd": 97.2,
-      "total": 51.3
+      "valuation": 54.0,
+      "crowd": 96.6,
+      "total": 51.6
      }
     }
    ],
@@ -1834,13 +1834,13 @@
     "growth": 14.6,
     "quality": 24.5,
     "supply": 31.7,
-    "valuation": 35.9,
-    "crowd": 92.3,
-    "total": 35.2,
-    "drawdown": -61.4,
+    "valuation": 36.5,
+    "crowd": 94.4,
+    "total": 35.3,
+    "drawdown": -62.5,
     "accel": -0.5,
-    "news": 55.0,
-    "newsDomestic": 58.5,
+    "news": 53.0,
+    "newsDomestic": 55.2,
     "overseas": 49.7,
     "industry": null
    },
@@ -1857,95 +1857,95 @@
    "overseasAt": "2026-12-10 20:10",
    "news": [
     {
-     "date": "2026-12-10 20:52",
-     "title": "从“造出来”到“交得稳”：密集签约背后是航空产业链的下一场硬仗｜直击珠海航展",
-     "url": "https://finance.eastmoney.com/a/202612103952575189.html",
-     "media": "华夏时报网"
-    },
-    {
-     "date": "2026-12-10 20:43",
-     "title": "第十六届中国航展观察：多家eVTOL企业签下百架级订单",
-     "url": "https://finance.eastmoney.com/a/202612103952563755.html",
-     "media": "每日经济新闻"
-    },
-    {
-     "date": "2026-12-10 20:13",
-     "title": "算力上天、产品下沉，卫星数据如何“更容易用”｜航展观察",
-     "url": "https://finance.eastmoney.com/a/202612103952550489.html",
-     "media": "第一财经"
-    },
-    {
-     "date": "2026-12-10 19:47",
-     "title": "【明日主题前瞻】宇树科技王兴兴称具身智能“GPT时刻”基本接近临界点",
-     "url": "https://finance.eastmoney.com/a/202612103952527775.html",
+     "date": "2026-12-11 17:39",
+     "title": "珠海航展首设商业航天馆：可复用火箭集体押注2027，太空交通管理成了新生意",
+     "url": "https://finance.eastmoney.com/a/202612113953574633.html",
      "media": "财联社"
     },
     {
-     "date": "2026-12-10 19:46",
-     "title": "电科芯片发布2027年“提质增效重回报”2.0行动方案",
-     "url": "https://finance.eastmoney.com/a/202612103952527641.html",
+     "date": "2026-12-11 17:32",
+     "title": "“星上智算”走向工程化，国产太空算力开启生态化落地新阶段",
+     "url": "https://finance.eastmoney.com/a/202612113953562525.html",
+     "media": "21世纪经济报道"
+    },
+    {
+     "date": "2026-12-11 16:44",
+     "title": "中国航展释放产业信号 华安国证航天航空ETF等工具助力布局",
+     "url": "https://stock.eastmoney.com/a/202612113953511722.html",
      "media": "上海证券报·中国证券网"
     },
     {
-     "date": "2026-12-10 19:16",
-     "title": "航空航天制造多线“破圈”！跨界找订单，这届航展风向变了？",
-     "url": "https://finance.eastmoney.com/a/202612103952482037.html",
-     "media": "南方都市报"
+     "date": "2026-12-11 14:53",
+     "title": "国电高科获工信部批复卫星物联网业务码号资源及客户服务电话接入号码",
+     "url": "https://finance.eastmoney.com/a/202612113953408068.html",
+     "media": "证券日报"
     },
     {
-     "date": "2026-12-10 17:21",
-     "title": "【博时市场点评12月10日】市场情绪回暖，两市成交回升",
-     "url": "https://forex.eastmoney.com/a/202612103952381264.html",
-     "media": "界面新闻"
+     "date": "2026-12-11 14:47",
+     "title": "15天免费工位，合肥用“梦想”留住“科漂”",
+     "url": "https://finance.eastmoney.com/a/202612113953405975.html",
+     "media": "新京报"
     },
     {
-     "date": "2026-12-10 17:19",
-     "title": "商业航天独角兽，A股IPO新进展！顺为、经纬、君联及地方国资都投了",
-     "url": "https://finance.eastmoney.com/a/202612103952383743.html",
-     "media": "证券时报网"
+     "date": "2026-12-11 12:09",
+     "title": "光智科技：区熔锗已实现出货 可作为基材用于卫星三结砷化镓太阳能电池制备",
+     "url": "https://finance.eastmoney.com/a/202612113953334933.html",
+     "media": "南方财经网"
     },
     {
-     "date": "2026-12-10 16:35",
-     "title": "中科天塔曾伟刚：给卫星装上“左右双脑”，27B大模型后年上星",
-     "url": "https://finance.eastmoney.com/a/202612103952343284.html",
-     "media": "科创板日报"
+     "date": "2026-12-11 11:22",
+     "title": "王兴兴称具身智能“GPT时刻”已近临界点；芯片元器件再迎涨价",
+     "url": "https://finance.eastmoney.com/a/202612113953318651.html",
+     "media": "21世纪经济报道"
     },
     {
-     "date": "2026-12-10 15:42",
-     "title": "银河航天正式冲刺IPO",
-     "url": "https://finance.eastmoney.com/a/202612103952286995.html",
-     "media": "界面新闻"
+     "date": "2026-12-11 11:09",
+     "title": "研发产销治理协同发力 电科芯片推出2027年“提质增效重回报”2.0行动方案",
+     "url": "https://finance.eastmoney.com/a/202612113953323135.html",
+     "media": "证券日报"
     },
     {
-     "date": "2026-12-10 14:22",
-     "title": "银河航天完成上市辅导工作，曾承担低轨卫星互联网卫星研制",
-     "url": "https://finance.eastmoney.com/a/202612103952220822.html",
-     "media": "南方都市报"
+     "date": "2026-12-11 11:08",
+     "title": "项目有了、资金有了，民间投资还缺什么？",
+     "url": "https://finance.eastmoney.com/a/202612113953315980.html",
+     "media": "经济日报"
     },
     {
-     "date": "2026-12-10 14:03",
-     "title": "新兴需求崛起重塑供需平衡，战略金属价值持续重估，稀有金属ETF嘉实(562800)备受关注",
-     "url": "https://stock.eastmoney.com/a/202612103952219423.html",
-     "media": "界面新闻"
+     "date": "2026-12-11 11:01",
+     "title": "数十家企业“组团出征”中国航展 江苏无锡进击空天产业赛道",
+     "url": "https://finance.eastmoney.com/a/202612113953304853.html",
+     "media": "中国经营报"
     },
     {
-     "date": "2026-12-10 13:15",
-     "title": "国内商业航天首家独角兽冲刺上市 银河航天IPO辅导状态变更",
-     "url": "https://finance.eastmoney.com/a/202612103952231770.html",
-     "media": "界面新闻"
+     "date": "2026-12-11 10:08",
+     "title": "盛世投资姜明明：中国资本市场迎来价值重估与AI驱动的黄金三年",
+     "url": "https://finance.eastmoney.com/a/202612113953283494.html",
+     "media": "上海证券报·中国证券网"
     },
     {
-     "date": "2026-12-10 12:58",
-     "title": "银河航天，A股IPO新进展",
-     "url": "https://finance.eastmoney.com/a/202612103952193680.html",
-     "media": "上海证券报"
+     "date": "2026-12-11 09:35",
+     "title": "张奥平：从“规模扩张”到“效能提升”，中央经济工作会议释放2027年五大信号",
+     "url": "https://finance.eastmoney.com/a/202612113953255176.html",
+     "media": "财闻"
+    },
+    {
+     "date": "2026-12-11 09:20",
+     "title": "鼎龙股份光刻胶订单扩至10款；华丰科技NPO Socket四季度小规模量产丨互动易掘金",
+     "url": "https://finance.eastmoney.com/a/202612113953242639.html",
+     "media": "21世纪经济报道"
+    },
+    {
+     "date": "2026-12-11 06:42",
+     "title": "美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储",
+     "url": "https://forex.eastmoney.com/a/202612113952794345.html",
+     "media": "财联社"
     }
    ],
    "newsStats": {
     "count": 30,
     "pos": 9,
-    "neg": 1,
-    "score": 58.5
+    "neg": 2,
+    "score": 55.2
    }
   },
   {
@@ -1957,19 +1957,19 @@
     {
      "code": "300475",
      "name": "香农芯创",
-     "price": 102.38,
-     "chg": 8.077749560461,
-     "mcap": 52047078618.55,
-     "pe": 9.4194446,
-     "pb": 5.92883563,
-     "pePct": 2.64,
-     "pbPct": 58.879999999999995,
-     "ps": 0.45149473,
-     "psPct": 3.92,
-     "peg": 0.006795485553211179,
-     "drawdown": -66.6,
-     "turnover": 7.34,
-     "amtRatio": 0.91,
+     "price": 101.81,
+     "chg": -7.989154993222,
+     "mcap": 47888956838.27,
+     "pe": 8.66691058,
+     "pb": 5.45517176,
+     "pePct": 2.32,
+     "pbPct": 50.0,
+     "ps": 0.41542412,
+     "psPct": 2.32,
+     "peg": 0.0062525836860236024,
+     "drawdown": -66.7,
+     "turnover": 11.21,
+     "amtRatio": 0.99,
      "revYoy": 303.135493438598,
      "proYoy": 1386.13267973896,
      "proQoq": 37.167852970986,
@@ -1990,27 +1990,27 @@
       "growth": 80.0,
       "quality": 48.5,
       "supply": 60.6,
-      "valuation": 84.0,
-      "crowd": 57.2,
-      "total": 68.1
+      "valuation": 86.3,
+      "crowd": 51.6,
+      "total": 68.0
      }
     },
     {
      "code": "600667",
      "name": "太极实业",
-     "price": 12.0,
-     "chg": 1.916666666667,
-     "mcap": 25579560836.94,
-     "pe": 62.2350439,
-     "pb": 2.89064089,
-     "pePct": 87.99603174603175,
-     "pbPct": 89.44,
-     "ps": 0.89861169,
-     "psPct": 90.08,
+     "price": 11.94,
+     "chg": -2.371218315617,
+     "mcap": 24973013605.32,
+     "pe": 60.75931514,
+     "pb": 2.82209748,
+     "pePct": 87.10317460317461,
+     "pbPct": 88.8,
+     "ps": 0.87730364,
+     "psPct": 89.12,
      "peg": null,
-     "drawdown": -62.6,
-     "turnover": 3.08,
-     "amtRatio": 0.56,
+     "drawdown": -62.8,
+     "turnover": 3.66,
+     "amtRatio": 0.54,
      "revYoy": -9.808524150489,
      "proYoy": -8.398069362621,
      "proQoq": -5.841337849677,
@@ -2031,27 +2031,27 @@
       "growth": 15.2,
       "quality": 31.1,
       "supply": 25.1,
-      "valuation": 11.5,
-      "crowd": 88.1,
-      "total": 27.7
+      "valuation": 12.3,
+      "crowd": 84.8,
+      "total": 27.5
      }
     },
     {
      "code": "002409",
      "name": "雅克科技",
-     "price": 90.65,
-     "chg": 4.580064605445,
-     "mcap": 43142844010.7,
-     "pe": 41.5604634,
-     "pb": 5.07373473,
-     "pePct": 32.4,
-     "pbPct": 75.28,
-     "ps": 4.86632665,
-     "psPct": 29.520000000000003,
-     "peg": 8.763102736321594,
-     "drawdown": -61.5,
-     "turnover": 9.29,
-     "amtRatio": 1.01,
+     "price": 86.07,
+     "chg": -5.052399338114,
+     "mcap": 40963095245.46,
+     "pe": 39.46066282,
+     "pb": 4.81738939,
+     "pePct": 27.76,
+     "pbPct": 67.60000000000001,
+     "ps": 4.6204604,
+     "psPct": 21.36,
+     "peg": 8.320355791196635,
+     "drawdown": -63.5,
+     "turnover": 7.29,
+     "amtRatio": 1.02,
      "revYoy": 3.929646393893,
      "proYoy": 4.742665315076,
      "proQoq": -0.034713438864,
@@ -2072,27 +2072,27 @@
       "growth": 25.8,
       "quality": 54.2,
       "supply": 59.7,
-      "valuation": 40.0,
-      "crowd": 51.1,
-      "total": 43.7
+      "valuation": 44.2,
+      "crowd": 55.1,
+      "total": 45.1
      }
     },
     {
      "code": "688300",
      "name": "联瑞新材",
-     "price": 82.58,
-     "chg": 0.303656018462,
-     "mcap": 25923203099.2,
-     "pe": 77.89924409,
-     "pb": 14.05812553,
-     "pePct": 89.03999999999999,
-     "pbPct": 89.68,
-     "ps": 19.36169545,
-     "psPct": 88.0,
-     "peg": 4.270637614576543,
-     "drawdown": -60.6,
-     "turnover": 278.62,
-     "amtRatio": 1.1,
+     "price": 79.75,
+     "chg": -3.42697989828,
+     "mcap": 25034820140.0,
+     "pe": 75.22965265,
+     "pb": 13.57635639,
+     "pePct": 87.76,
+     "pbPct": 89.03999999999999,
+     "ps": 18.69817404,
+     "psPct": 86.88,
+     "peg": 4.124283721770554,
+     "drawdown": -62.0,
+     "turnover": 227.86,
+     "amtRatio": 1.07,
      "revYoy": 27.115402346237,
      "proYoy": 18.24065891803,
      "proQoq": 9.822571177293,
@@ -2113,27 +2113,27 @@
       "growth": 43.9,
       "quality": 48.9,
       "supply": 36.4,
-      "valuation": 8.1,
-      "crowd": 49.2,
-      "total": 36.4
+      "valuation": 8.9,
+      "crowd": 49.8,
+      "total": 36.6
      }
     },
     {
      "code": "688535",
      "name": "华海诚科",
-     "price": 106.0,
-     "chg": -1.045556385362,
-     "mcap": 15303960410.0,
-     "pe": 185.50341842,
-     "pb": 6.74568682,
-     "pePct": 55.816554809843396,
-     "pbPct": 68.45637583892618,
-     "ps": 16.25496468,
-     "psPct": 12.751677852348994,
-     "peg": 0.6385549819033016,
-     "drawdown": -43.3,
-     "turnover": 1654.69,
-     "amtRatio": 1.67,
+     "price": 100.0,
+     "chg": -5.660377358491,
+     "mcap": 14437698500.0,
+     "pe": 175.00322493,
+     "pb": 6.36385549,
+     "pePct": 50.502793296089386,
+     "pbPct": 57.43016759776536,
+     "ps": 15.33487234,
+     "psPct": 8.491620111731843,
+     "peg": 0.6024103603049686,
+     "drawdown": -46.5,
+     "turnover": 1240.74,
+     "amtRatio": 1.73,
      "revYoy": 173.123269581652,
      "proYoy": 290.505005327938,
      "proQoq": 64.466049270482,
@@ -2154,26 +2154,26 @@
       "growth": 100.0,
       "quality": 48.3,
       "supply": 77.5,
-      "valuation": 54.6,
-      "crowd": 27.0,
-      "total": 66.6
+      "valuation": 60.4,
+      "crowd": 27.7,
+      "total": 67.9
      }
     },
     {
      "code": "600584",
      "name": "长电科技",
-     "price": 56.55,
-     "chg": 3.183023872679,
-     "mcap": 104412340159.5,
-     "pe": 46.84634622,
-     "pb": 3.5351638,
-     "pePct": 80.08,
-     "pbPct": 91.28,
-     "ps": 2.53706932,
-     "psPct": 90.8,
-     "peg": 0.6733041451515975,
-     "drawdown": -46.9,
-     "turnover": 3.08,
+     "price": 58.35,
+     "chg": -4.301628106255,
+     "mcap": 99920909588.8,
+     "pe": 44.83119062,
+     "pb": 3.3830942,
+     "pePct": 75.84,
+     "pbPct": 90.32,
+     "ps": 2.42793404,
+     "psPct": 90.16,
+     "peg": 0.6443411047421367,
+     "drawdown": -45.3,
+     "turnover": 5.92,
      "amtRatio": 0.75,
      "revYoy": 7.964557801667,
      "proYoy": 69.576797584474,
@@ -2195,27 +2195,27 @@
       "growth": 47.2,
       "quality": 47.3,
       "supply": 42.8,
-      "valuation": 36.4,
-      "crowd": 77.0,
-      "total": 47.4
+      "valuation": 39.0,
+      "crowd": 59.8,
+      "total": 46.1
      }
     },
     {
      "code": "688627",
      "name": "精智达",
-     "price": 261.09,
-     "chg": 3.116113744076,
-     "mcap": 26567395713.0,
-     "pe": 329.54440782,
-     "pb": 5.70822177,
-     "pePct": 78.66666666666666,
-     "pbPct": 59.03030303030303,
-     "ps": 16.27703139,
-     "psPct": 67.03030303030303,
-     "peg": 8.992285247667846,
-     "drawdown": -63.5,
-     "turnover": 941.18,
-     "amtRatio": 1.25,
+     "price": 244.8,
+     "chg": -6.239227852465,
+     "mcap": 24909795360.0,
+     "pe": 308.98338134,
+     "pb": 5.3520728,
+     "pePct": 75.06053268765133,
+     "pbPct": 54.9636803874092,
+     "ps": 15.26147032,
+     "psPct": 60.290556900726386,
+     "peg": 8.4312360818935,
+     "drawdown": -65.8,
+     "turnover": 886.72,
+     "amtRatio": 1.27,
      "revYoy": 66.947362920393,
      "proYoy": 36.647459321363,
      "proQoq": -3.732240502687,
@@ -2236,27 +2236,27 @@
       "growth": 48.2,
       "quality": 49.2,
       "supply": 70.8,
-      "valuation": 20.9,
-      "crowd": 46.1,
-      "total": 45.9
+      "valuation": 23.7,
+      "crowd": 45.6,
+      "total": 46.5
      }
     },
     {
      "code": "002371",
      "name": "北方华创",
-     "price": 553.49,
-     "chg": 4.23933104825,
-     "mcap": 402915148208.51,
-     "pe": 69.66506241,
-     "pb": 9.41540241,
-     "pePct": 68.32000000000001,
-     "pbPct": 81.67999999999999,
-     "ps": 9.25841051,
-     "psPct": 54.800000000000004,
-     "peg": 13.66170986437655,
-     "drawdown": -40.8,
-     "turnover": 2.48,
-     "amtRatio": 1.18,
+     "price": 521.99,
+     "chg": -5.691159731883,
+     "mcap": 379984603540.01,
+     "pe": 65.70031243,
+     "pb": 8.87955682,
+     "pePct": 65.44,
+     "pbPct": 73.44000000000001,
+     "ps": 8.73149958,
+     "psPct": 43.44,
+     "peg": 12.884200133705905,
+     "drawdown": -44.1,
+     "turnover": 1.98,
+     "amtRatio": 1.2,
      "revYoy": 15.258249857717,
      "proYoy": 5.099293068114,
      "proQoq": 1.751731802702,
@@ -2277,9 +2277,9 @@
       "growth": 31.0,
       "quality": 58.7,
       "supply": 58.1,
-      "valuation": 20.4,
-      "crowd": 67.5,
-      "total": 43.4
+      "valuation": 23.9,
+      "crowd": 72.0,
+      "total": 44.7
      }
     }
    ],
@@ -2287,13 +2287,13 @@
     "growth": 45.5,
     "quality": 48.7,
     "supply": 58.9,
-    "valuation": 28.6,
-    "crowd": 54.2,
-    "total": 46.8,
-    "drawdown": -61.0,
+    "valuation": 31.4,
+    "crowd": 53.4,
+    "total": 47.2,
+    "drawdown": -62.4,
     "accel": -3.7,
-    "news": 56.7,
-    "newsDomestic": 61.3,
+    "news": 56.4,
+    "newsDomestic": 60.8,
     "overseas": 49.7,
     "industry": null
    },
@@ -2301,106 +2301,106 @@
    "stageEn": "Stage 4 Valuation De-rating",
    "reasons": [
     "增速二阶导 -4pct",
-    "股价距 2 年高点 -61%"
+    "股价距 2 年高点 -62%"
    ],
    "reasonsEn": [
     "Growth acceleration -4pct",
-    "price -61% from 2-year high"
+    "price -62% from 2-year high"
    ],
    "inputs": {},
    "industry": null,
    "overseasAt": "2026-12-10 20:10",
    "news": [
     {
-     "date": "2026-12-10 21:00",
-     "title": "12月10日东方财富财经晚报（附新闻联播）",
-     "url": "https://finance.eastmoney.com/a/202612103952555111.html",
-     "media": "东方财富Choice数据"
-    },
-    {
-     "date": "2026-12-10 20:58",
-     "title": "第三季度晶圆代工景气上行巨头产值突破600亿美元 国产代工厂盈利弹性凸显",
-     "url": "https://finance.eastmoney.com/a/202612103952586240.html",
-     "media": "证券时报网"
-    },
-    {
-     "date": "2026-12-10 20:20",
-     "title": "AI投资或进入消化期 瑞银为何更看好大型云厂商？",
-     "url": "https://finance.eastmoney.com/a/202612103952552949.html",
-     "media": "财联社"
-    },
-    {
-     "date": "2026-12-10 19:22",
-     "title": "机构：2026年第三季度DRAM市场同比暴涨369%",
-     "url": "https://finance.eastmoney.com/a/202612103952472051.html",
-     "media": "科创板日报"
-    },
-    {
-     "date": "2026-12-10 19:12",
-     "title": "事关半导体设备！新法案或年内通过",
-     "url": "https://finance.eastmoney.com/a/202612103952468938.html",
-     "media": "东方财富研究中心"
-    },
-    {
-     "date": "2026-12-10 19:09",
-     "title": "DeepSeek被曝计划明年2月初前提交IPO文件，创业板算力ETF天弘(158061)标的指数收涨1.37%",
-     "url": "https://stock.eastmoney.com/a/202612103952479527.html",
-     "media": "界面新闻"
-    },
-    {
-     "date": "2026-12-10 18:55",
-     "title": "三星又涨价！华为自研HBM！存储概念股梳理",
-     "url": "https://finance.eastmoney.com/a/202612103952458740.html",
-     "media": "东方财富研究中心"
-    },
-    {
-     "date": "2026-12-10 18:55",
-     "title": "晚报丨今晚21:30，美国公布CPI和初请失业金数据；中央经济工作会议：深入推进“人工智能+”行动；全球存储市场Q3季报出炉；沃什暗示结束“点阵图”时代；台积电11月营收同比增63.5%；博通营收、指引超预期",
-     "url": "https://hk.eastmoney.com/a/202612103952457980.html",
+     "date": "2026-12-11 18:39",
+     "title": "晚报丨内塔尼亚胡下台、美国国会施压，国际油价创四个月新低；存储超级周期显裂痕；黄仁勋承诺收紧AI芯片管控；MiniMax称M4内部版已攻破多项密码学难题",
+     "url": "https://hk.eastmoney.com/a/202612113953605367.html",
      "media": "东方财富(国际)"
     },
     {
-     "date": "2026-12-10 17:52",
-     "title": "全球存储市场Q3季报出炉：DRAM持续爆发式增长 NAND市场格局生变",
-     "url": "https://finance.eastmoney.com/a/202612103952414050.html",
+     "date": "2026-12-11 18:22",
+     "title": "创新管线已超30条 和铂医药持续拓展创新成果全球价值",
+     "url": "https://finance.eastmoney.com/a/202612113953606613.html",
+     "media": "上海证券报·中国证券网"
+    },
+    {
+     "date": "2026-12-11 17:36",
+     "title": "海外研选日报1211 | 高盛：三星预计明年HBM强劲增长 传统DRAM供应进一步趋紧",
+     "url": "https://forex.eastmoney.com/a/202612113953564758.html",
      "media": "财联社"
     },
     {
-     "date": "2026-12-10 17:38",
-     "title": "海外研选日报1210 | 高盛：美联储点阵图鹰派程度超预期 明年指向两次加息",
-     "url": "https://forex.eastmoney.com/a/202612103952396261.html",
+     "date": "2026-12-11 16:52",
+     "title": "存储超级周期显裂痕：NAND现货价单周暴跌20% 疲态蔓延至DRAM",
+     "url": "https://finance.eastmoney.com/a/202612113953522121.html",
      "media": "财联社"
     },
     {
-     "date": "2026-12-10 17:05",
-     "title": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74%",
-     "url": "https://finance.eastmoney.com/a/202612103952363736.html",
+     "date": "2026-12-11 16:51",
+     "title": "港股收盘 | 三大指数本周表现不一 MINIMAX累计涨近50%",
+     "url": "https://finance.eastmoney.com/a/202612113953517985.html",
      "media": "财联社"
     },
     {
-     "date": "2026-12-10 17:03",
-     "title": "天量成交！多只ETF刷新纪录 半导体主题ETF频举牌",
-     "url": "https://finance.eastmoney.com/a/202612103952363611.html",
-     "media": "上海证券报"
+     "date": "2026-12-11 16:45",
+     "title": "MiniMax股价大涨22%！较低点反弹超1.6倍，“M4效应” 能否撑起下半场？",
+     "url": "https://finance.eastmoney.com/a/202612113953511117.html",
+     "media": "澎湃新闻"
     },
     {
-     "date": "2026-12-10 16:18",
-     "title": "西门子EDA许岩：先进封装成系统设计核心 异构集成考验EDA跨域能力",
-     "url": "https://finance.eastmoney.com/a/202612103952331735.html",
+     "date": "2026-12-11 16:10",
+     "title": "神工股份业绩说明会：硅零部件业务开工率持续提升 审慎评估产能布局",
+     "url": "https://finance.eastmoney.com/a/202612113953482963.html",
      "media": "证券时报网"
     },
     {
-     "date": "2026-12-10 16:16",
-     "title": "智能体演进重塑存储架构 企业加速创新抢抓机遇",
-     "url": "https://finance.eastmoney.com/a/202612103952331877.html",
-     "media": "证券时报网"
+     "date": "2026-12-11 15:04",
+     "title": "A股收评：沪指跌0.65%，深成指跌1.03%，CPO、贵金属、电子化学品等概念走弱",
+     "url": "https://stock.eastmoney.com/a/202612113953416227.html",
+     "media": "界面新闻"
+    },
+    {
+     "date": "2026-12-11 14:12",
+     "title": "人民日报发文《国产算力，撑起中国AI下一程》，创业板算力ETF华夏（158041）积极把握产业机遇",
+     "url": "https://stock.eastmoney.com/a/202612113953386731.html",
+     "media": "每日经济新闻"
+    },
+    {
+     "date": "2026-12-11 13:59",
+     "title": "人民日报评国产算力撑起中国AI下一程，创业板算力ETF华夏（158041）积极把握产业机遇",
+     "url": "https://stock.eastmoney.com/a/202612113953377435.html",
+     "media": "21世纪经济报道"
+    },
+    {
+     "date": "2026-12-11 13:43",
+     "title": "科创001丨存储市场，走向何方？",
+     "url": "https://finance.eastmoney.com/a/202612113953375488.html",
+     "media": "深圳商报·读创"
+    },
+    {
+     "date": "2026-12-11 12:16",
+     "title": "登临科技携手晨羽智云上线“登临专区” 多模态生成推理成本持续优化",
+     "url": "https://finance.eastmoney.com/a/202612113953352818.html",
+     "media": "证券日报"
+    },
+    {
+     "date": "2026-12-11 12:05",
+     "title": "手机还会涨价？卢伟冰：行业面临前所未有的挑战",
+     "url": "https://finance.eastmoney.com/a/202612113953336446.html",
+     "media": "中国商报"
+    },
+    {
+     "date": "2026-12-11 11:34",
+     "title": "A股午评：创业板指半日跌2.14%，CPO、贵金属、半导体等概念走弱",
+     "url": "https://stock.eastmoney.com/a/202612113953361969.html",
+     "media": "界面新闻"
     }
    ],
    "newsStats": {
     "count": 30,
-    "pos": 33,
+    "pos": 23,
     "neg": 1,
-    "score": 61.3
+    "score": 60.8
    }
   }
  ]
