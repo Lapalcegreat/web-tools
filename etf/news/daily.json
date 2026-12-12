@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12 14:10",
- "score": 57.4,
+ "updatedAt": "2026-12-12 20:11",
+ "score": 65.5,
  "days": [
   {
    "date": "2026-12-12",
@@ -66,23 +66,6 @@
      ]
     },
     {
-     "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
-     "titleZh": "英伟达将通过向区域云提供商租赁先进的AI芯片，而非出售，来应对芯片走私问题",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-     "time": "2026-12-12 01:49",
-     "impact": 0.0,
-     "confidence": 0.7,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [
-      "官方"
-     ],
-     "categories": [
-      "chip"
-     ]
-    },
-    {
      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
      "titleZh": "英伟达正在改变其新芯片的供应方式。以下是这对收入可能意味着什么。",
      "source": "MarketWatch",
@@ -101,7 +84,7 @@
     }
    ],
    "stats": {
-    "count": 6,
+    "count": 5,
     "pos": 1,
     "neg": 0,
     "avgConf": 0.72,
@@ -117,7 +100,7 @@
      "impact": 0.0
     },
     "chip": {
-     "count": 2,
+     "count": 1,
      "impact": 0.0
     }
    },
@@ -163,22 +146,6 @@
      ]
     },
     {
-     "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
-     "titleZh": "由于对电网连接存在不确定性，400兆瓦的德州人工智能数据中心暂停施工",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
-     "time": "2026-12-11 22:22",
-     "impact": -1.05,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neg",
-     "tags": [],
-     "categories": [
-      "capex",
-      "power"
-     ]
-    },
-    {
      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
      "titleZh": "英伟达的季度报告延迟提交消除了“最坏情况的结果”。但黄仁勋的麻烦依然存在",
      "source": "CNBC Tech",
@@ -214,11 +181,11 @@
     }
    ],
    "stats": {
-    "count": 5,
+    "count": 4,
     "pos": 2,
-    "neg": 1,
-    "avgConf": 0.81,
-    "netImpact": 0.88
+    "neg": 0,
+    "avgConf": 0.85,
+    "netImpact": 1.93
    },
    "categories": {
     "chip": {
@@ -228,14 +195,6 @@
     "policy": {
      "count": 1,
      "impact": 0.96
-    },
-    "capex": {
-     "count": 1,
-     "impact": -1.05
-    },
-    "power": {
-     "count": 1,
-     "impact": -1.05
     }
    },
    "conclusion": "算力芯片链偏多。对应主题：AI硬件（阶段4 杀估值，56.6分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
@@ -244,25 +203,6 @@
   {
    "date": "2026-12-10",
    "items": [
-    {
-     "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
-     "titleZh": "英伟达走私举报人声称，在提出出口管制问题一个月后，他们被超微公司解雇。",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
-     "time": "2026-12-10 21:22",
-     "impact": -2.35,
-     "confidence": 0.7,
-     "tier": "trade",
-     "direction": "neg",
-     "tags": [
-      "监管",
-      "官方"
-     ],
-     "categories": [
-      "chip",
-      "policy"
-     ]
-    },
     {
      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
      "titleZh": "博通的盈利表现超出预期，并发布强劲的业绩指引，原因是其人工智能芯片的销售额飙升了245%",
@@ -279,38 +219,6 @@
      ],
      "categories": [
       "capex",
-      "chip"
-     ]
-    },
-    {
-     "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
-     "titleZh": "尽管公众强烈反对，SpaceX仍以7票对2票的区划表决结果，赢得在亚利桑那州建设耗资500亿美元、装机容量6吉瓦的Colossus 3人工智能数据中心的批准。",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-     "time": "2026-12-10 20:35",
-     "impact": 1.08,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "pos",
-     "tags": [],
-     "categories": [
-      "capex"
-     ]
-    },
-    {
-     "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
-     "titleZh": "Rapidus与Nvidia联手挑战台积电——这家日本支持的初创公司将专注于速度而非产量",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
-     "time": "2026-12-10 19:00",
-     "impact": -0.17,
-     "confidence": 0.78,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [
-      "官方"
-     ],
-     "categories": [
       "chip"
      ]
     },
@@ -349,88 +257,28 @@
     }
    ],
    "stats": {
-    "count": 6,
-    "pos": 2,
-    "neg": 1,
-    "avgConf": 0.81,
-    "netImpact": 0.09
+    "count": 3,
+    "pos": 1,
+    "neg": 0,
+    "avgConf": 0.92,
+    "netImpact": 1.53
    },
    "categories": {
-    "chip": {
-     "count": 4,
-     "impact": -0.99
-    },
-    "policy": {
-     "count": 1,
-     "impact": -2.35
-    },
     "capex": {
+     "count": 1,
+     "impact": 1.53
+    },
+    "chip": {
      "count": 2,
-     "impact": 2.61
+     "impact": 1.53
     },
     "other": {
      "count": 1,
      "impact": 0.0
     }
    },
-   "conclusion": "云厂商资本开支/数据中心投入信号偏强；出口管制/监管风险升温。对应主题：AI硬件（阶段4 杀估值，56.6分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "Cloud capex / data-center spending signals are firm Export-control / regulatory risk is rising. Themes: AI Hardware (Stage 4 valuation de-rating, 56.6). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
-  },
-  {
-   "date": "2026-12-09",
-   "items": [
-    {
-     "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
-     "titleZh": "埃隆·马斯克的SpaceXSI人工智能数据中心排放的污染物如此之多，以至于从太空中都能看到二氧化氮羽流。",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-     "time": "2026-12-09 20:28",
-     "impact": -0.13,
-     "confidence": 0.62,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [],
-     "categories": [
-      "capex"
-     ]
-    },
-    {
-     "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
-     "titleZh": "据报道，多家Megaspeed员工向中国情报部门报告了Nvidia芯片走私丑闻的核心情况。",
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
-     "time": "2026-12-09 20:00",
-     "impact": 0.0,
-     "confidence": 0.7,
-     "tier": "trade",
-     "direction": "neu",
-     "tags": [
-      "官方"
-     ],
-     "categories": [
-      "chip"
-     ]
-    }
-   ],
-   "stats": {
-    "count": 2,
-    "pos": 0,
-    "neg": 0,
-    "avgConf": 0.66,
-    "netImpact": -0.13
-   },
-   "categories": {
-    "capex": {
-     "count": 1,
-     "impact": -0.13
-    },
-    "chip": {
-     "count": 1,
-     "impact": 0.0
-    }
-   },
-   "conclusion": "无高置信度方向性事件，维持观察。对应主题：AI硬件（阶段4 杀估值，56.6分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
-   "conclusionEn": "No high-confidence directional catalyst; stay on watch. Themes: AI Hardware (Stage 4 valuation de-rating, 56.6). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
+   "conclusion": "云厂商资本开支/数据中心投入信号偏强；算力芯片链偏多。对应主题：AI硬件（阶段4 杀估值，56.6分）。事件偏多但板块处于杀估值阶段，更可能是反弹催化，而非趋势反转。",
+   "conclusionEn": "Cloud capex / data-center spending signals are firm Compute-chip chain is bullish. Themes: AI Hardware (Stage 4 valuation de-rating, 56.6). Headlines are positive but the theme is in a valuation de-rating stage: more likely a rebound catalyst than a trend reversal."
   }
  ],
  "latest": {
@@ -497,23 +345,6 @@
     ]
    },
    {
-    "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
-    "titleZh": "英伟达将通过向区域云提供商租赁先进的AI芯片，而非出售，来应对芯片走私问题",
-    "source": "Tom's Hardware",
-    "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-    "time": "2026-12-12 01:49",
-    "impact": 0.0,
-    "confidence": 0.7,
-    "tier": "trade",
-    "direction": "neu",
-    "tags": [
-     "官方"
-    ],
-    "categories": [
-     "chip"
-    ]
-   },
-   {
     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
     "titleZh": "英伟达正在改变其新芯片的供应方式。以下是这对收入可能意味着什么。",
     "source": "MarketWatch",
@@ -532,7 +363,7 @@
    }
   ],
   "stats": {
-   "count": 6,
+   "count": 5,
    "pos": 1,
    "neg": 0,
    "avgConf": 0.72,
@@ -548,7 +379,7 @@
     "impact": 0.0
    },
    "chip": {
-    "count": 2,
+    "count": 1,
     "impact": 0.0
    }
   },

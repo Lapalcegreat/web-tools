@@ -1,45 +1,24 @@
 {
- "updatedAt": "2026-12-12 14:10",
- "score": 57.4,
+ "updatedAt": "2026-12-12 20:11",
+ "score": 65.5,
  "stats": {
-  "count": 26,
-  "high": 7,
-  "low": 19,
-  "pos": 5,
-  "neg": 2,
-  "sources": 8,
+  "count": 17,
+  "high": 4,
+  "low": 13,
+  "pos": 4,
+  "neg": 0,
+  "sources": 7,
   "official": 12,
   "officialImpact": 0
  },
  "items": [
-  {
-   "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
-   "source": "Tom's Hardware",
-   "tier": "trade",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
-   "time": "2026-12-10 21:22",
-   "ageH": 40.8,
-   "impact": -2.35,
-   "confidence": 0.7,
-   "tags": [
-    "监管",
-    "官方"
-   ],
-   "sources": [
-    "Tom's Hardware"
-   ],
-   "multiSource": false,
-   "official": true,
-   "direction": "neg",
-   "status": "high"
-  },
   {
    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
    "source": "CNBC Tech",
    "tier": "major",
    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
    "time": "2026-12-10 07:12",
-   "ageH": 55.0,
+   "ageH": 61.0,
    "impact": 1.53,
    "confidence": 0.95,
    "tags": [
@@ -55,46 +34,12 @@
    "status": "high"
   },
   {
-   "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
-   "source": "Tom's Hardware",
-   "tier": "trade",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-   "time": "2026-12-10 20:35",
-   "ageH": 41.6,
-   "impact": 1.08,
-   "confidence": 0.62,
-   "tags": [],
-   "sources": [
-    "Tom's Hardware"
-   ],
-   "multiSource": false,
-   "direction": "pos",
-   "status": "ok"
-  },
-  {
-   "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
-   "source": "Tom's Hardware",
-   "tier": "trade",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
-   "time": "2026-12-11 22:22",
-   "ageH": 15.8,
-   "impact": -1.05,
-   "confidence": 0.62,
-   "tags": [],
-   "sources": [
-    "Tom's Hardware"
-   ],
-   "multiSource": false,
-   "direction": "neg",
-   "status": "ok"
-  },
-  {
    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
    "source": "TechCrunch",
    "tier": "trade",
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "time": "2026-12-12 00:10",
-   "ageH": 14.0,
+   "ageH": 20.0,
    "impact": 0.98,
    "confidence": 0.62,
    "tags": [],
@@ -111,7 +56,7 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
    "time": "2026-12-11 20:42",
-   "ageH": 17.5,
+   "ageH": 23.5,
    "impact": 0.97,
    "confidence": 0.95,
    "tags": [
@@ -131,7 +76,7 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
    "time": "2026-12-11 10:39",
-   "ageH": 27.5,
+   "ageH": 33.5,
    "impact": 0.96,
    "confidence": 0.88,
    "tags": [
@@ -148,19 +93,6 @@
  ],
  "pending": [
   {
-   "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
-   "time": "2026-12-11 00:19",
-   "impact": -2.14,
-   "confidence": 0.48,
-   "tags": [
-    "订单",
-    "监管",
-    "官方"
-   ]
-  },
-  {
    "title": "New Data Center Demos an Energy-Saving Mode",
    "source": "IEEE Spectrum AI",
    "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
@@ -174,30 +106,10 @@
    ]
   },
   {
-   "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
-   "time": "2026-12-10 19:00",
-   "impact": -0.17,
-   "confidence": 0.78,
-   "tags": [
-    "官方"
-   ]
-  },
-  {
    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "time": "2026-12-12 04:57",
-   "impact": -0.13,
-   "confidence": 0.62,
-   "tags": []
-  },
-  {
-   "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-   "time": "2026-12-09 20:28",
    "impact": -0.13,
    "confidence": 0.62,
    "tags": []
@@ -251,6 +163,37 @@
    "confidence": 0.88,
    "tags": [
     "订单",
+    "官方"
+   ]
+  },
+  {
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "time": "2026-12-12 03:00",
+   "impact": 0.0,
+   "confidence": 0.8,
+   "tags": []
+  },
+  {
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "time": "2026-12-11 05:20",
+   "impact": 0.0,
+   "confidence": 0.7,
+   "tags": [
+    "官方"
+   ]
+  },
+  {
+   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+   "time": "2026-12-12 06:27",
+   "impact": 0.0,
+   "confidence": 0.66,
+   "tags": [
     "官方"
    ]
   }
