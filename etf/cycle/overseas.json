@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-11 20:10",
+ "updatedAt": "2026-12-12 14:10",
  "score": 57.4,
  "stats": {
-  "count": 30,
+  "count": 26,
   "high": 7,
-  "low": 23,
+  "low": 19,
   "pos": 5,
   "neg": 2,
   "sources": 8,
@@ -18,8 +18,8 @@
    "tier": "trade",
    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
    "time": "2026-12-10 21:22",
-   "ageH": 22.8,
-   "impact": -2.94,
+   "ageH": 40.8,
+   "impact": -2.35,
    "confidence": 0.7,
    "tags": [
     "监管",
@@ -39,7 +39,7 @@
    "tier": "major",
    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
    "time": "2026-12-10 07:12",
-   "ageH": 37.0,
+   "ageH": 55.0,
    "impact": 1.53,
    "confidence": 0.95,
    "tags": [
@@ -55,13 +55,47 @@
    "status": "high"
   },
   {
-   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+   "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
+   "source": "Tom's Hardware",
+   "tier": "trade",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+   "time": "2026-12-10 20:35",
+   "ageH": 41.6,
+   "impact": 1.08,
+   "confidence": 0.62,
+   "tags": [],
+   "sources": [
+    "Tom's Hardware"
+   ],
+   "multiSource": false,
+   "direction": "pos",
+   "status": "ok"
+  },
+  {
+   "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
+   "source": "Tom's Hardware",
+   "tier": "trade",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+   "time": "2026-12-11 22:22",
+   "ageH": 15.8,
+   "impact": -1.05,
+   "confidence": 0.62,
+   "tags": [],
+   "sources": [
+    "Tom's Hardware"
+   ],
+   "multiSource": false,
+   "direction": "neg",
+   "status": "ok"
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
    "source": "TechCrunch",
    "tier": "trade",
-   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-   "time": "2026-12-10 22:00",
-   "ageH": 22.2,
-   "impact": 1.4,
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "time": "2026-12-12 00:10",
+   "ageH": 14.0,
+   "impact": 0.98,
    "confidence": 0.62,
    "tags": [],
    "sources": [
@@ -72,50 +106,14 @@
    "status": "ok"
   },
   {
-   "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
-   "source": "Tom's Hardware",
-   "tier": "trade",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
-   "time": "2026-12-08 22:29",
-   "ageH": 69.7,
-   "impact": -1.39,
-   "confidence": 0.62,
-   "tags": [
-    "监管"
-   ],
-   "sources": [
-    "Tom's Hardware"
-   ],
-   "multiSource": false,
-   "direction": "neg",
-   "status": "ok"
-  },
-  {
-   "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
-   "source": "Tom's Hardware",
-   "tier": "trade",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-   "time": "2026-12-10 20:35",
-   "ageH": 23.6,
-   "impact": 1.35,
-   "confidence": 0.62,
-   "tags": [],
-   "sources": [
-    "Tom's Hardware"
-   ],
-   "multiSource": false,
-   "direction": "pos",
-   "status": "ok"
-  },
-  {
-   "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
    "source": "CNBC Tech",
    "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-   "time": "2026-12-11 10:39",
-   "ageH": 9.5,
-   "impact": 1.2,
-   "confidence": 0.88,
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "time": "2026-12-11 20:42",
+   "ageH": 17.5,
+   "impact": 0.97,
+   "confidence": 0.95,
    "tags": [
     "官方"
    ],
@@ -128,19 +126,19 @@
    "status": "high"
   },
   {
-   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-   "source": "CNBC AI",
+   "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+   "source": "CNBC Tech",
    "tier": "major",
-   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-   "time": "2026-12-11 20:05",
-   "ageH": 0.1,
-   "impact": 0.97,
-   "confidence": 0.95,
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "time": "2026-12-11 10:39",
+   "ageH": 27.5,
+   "impact": 0.96,
+   "confidence": 0.88,
    "tags": [
     "官方"
    ],
    "sources": [
-    "CNBC AI"
+    "CNBC Tech"
    ],
    "multiSource": false,
    "official": true,
@@ -154,7 +152,7 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
    "time": "2026-12-11 00:19",
-   "impact": -2.67,
+   "impact": -2.14,
    "confidence": 0.48,
    "tags": [
     "订单",
@@ -176,18 +174,6 @@
    ]
   },
   {
-   "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
-   "time": "2026-12-09 05:30",
-   "impact": -0.29,
-   "confidence": 0.7,
-   "tags": [
-    "监管",
-    "官方"
-   ]
-  },
-  {
    "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
@@ -197,6 +183,15 @@
    "tags": [
     "官方"
    ]
+  },
+  {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "time": "2026-12-12 04:57",
+   "impact": -0.13,
+   "confidence": 0.62,
+   "tags": []
   },
   {
    "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
@@ -219,15 +214,13 @@
    ]
   },
   {
-   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-   "source": "NVIDIA Blog",
-   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-   "time": "2026-12-02 02:00",
-   "impact": 0.04,
-   "confidence": 0.56,
-   "tags": [
-    "官方"
-   ]
+   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+   "source": "CNBC Tech",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+   "time": "2026-12-12 03:00",
+   "impact": 0.0,
+   "confidence": 0.92,
+   "tags": []
   },
   {
    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
@@ -269,7 +262,7 @@
    "date": "2026-12-11",
    "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000043/fn-20261210.htm",
    "title": "8-K",
-   "age": 0,
+   "age": 1,
    "items": [],
    "labels": [],
    "signal": "",
@@ -281,7 +274,7 @@
    "date": "2026-12-10",
    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
    "title": "6-K",
-   "age": 1,
+   "age": 2,
    "items": [],
    "labels": [],
    "signal": "",
@@ -293,7 +286,7 @@
    "date": "2026-12-10",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
    "title": "8-K",
-   "age": 1,
+   "age": 2,
    "items": [],
    "labels": [],
    "signal": "",
@@ -305,7 +298,7 @@
    "date": "2026-12-09",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
    "title": "10-Q",
-   "age": 2,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -317,7 +310,7 @@
    "date": "2026-12-09",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
    "title": "8-K",
-   "age": 2,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -329,7 +322,7 @@
    "date": "2026-12-09",
    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
    "title": "8-K",
-   "age": 2,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -341,7 +334,7 @@
    "date": "2026-12-09",
    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
    "title": "8-K",
-   "age": 2,
+   "age": 3,
    "items": [],
    "labels": [],
    "signal": "",
@@ -353,7 +346,7 @@
    "date": "2026-12-08",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
    "title": "8-K",
-   "age": 3,
+   "age": 4,
    "items": [],
    "labels": [],
    "signal": "",
@@ -365,7 +358,7 @@
    "date": "2026-12-08",
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
    "title": "8-K",
-   "age": 3,
+   "age": 4,
    "items": [],
    "labels": [],
    "signal": "",
@@ -377,7 +370,7 @@
    "date": "2026-12-07",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
    "title": "8-K",
-   "age": 4,
+   "age": 5,
    "items": [],
    "labels": [],
    "signal": "",
@@ -389,7 +382,7 @@
    "date": "2026-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
    "title": "FORM 8-K",
-   "age": 7,
+   "age": 8,
    "items": [],
    "labels": [],
    "signal": "",
@@ -401,7 +394,7 @@
    "date": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
    "title": "FORM 10-Q",
-   "age": 10,
+   "age": 11,
    "items": [],
    "labels": [],
    "signal": "",
